@@ -2,10 +2,11 @@
 
 # Novedades
 
-Lo que cambia en Utmark, contado para quien lo juega. Todavía no se ha publicado ninguna versión, así que todo está en
-*Sin publicar*: es lo que traería la primera si saliera hoy.
+Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
-## Sin publicar
+## 0.1.0 · 26 de diciembre de 2026 · experimental
+
+La primera versión pública. Para macOS y, todavía sin probar, para Windows.
 
 ### El mundo
 

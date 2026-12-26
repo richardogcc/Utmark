@@ -33,8 +33,7 @@ Ordinary faults, cheating that affects only one's own world and problems connect
 We will read the report, ask you if something is not clear and tell you what we decide. Utmark is a small project and
 we cannot promise fixed times or rewards. Please give us a reasonable time to fix it before making it public.
 
-There are no published versions yet. When there are, only the latest one will receive fixes unless its notes say
-otherwise.
+Only the latest published version receives fixes, unless its notes say otherwise.
 
 ---
 
@@ -71,5 +70,4 @@ Los fallos corrientes, las trampas que solo afectan al mundo propio y los proble
 Leeremos el informe, te preguntaremos si algo no queda claro y te diremos qué decidimos. Utmark es un proyecto pequeño y no
 podemos prometer plazos ni recompensas. Danos un tiempo razonable para arreglarlo antes de hacerlo público.
 
-Todavía no hay versiones publicadas. Cuando las haya, solo la última recibirá correcciones, salvo que sus notas digan
-otra cosa.
+Solo la última versión publicada recibe correcciones, salvo que sus notas digan otra cosa.

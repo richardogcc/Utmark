@@ -2,13 +2,11 @@
 
 # Installation
 
-> There is no public version of Utmark yet. This guide describes how it will work so that everything is
-> ready on the day. If something changes with the first release, the notes of that release are the ones to
-> follow.
+> This guide is for Utmark 0.1.0, the first public version. It is **experimental**.
 
 ## Before you download
 
-Utmark will only be published on the
+Utmark is published only on the
 [Releases page of this repository](https://github.com/richardogcc/Utmark/releases). Please do not install
 copies from other sites.
 
@@ -27,7 +25,7 @@ Linux and handheld consoles are not supported at present.
 
 ### Checking the file
 
-Each release will come with a `SHA256SUMS.txt` file. It lets you check that what you downloaded is exactly
+Each release comes with a `SHA256SUMS.txt` file. It lets you check that what you downloaded is exactly
 what we published. It is optional, but easy:
 
 - **macOS**, in Terminal: `shasum -a 256 ` followed by the name of the file.
@@ -40,16 +38,36 @@ The long number you get has to match the one in the list.
 1. Download the file that ends in `macOS-arm64.zip`.
 2. Double-click it to unpack it.
 3. Move Utmark to a folder of your choice, for example Applications.
-4. Open it.
+4. Open it. The first time macOS will refuse, and you have to allow it as explained below.
 
-macOS checks applications downloaded from the Internet. The release notes will say whether you should expect a
-warning and what to do about it. Do not turn off your system's protection to open the game.
+### The first time on macOS
+
+Apple has not checked this version (it is not *notarised*), so macOS stops it. If you downloaded it from
+our Releases page and want to open it:
+
+1. Open Utmark once and close the warning. If it offers to move it to the Trash, do not accept.
+2. Open **System Settings → Privacy & Security** and go down to **Security**.
+3. Beside the line about Utmark, choose **Open Anyway**. The button is there for about an hour after step 1.
+4. Confirm with your password and choose to open it.
+
+macOS remembers it, and from then on it opens like any other application. Holding Control while you click, the
+way to do this in older systems, no longer works. Apple explains it on
+[its support page](https://support.apple.com/en-us/102445).
+
+You are allowing this one application. There is no need to turn off any protection of your system, and we advise
+against it.
 
 ## Windows
 
 1. Download the file that ends in `Windows-x64.zip`.
 2. Right-click it and choose **Extract all**. Do not run the game from inside the compressed file.
-3. Open the new folder and start Utmark.
+3. Open the new folder and start `utmark.exe`. Do not separate it from the files beside it.
+
+Windows may show a blue notice saying that it protected your PC, because the program is not signed. If you
+downloaded it from our Releases page, choose **More info** and then **Run anyway**.
+
+This version for Windows is for playing alone, and we have not yet been able to try it on a Windows computer. If you do,
+[tell us how it went](https://github.com/richardogcc/Utmark/issues/new/choose).
 
 If the game does not start, update your graphics card's driver first. More ideas in
 [Troubleshooting](troubleshooting.md).
@@ -66,10 +84,10 @@ There is no need to create an account.
 
 The game keeps your worlds in its own folder, within your user account:
 
-- **macOS:** inside `~/Library/Application Support/`. In Finder, choose **Go → Go to Folder** and paste that path.
-- **Windows:** inside `%APPDATA%`. Paste that text into the address bar of File Explorer.
+- **macOS:** `~/Library/Application Support/Utmark`. In Finder, choose **Go → Go to Folder** and paste that path.
+- **Windows:** `%APPDATA%\Utmark`. Paste that text into the address bar of File Explorer.
 
-The exact name of the folder will be confirmed with the first public version. Inside you will find `worlds`,
+Inside you will find `worlds`,
 with one folder for each world, and `logs`, with the records that help to understand a failure.
 
 ## Backups

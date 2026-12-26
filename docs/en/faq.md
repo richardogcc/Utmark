@@ -4,20 +4,26 @@
 
 ### Can I play it now?
 
-Not yet. Utmark is in development and there is no public version. When there is one, it will appear on the
-[Releases page](https://github.com/richardogcc/Utmark/releases).
+Yes. The first public version, 0.1.0, is on the
+[Releases page](https://github.com/richardogcc/Utmark/releases). It is experimental: expect faults and changes.
 
-### When will it come out?
+### When will the finished game come out?
 
 There is no date. We prefer not to give one until we can keep it.
 
+### Why does my Mac refuse to open it?
+
+Because Apple has not checked this version. [Installation](installation.md#the-first-time-on-macos) explains how to
+allow it.
+
 ### What will it cost?
 
-It has not been decided.
+This experimental version costs nothing. For later ones it has not been decided.
 
 ### What computers will it work on?
 
-It is developed on macOS, on Macs with Apple silicon. The Windows version is in preparation. Linux is under
+It is developed on macOS, on Macs with Apple silicon. The Windows version is published but still untested.
+Linux is under
 evaluation. What we know about requirements is in [Installation](installation.md).
 
 ### Can I play alone?
@@ -70,7 +76,7 @@ Yes, and you may earn money from them on the platforms where you publish. The te
 ### Can I see the source code?
 
 No. Utmark is proprietary software and its code is not published. This repository holds the presentation of the game,
-its guides and, in the future, its downloads.
+its guides and its downloads.
 
 ### Can I make modifications?
 

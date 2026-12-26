@@ -28,9 +28,8 @@ worlds are alike, and nobody tells you how to live in yours.
 
 It is a game of survival, exploration, building and simulation, for one player or a group of friends.
 
-> **Utmark is in development and there is no public version yet.** Everything on this page describes what
-> can already be played in the development version. What is still to come is marked as such or lives in the
-> [roadmap](ROADMAP.md).
+> **Utmark is in development, and its first public version, 0.1.0, is experimental.** It is there for you to try,
+> with its rough edges. What is still to come is marked as such or lives in the [roadmap](ROADMAP.md).
 
 ## A world that does not wait for you
 
@@ -118,7 +117,7 @@ midsummer bonfire, or sitting down to play the lyre.
 You can open your world to friends and share everything in it: the building, the harvest and the bad nights.
 The world belongs to whoever opens it and is saved on that computer.
 
-Multiplayer works in the macOS development version and is still **experimental**. It has been tried with
+Multiplayer works in the macOS version and is still **experimental**. It has been tried with
 several players connected on one computer, but not yet widely over the Internet. The Windows version cannot
 play with others yet. The details are in the [multiplayer guide](docs/en/multiplayer.md).
 
@@ -126,26 +125,34 @@ play with others yet. The details are in the [multiplayer guide](docs/en/multipl
 
 | | State |
 |---|---|
-| The world, seasons, survival, building, settlements, adventure and boats | Playable in the development version |
+| The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, macOS only |
 | Changing the game's content through data packs | Experimental, no public documentation yet |
-| Public version | Not available yet |
+| Public version | [0.1.0, experimental](https://github.com/richardogcc/Utmark/releases) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**There is nothing to download yet.** When the first version is ready it will appear on this
-repository's [Releases page](https://github.com/richardogcc/Utmark/releases), and only there. If you find
-Utmark for download anywhere else, it does not come from us.
+**Utmark 0.1.0 · experimental**
 
-To be told, choose **Watch → Custom → Releases** at the top of this page.
+- **macOS:** [Utmark-v0.1.0-macOS-arm64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-macOS-arm64.zip)
+- **Windows:** [Utmark-v0.1.0-Windows-x64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-Windows-x64.zip)
+
+Neither system knows this version yet, so both may warn you the first time. macOS will not open it until you
+allow it in **System Settings → Privacy & Security → Open Anyway**: the
+[installation guide](docs/en/installation.md#macos) explains it step by step.
+
+What it brings, and its known problems, are in the [release notes](https://github.com/richardogcc/Utmark/releases). Utmark is published only on this
+repository's Releases page. If you find it for download anywhere else, it does not come from us.
+
+To be told of new versions, choose **Watch → Custom → Releases** at the top of this page.
 
 | Platform | State |
 |---|---|
-| macOS (Apple silicon) | Main development platform |
-| Windows 10 and 11 (64-bit) | In preparation. An earlier development version has been played on one computer; the current one has not been tested there yet |
+| macOS (Apple silicon) | Available. Main development platform, played on one Mac |
+| Windows 10 and 11 (64-bit) | Available **untested**: an earlier development version was played on one computer; this one has not been run on Windows yet. Single player only |
 | Linux | Under evaluation, not available |
 
 ## What you will need
@@ -163,7 +170,7 @@ You need a keyboard and mouse. Gamepads only work in the menus for now.
 
 ## Installing and starting out
 
-When there is a public version, you will download the file for your system, unpack it and open the game. The
+Download the file for your system, unpack it and open the game. The
 [installation guide](docs/en/installation.md) explains it step by step, including where your worlds are kept
 and how to make copies of them.
 
@@ -188,7 +195,7 @@ Utmark is fully available in **English** and **Spanish**.
 Utmark is proprietary software. All rights reserved. Publishing this page does not release its source code.
 
 Screenshots, videos, streams and reviews are welcome, and you may earn money from them on the platforms where
-you publish. The full terms are in the [licence](LICENSE), which is a draft pending legal review. The game also
+you publish. The full terms are in the [licence](LICENSE), which is a draft without legal review. The game also
 relies on the work of others, credited in the [third-party notices](THIRD_PARTY_NOTICES.md).
 
 <p align="center">

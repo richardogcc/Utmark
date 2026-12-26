@@ -2,18 +2,14 @@
 
 **Todos los derechos reservados**
 
-Copyright © 2026 la persona creadora de Utmark, identificada públicamente en GitHub como «richardogcc»
+Copyright © 2026 Richardo G. Cibea M. («richardogcc» en GitHub)
 
 Versión: borrador de 26 de diciembre de 2026
 
 > **Sobre este documento**
 >
-> Este texto es un borrador. No lo ha revisado un abogado y no constituye asesoramiento jurídico. Se revisará
-> antes de distribuir al público cualquier versión jugable de Utmark y puede cambiar como resultado de esa
-> revisión.
->
-> El titular de los derechos se identifica aquí de forma provisional, mediante el nombre público de la cuenta
-> de GitHub que publica este repositorio. La identificación legal completa se incluirá en la versión revisada.
+> Este texto es un borrador. No lo ha revisado un abogado y no constituye asesoramiento jurídico. Acompaña a las
+> versiones experimentales de Utmark y puede cambiar en las siguientes.
 >
 > La presencia de este archivo en un repositorio público no significa, por sí sola, que nadie haya celebrado un
 > contrato. Cuando la ley exija una aceptación, se solicitará al obtener, instalar o iniciar por primera vez el

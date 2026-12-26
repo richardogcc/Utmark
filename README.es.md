@@ -28,9 +28,9 @@ dice cómo vivir en el tuyo.
 
 Es un juego de supervivencia, exploración, construcción y simulación, para una persona o un grupo de amigos.
 
-> **Utmark está en desarrollo y todavía no hay una versión pública.** Todo lo que se cuenta en esta página
-> describe lo que ya se puede jugar en la versión de desarrollo. Lo que aún está por llegar se indica como tal
-> o está en la [hoja de ruta](ROADMAP.es.md).
+> **Utmark está en desarrollo, y su primera versión pública, la 0.1.0, es experimental.** Está ahí para que la
+> pruebes, con sus asperezas. Lo que aún está por llegar se indica como tal o está en la
+> [hoja de ruta](ROADMAP.es.md).
 
 ## Un mundo que no te espera
 
@@ -118,7 +118,7 @@ hoguera de verano o sentarse a tocar la lira.
 Puedes abrir tu mundo a tus amigos y compartirlo todo: la obra, la cosecha y las malas noches. El mundo es de
 quien lo abre y se guarda en su ordenador.
 
-El multijugador funciona en la versión de desarrollo para macOS y todavía es **experimental**. Se ha probado con
+El multijugador funciona en la versión para macOS y todavía es **experimental**. Se ha probado con
 varios jugadores conectados en un mismo ordenador, pero aún no de forma amplia por Internet. La versión de
 Windows todavía no puede jugar con otras personas. Los detalles están en la
 [guía del multijugador](docs/es/multiplayer.md).
@@ -127,26 +127,34 @@ Windows todavía no puede jugar con otras personas. Los detalles están en la
 
 | | Estado |
 |---|---|
-| El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar en la versión de desarrollo |
+| El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, solo en macOS |
 | Cambiar el contenido del juego mediante paquetes de datos | Experimental, sin documentación pública todavía |
-| Versión pública | Todavía no disponible |
+| Versión pública | [0.1.0, experimental](https://github.com/richardogcc/Utmark/releases) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Todavía no hay nada que descargar.** Cuando la primera versión esté lista aparecerá en la
-[página de versiones](https://github.com/richardogcc/Utmark/releases) de este repositorio, y solo ahí. Si
-encuentras Utmark para descargar en otro sitio, no viene de nosotros.
+**Utmark 0.1.0 · experimental**
 
-Para recibir el aviso, elige **Watch → Custom → Releases** en la parte superior de esta página.
+- **macOS:** [Utmark-v0.1.0-macOS-arm64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-macOS-arm64.zip)
+- **Windows:** [Utmark-v0.1.0-Windows-x64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-Windows-x64.zip)
+
+Ninguno de los dos sistemas conoce todavía esta versión, así que pueden avisarte la primera vez. macOS no la abrirá
+hasta que lo permitas en **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**: la
+[guía de instalación](docs/es/installation.md#macos) lo explica paso a paso.
+
+Lo que trae y sus problemas conocidos están en las [notas de la versión](https://github.com/richardogcc/Utmark/releases). Utmark solo se publica en la página
+de versiones de este repositorio. Si lo encuentras para descargar en otro sitio, no viene de nosotros.
+
+Para recibir el aviso de las próximas, elige **Watch → Custom → Releases** en la parte superior de esta página.
 
 | Plataforma | Estado |
 |---|---|
-| macOS (Apple silicon) | Plataforma principal de desarrollo |
-| Windows 10 y 11 (64 bits) | En preparación. Una versión de desarrollo anterior se ha jugado en un ordenador; la actual aún no se ha probado ahí |
+| macOS (Apple silicon) | Disponible. Plataforma principal de desarrollo, jugada en un Mac |
+| Windows 10 y 11 (64 bits) | Disponible **sin probar**: una versión de desarrollo anterior se jugó en un ordenador; esta aún no se ha ejecutado en Windows. Solo para un jugador |
 | Linux | En evaluación, no disponible |
 
 ## Lo que necesitarás
@@ -164,8 +172,7 @@ Se juega con teclado y ratón. Por ahora, los mandos solo funcionan en los menú
 
 ## Instalar y empezar
 
-Cuando haya una versión pública, descargarás el archivo para tu sistema, lo descomprimirás y abrirás el juego.
-La [guía de instalación](docs/es/installation.md) lo explica paso a paso, incluido dónde se guardan tus partidas
+Descarga el archivo para tu sistema, descomprímelo y abre el juego. La [guía de instalación](docs/es/installation.md) lo explica paso a paso, incluido dónde se guardan tus partidas
 y cómo hacer copias de ellas.
 
 - [Primeros pasos](docs/es/getting-started.md): tu primer mundo, tu primera noche y lo que viene después
@@ -191,7 +198,7 @@ fuente.
 
 Las capturas, los vídeos, los directos y las reseñas son bienvenidos, y puedes ganar dinero con ellos en las
 plataformas donde los publiques. Las condiciones completas están en la [licencia](LICENSE.es.md), que es un
-borrador pendiente de revisión jurídica. El juego también se apoya en el trabajo de otras personas, a las que se
+borrador sin revisión jurídica. El juego también se apoya en el trabajo de otras personas, a las que se
 reconoce en los [avisos de terceros](THIRD_PARTY_NOTICES.md).
 
 <p align="center">

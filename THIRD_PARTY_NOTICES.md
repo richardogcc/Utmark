@@ -82,7 +82,7 @@ reserved.
 
 - **[CDmir](https://opengameart.org/users/cdmir)**, partly with TinyWorlds: deer, stag, hare, rudd and pike.
 - **[Quaternius](https://quaternius.com/)**: wolf, base human figure, some clothing, weapons and animations.
-- **Grab3D**: hen and rooster.
+- **Grab3D**: hen and rooster, made with the help of AI, as their author says.
 - **[Poly Haven](https://polyhaven.com/)**: ground, rock, bark, wood, cloth and metal scans, trees,
   ferns, grasses and props, by Rob Tuytel, Rico Cilliers, Amal Kumar, Dario Barresi,
   Dimitrios Savva, Jenelle van Heerden, Kless Gyzen, James Ray Cock, Sebastian Platen, Tics and
@@ -90,6 +90,10 @@ reserved.
 - **[ambientCG](https://ambientcg.com/)**: fabric, leather, metal and bark materials.
 
 Many of these were reworked for the game. That does not change the licence of the originals.
+
+### Generated with AI
+
+- The longhouse and the campfire were generated with Google's Gemini for Utmark, and adapted for the game.
 
 ## Sounds and music
 

@@ -2,7 +2,7 @@
 
 # Multiplayer
 
-> **Experimental.** It works in the macOS development version and has been tried with several players connected on
+> **Experimental.** It works in the macOS version and has been tried with several players connected on
 > one computer. It has not yet been checked thoroughly between separate computers, nor over the Internet. The
 > Windows version cannot play with others for now.
 

@@ -2,7 +2,7 @@
 
 # Multijugador
 
-> **Experimental.** Funciona en la versión de desarrollo para macOS y se ha probado con varios jugadores conectados en
+> **Experimental.** Funciona en la versión para macOS y se ha probado con varios jugadores conectados en
 > un mismo ordenador. Todavía no se ha comprobado a fondo entre ordenadores distintos ni por Internet. La versión de
 > Windows no permite jugar con otras personas por ahora.
 

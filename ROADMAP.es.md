@@ -5,9 +5,9 @@
 Dónde está Utmark y hacia dónde va. Es una declaración de intenciones y no una promesa: el orden puede cambiar y alguna idea
 puede quedarse fuera. No hay fechas, a propósito.
 
-## Disponible en la versión de desarrollo
+## Disponible en la versión experimental
 
-Ya se puede jugar, aunque todavía no está publicado y seguirá cambiando.
+Ya se puede jugar, y seguirá cambiando.
 
 - Mundos generados, estaciones, tiempo y animales.
 - Supervivencia, fabricación, comida y el camino hasta el hierro.
@@ -20,8 +20,8 @@ El detalle está en las [novedades](CHANGELOG.es.md).
 
 ## En desarrollo activo
 
-- **La primera versión pública para macOS:** últimos retoques, estabilidad y preparación del paquete.
-- **Windows:** una versión anterior se ha jugado en un ordenador; falta probar la actual, en ese y en otros.
+- **Estabilidad,** con lo que nos cuente quien pruebe la primera versión pública.
+- **Windows:** falta probar la versión publicada en ordenadores reales.
 - **Jugar con amigos:** pruebas entre ordenadores distintos y por Internet.
 - **Rendimiento** y calidad de imagen en más tipos de ordenador.
 

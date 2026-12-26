@@ -2,11 +2,12 @@
 
 # Solución de problemas
 
-Esta guía se completará con casos reales cuando haya una versión pública.
+Esta guía crece con los casos que nos cuentan quienes juegan.
 
 ## El juego no arranca
 
 - Comprueba que tu ordenador cumple los [requisitos](installation.md#lo-que-sabemos-de-los-requisitos).
+- En macOS, la primera vez tienes que [permitirlo](installation.md#la-primera-vez-en-macos).
 - Descomprime el archivo entero antes de abrir el juego. Dentro de un archivo comprimido no funcionará.
 - En Windows, actualiza el controlador de la tarjeta gráfica.
 - Reinicia el ordenador y prueba otra vez.

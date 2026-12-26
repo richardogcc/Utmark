@@ -2,12 +2,11 @@
 
 # Instalación
 
-> Todavía no hay una versión pública de Utmark. Esta guía describe cómo funcionará, para que todo esté listo
-> cuando llegue el día. Si algo cambia con la primera versión, lo que valga será lo que digan sus notas.
+> Esta guía es para Utmark 0.1.0, la primera versión pública. Es **experimental**.
 
 ## Antes de descargar
 
-Utmark solo se publicará en la
+Utmark solo se publica en la
 [página de versiones de este repositorio](https://github.com/richardogcc/Utmark/releases). No instales copias de
 otros sitios, por favor.
 
@@ -26,7 +25,7 @@ Linux y las consolas portátiles no son compatibles por ahora.
 
 ### Comprobar el archivo
 
-Cada versión vendrá con un archivo `SHA256SUMS.txt`. Sirve para comprobar que lo que has descargado es exactamente
+Cada versión viene con un archivo `SHA256SUMS.txt`. Sirve para comprobar que lo que has descargado es exactamente
 lo que publicamos. Es opcional, pero sencillo:
 
 - **macOS**, en Terminal: `shasum -a 256 ` seguido del nombre del archivo.
@@ -39,16 +38,37 @@ El número largo que obtengas tiene que coincidir con el de la lista.
 1. Descarga el archivo que termina en `macOS-arm64.zip`.
 2. Haz doble clic en él para descomprimirlo.
 3. Mueve Utmark a la carpeta que prefieras, por ejemplo Aplicaciones.
-4. Ábrelo.
+4. Ábrelo. La primera vez macOS se negará, y tendrás que permitirlo como se explica aquí abajo.
 
-macOS comprueba las aplicaciones descargadas de Internet. Las notas de cada versión dirán si debes esperar un aviso
-y qué hacer. No desactives la protección de tu sistema para abrir el juego.
+### La primera vez en macOS
+
+Apple no ha revisado esta versión (no está *notarizada*), así que macOS la detiene. Si la descargaste de nuestra página
+de versiones y quieres abrirla:
+
+1. Abre Utmark una vez y cierra el aviso. Si te ofrece trasladarlo a la papelera, no aceptes.
+2. Abre **Ajustes del Sistema → Privacidad y seguridad** y baja hasta **Seguridad**.
+3. Junto a la línea que habla de Utmark, elige **Abrir igualmente**. El botón aparece durante una hora, más o menos,
+   después del paso 1.
+4. Confirma con tu contraseña y elige abrirlo.
+
+macOS lo recuerda, y a partir de entonces se abre como cualquier otra aplicación. Hacer clic con la tecla Control pulsada,
+que servía en sistemas anteriores, ya no funciona. Apple lo explica en
+[su página de soporte](https://support.apple.com/es-es/102445).
+
+Estás dando permiso solo a esta aplicación. No hace falta desactivar ninguna protección del sistema, y te aconsejamos no
+hacerlo.
 
 ## Windows
 
 1. Descarga el archivo que termina en `Windows-x64.zip`.
 2. Haz clic derecho en él y elige **Extraer todo**. No ejecutes el juego desde dentro del archivo comprimido.
-3. Abre la carpeta nueva e inicia Utmark.
+3. Abre la carpeta nueva e inicia `utmark.exe`. No lo separes de los archivos que lo acompañan.
+
+Puede que Windows muestre un aviso azul diciendo que protegió tu PC, porque el programa no está firmado. Si lo
+descargaste de nuestra página de versiones, elige **Más información** y luego **Ejecutar de todas formas**.
+
+Esta versión para Windows es para jugar a solas, y todavía no hemos podido probarla en un ordenador con Windows. Si lo
+haces, [cuéntanos cómo ha ido](https://github.com/richardogcc/Utmark/issues/new/choose).
 
 Si el juego no arranca, actualiza primero el controlador de la tarjeta gráfica. Hay más ideas en
 [Solución de problemas](troubleshooting.md).
@@ -65,10 +85,10 @@ No hace falta crear ninguna cuenta.
 
 El juego guarda tus mundos en una carpeta propia, dentro de tu cuenta de usuario:
 
-- **macOS:** dentro de `~/Library/Application Support/`. En el Finder, elige **Ir → Ir a la carpeta** y pega esa ruta.
-- **Windows:** dentro de `%APPDATA%`. Pega ese texto en la barra de direcciones del Explorador de archivos.
+- **macOS:** `~/Library/Application Support/Utmark`. En el Finder, elige **Ir → Ir a la carpeta** y pega esa ruta.
+- **Windows:** `%APPDATA%\Utmark`. Pega ese texto en la barra de direcciones del Explorador de archivos.
 
-El nombre exacto de la carpeta se confirmará con la primera versión pública. Dentro encontrarás `worlds`, con una
+Dentro encontrarás `worlds`, con una
 carpeta por cada mundo, y `logs`, con los registros que ayudan a entender un fallo.
 
 ## Copias de seguridad

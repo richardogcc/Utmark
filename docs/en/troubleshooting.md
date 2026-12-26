@@ -2,11 +2,12 @@
 
 # Troubleshooting
 
-This guide will be completed with real cases once there is a public version.
+This guide grows with the cases that players tell us about.
 
 ## The game does not start
 
 - Check that your computer meets the [requirements](installation.md#what-we-know-about-requirements).
+- On macOS, the first time you have to [allow it](installation.md#the-first-time-on-macos).
 - Unpack the whole file before opening the game. Inside a compressed file it will not work.
 - On Windows, update the graphics card's driver.
 - Restart the computer and try again.

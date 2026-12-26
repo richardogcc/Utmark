@@ -2,10 +2,11 @@
 
 # Changelog
 
-What changes in Utmark, told for those who play it. No version has been published yet, so everything is under
-*Unreleased*: this is what the first one would bring if it came out today.
+What changes in Utmark, told for those who play it. The newest first.
 
-## Unreleased
+## 0.1.0 · 26 December 2026 · experimental
+
+The first public version. For macOS and, still untested, for Windows.
 
 ### The world
 
