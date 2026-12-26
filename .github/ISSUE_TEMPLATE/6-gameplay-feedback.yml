@@ -1,0 +1,66 @@
+name: "Gameplay feedback / Opinión sobre el juego"
+description: "What you enjoy, what bores you, what confuses you. / Qué disfrutas, qué te aburre, qué te confunde."
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you send this, please remove personal information**: names, passwords or keys, network addresses, and folder paths that contain your user name. Everything here is public. You can write in English or Spanish.
+
+        **Antes de enviarlo, quita la información personal**: nombres, contraseñas o claves, direcciones de red y rutas de carpetas con tu nombre de usuario. Todo lo que escribas aquí es público. Puedes escribir en español o en inglés.
+  - type: input
+    id: version
+    attributes:
+      label: "Game version / Versión del juego"
+      description: "It is shown in the main menu and in the name of the file you downloaded. / Aparece en el menú principal y en el nombre del archivo que descargaste."
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: "How long you have played / Cuánto has jugado"
+    validations:
+      required: false
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "About / Sobre"
+      options:
+        - "First hours / Primeras horas"
+        - "Survival / Supervivencia"
+        - "Building / Construcción"
+        - "Settlements / Asentamientos"
+        - "Combat / Combate"
+        - "Fishing and boats / Pesca y barcos"
+        - "Exploring / Exploración"
+        - "Menus and texts / Menús y textos"
+        - "Difficulty / Dificultad"
+        - "Other / Otro"
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: "Tell us / Cuéntanos"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "What would you change? / ¿Qué cambiarías?"
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots / Capturas"
+      description: "Optional. Check that they show nothing private. / Opcional. Comprueba que no muestran nada privado."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: "Before sending / Antes de enviar"
+      options:
+        - label: "I have removed personal information, credentials, addresses and private paths. / He quitado información personal, credenciales, direcciones y rutas privadas."
+          required: true

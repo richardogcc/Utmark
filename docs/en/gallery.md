@@ -1,0 +1,109 @@
+[Home](../../README.md) · [Español](../es/gallery.md)
+
+# Gallery
+
+Every picture was taken in the development version of the game, without retouching. Select one to see it at full size.
+
+## The land
+
+[![Evening falls over the sea, with an islet on the horizon](../../assets/screenshots/world/evening-sea.webp)](../../assets/screenshots/world/evening-sea.webp)
+
+*Evening falls over the sea, with an islet on the horizon*
+
+[![Morning mist among the pines](../../assets/screenshots/world/forest-mist.webp)](../../assets/screenshots/world/forest-mist.webp)
+
+*Morning mist among the pines*
+
+[![A storm coming in from the sea](../../assets/screenshots/world/storm.webp)](../../assets/screenshots/world/storm.webp)
+
+*A storm coming in from the sea*
+
+[![Northern lights over a snowy mountain](../../assets/screenshots/world/aurora.webp)](../../assets/screenshots/world/aurora.webp)
+
+*Northern lights over a snowy mountain*
+
+## The seasons
+
+[![Spring, with the last snow in the hollows](../../assets/screenshots/seasons/spring.webp)](../../assets/screenshots/seasons/spring.webp)
+
+*Spring, with the last snow in the hollows*
+
+[![Autumn birches at the foot of a mountain](../../assets/screenshots/seasons/autumn.webp)](../../assets/screenshots/seasons/autumn.webp)
+
+*Autumn birches at the foot of a mountain*
+
+[![A pine forest under the snow](../../assets/screenshots/seasons/winter-forest.webp)](../../assets/screenshots/seasons/winter-forest.webp)
+
+*A pine forest under the snow*
+
+## Making a living
+
+[![Setting out: this is how the game looks with everything on screen](../../assets/screenshots/survival/exploring.webp)](../../assets/screenshots/survival/exploring.webp)
+
+*Setting out: this is how the game looks with everything on screen*
+
+[![A rest by the hearth at dusk](../../assets/screenshots/survival/hearth-at-dusk.webp)](../../assets/screenshots/survival/hearth-at-dusk.webp)
+
+*A rest by the hearth at dusk*
+
+[![The pack and what can be made with what it holds](../../assets/screenshots/survival/crafting-en.webp)](../../assets/screenshots/survival/crafting-en.webp)
+
+*The pack and what can be made with what it holds*
+
+## Building
+
+[![A small house of wattle and timber by the sea](../../assets/screenshots/building/hut-by-the-sea.webp)](../../assets/screenshots/building/hut-by-the-sea.webp)
+
+*A small house of wattle and timber by the sea*
+
+[![The same house, looking towards the mountains](../../assets/screenshots/building/hut-mountains.webp)](../../assets/screenshots/building/hut-mountains.webp)
+
+*The same house, looking towards the mountains*
+
+[![The building catalogue](../../assets/screenshots/building/catalogue-en.webp)](../../assets/screenshots/building/catalogue-en.webp)
+
+*The building catalogue*
+
+## Neighbours
+
+[![The people of a hamlet, with a mountain behind](../../assets/screenshots/settlements/hamlet-people.webp)](../../assets/screenshots/settlements/hamlet-people.webp)
+
+*The people of a hamlet, with a mountain behind*
+
+[![A morning's work in the hamlet](../../assets/screenshots/settlements/hamlet-backlight.webp)](../../assets/screenshots/settlements/hamlet-backlight.webp)
+
+*A morning's work in the hamlet*
+
+[![A turf-roofed house on the shore](../../assets/screenshots/settlements/house-by-the-sea.webp)](../../assets/screenshots/settlements/house-by-the-sea.webp)
+
+*A turf-roofed house on the shore*
+
+## On the water
+
+[![A karve under sail](../../assets/screenshots/fishing/karve-side.webp)](../../assets/screenshots/fishing/karve-side.webp)
+
+*A karve under sail*
+
+[![The karve against the light](../../assets/screenshots/fishing/karve-against-the-light.webp)](../../assets/screenshots/fishing/karve-against-the-light.webp)
+
+*The karve against the light*
+
+[![Fishing with a line from a færing](../../assets/screenshots/fishing/faering-line.webp)](../../assets/screenshots/fishing/faering-line.webp)
+
+*Fishing with a line from a færing*
+
+## The hunt
+
+[![Drawing the bow at the edge of the forest](../../assets/screenshots/combat/bow.webp)](../../assets/screenshots/combat/bow.webp)
+
+*Drawing the bow at the edge of the forest*
+
+[![The same moment through the hunter's eyes, with a deer on the rise](../../assets/screenshots/combat/bow-first-person.webp)](../../assets/screenshots/combat/bow-first-person.webp)
+
+*The same moment through the hunter's eyes, with a deer on the rise*
+
+## Together
+
+[![Several players gathered at dusk](../../assets/screenshots/multiplayer/company-at-dusk.webp)](../../assets/screenshots/multiplayer/company-at-dusk.webp)
+
+*Several players gathered at dusk*

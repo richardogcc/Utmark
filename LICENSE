@@ -1,0 +1,214 @@
+Utmark — Proprietary Software License
+All Rights Reserved
+
+Copyright (c) 2026 the creator of Utmark, publicly identified on GitHub as "richardogcc"
+
+Version: draft of 26 December 2026
+
+------------------------------------------------------------------------------
+NOTICE ABOUT THIS DOCUMENT
+
+This is a draft. It has not been reviewed by a lawyer and it is not legal advice. It will be reviewed
+before any playable version of Utmark is distributed to the public, and it may change as a result.
+
+The rights holder is identified here in a provisional way, by the public name of the GitHub account
+that publishes this repository. The full legal identification will be completed in the reviewed version.
+
+The presence of this file in a public repository does not mean, by itself, that anyone has entered into
+a contract. Where the law requires acceptance, it will be requested when the Game is obtained, installed
+or first started. With or without acceptance, copyright and the other rights described here are protected
+by law.
+
+A Spanish version is available in LICENSE.es.md. Both are meant to say the same thing.
+------------------------------------------------------------------------------
+
+1. DEFINITIONS
+
+"Game" means the video game Utmark, in any version, including its programs, source code, data, worlds,
+documentation and all the content that forms part of it.
+
+"Rights Holder" means the creator and owner of Utmark, identified above.
+
+"Official Version" means a copy of the Game made available by the Rights Holder, or by someone the
+Rights Holder has authorised, through the official repository (https://github.com/richardogcc/Utmark) or
+another channel that the Rights Holder announces as official.
+
+"Content" means the models, textures, animations, sounds, music, characters, settings, stories, texts,
+interface, images and other original material of the Game.
+
+"You" means the person who obtains or uses the Game.
+
+2. OWNERSHIP
+
+2.1. The Game is licensed, not sold. The Rights Holder keeps ownership of the Game and of every right that
+is not expressly granted in this document.
+
+2.2. Publishing this repository does not make Utmark free or open-source software. The source code of the
+Game is not published here, and no licence over it is granted.
+
+2.3. GitHub's terms of service let its users view and copy ("fork") public repositories within GitHub. This
+document does not limit what those terms allow, and those terms do not grant any further right over the Game.
+
+3. WHAT YOU MAY DO WITH THE GAME
+
+3.1. The Rights Holder grants you a personal, limited, non-exclusive and non-transferable permission to
+download, install and play the Official Versions, on devices that you own or control, for your own
+non-commercial enjoyment.
+
+3.2. You may make the backup copies you need to use the Game and to keep your saved worlds safe.
+
+3.3. The worlds you create and the things you build while playing are yours to keep, copy and share. This
+does not give you ownership of the Content that appears in them.
+
+3.4. Playing with other people, including friends you invite to your world, is part of personal use.
+
+4. VIDEOS, STREAMS, SCREENSHOTS AND REVIEWS
+
+4.1. You are expressly allowed to:
+
+  a) share official links to the Game;
+  b) publish screenshots of your play sessions;
+  c) create and publish gameplay videos;
+  d) stream the Game live;
+  e) publish analyses, reviews, criticism, guides and tutorials;
+  f) use the screenshots and the logo published in this repository to illustrate any of the above.
+
+4.2. You may earn money from those videos, streams and publications through the usual systems of the
+platforms where you publish them, such as advertising, subscriptions, memberships, donations or
+sponsorship.
+
+4.3. You do not need to ask for permission first, and your opinion may be favourable or unfavourable.
+
+4.4. These permissions cover the rights that belong to the Rights Holder and that the Rights Holder is able
+to grant. They do not cover rights of other people, such as music you add yourself, and they do not allow
+you to present your work as official or to publish the Content separately from your own work, for example
+the soundtrack or the models as downloadable files.
+
+5. WHAT YOU MAY NOT DO
+
+Except where this document, the Rights Holder in writing, or the law allows it, you may not:
+
+  a) redistribute the Game's executables or installers, in whole or in part, or host copies of them;
+  b) sell, resell, rent, lend for payment or sublicense the Game;
+  c) exploit the Game commercially;
+  d) extract the Content in order to reuse it outside the Game;
+  e) publish modified versions of the Game;
+  f) decompile, disassemble or reverse engineer the Game;
+  g) remove or alter notices of authorship, copyright or third-party licences;
+  h) use the Game to harm, deceive or attack other people or their systems, or to distribute malicious software.
+
+Letters d) and f) apply only as far as the applicable law permits. They do not prevent acts that the law
+allows you to carry out without authorisation, such as those needed for interoperability, private study or
+security research within the limits set by law.
+
+6. FUTURE VERSIONS AND COMMERCIAL RIGHTS
+
+6.1. The Rights Holder may distribute free, trial, experimental or commercial versions of the Game, and may
+apply different conditions to each of them. The conditions that accompany a version are the ones that apply
+to that version.
+
+6.2. The commercial exploitation of the Game, of its Content and of works derived from them is reserved to
+the Rights Holder.
+
+6.3. A change in the conditions of later versions does not withdraw rights that you have already acquired
+over a version obtained lawfully.
+
+7. NAME AND VISUAL IDENTITY
+
+The name Utmark, its logo and its visual identity distinguish the Game. To the extent that the law protects
+them, they may not be used in a way that causes confusion about the origin of a product or service, or that
+suggests an endorsement that does not exist. You may use the name to refer to the Game. No statement is
+made here about trade mark registration.
+
+8. MODIFICATIONS
+
+8.1. You may create modifications for the Game using the official mechanisms that the Game provides for that
+purpose, and share them free of charge.
+
+8.2. A modification may contain your own original material and refer to Content of the Game. It may not
+include the Game's executables or copies of its Content beyond what the official mechanisms need.
+
+8.3. What you create remains yours. You are responsible for having the necessary rights over the material
+that you use.
+
+8.4. Modifications are not official and are used at the risk of each player. They may stop working with later
+versions.
+
+9. COMMUNITY SERVERS
+
+9.1. You may host game sessions for other people using the functions that Official Versions provide for that
+purpose, provided that:
+
+  a) you do not present the server as official;
+  b) you do not distribute the Game's executables through it;
+  c) you do not charge for access to the Game itself or sell its Content;
+  d) you comply with the law, in particular as regards personal data and the protection of minors.
+
+9.2. You may accept voluntary contributions to cover the reasonable cost of running the server, as long as
+they are not a condition for playing.
+
+9.3. Whoever runs a server is responsible for it. The Rights Holder does not supervise community servers.
+
+10. THIRD-PARTY COMPONENTS
+
+10.1. The Game includes software, typefaces and resources that belong to other people. They are listed in
+THIRD_PARTY_NOTICES.md and are governed by their own licences.
+
+10.2. This document grants no rights over those components and does not restrict the rights that their
+licences give you. If there is a contradiction regarding one of those components, its own licence prevails.
+
+11. EXPERIMENTAL VERSIONS
+
+11.1. Versions identified as experimental, alpha, beta or by a similar term are unfinished. They may contain
+errors, change without notice, lose saved progress or be incompatible with earlier or later versions.
+
+11.2. We recommend that you keep copies of your saved worlds before you try them.
+
+12. WARRANTIES
+
+12.1. To the extent that the law permits, the Game is provided "as is" and "as available", without any
+warranty beyond those established by law, including as to uninterrupted operation, absence of errors or
+compatibility with every device.
+
+12.2. This clause does not exclude or reduce any legal guarantee of conformity or any other guarantee that
+cannot be waived.
+
+13. LIABILITY
+
+13.1. To the extent that the law permits, the Rights Holder is not liable for indirect damage, loss of profit
+or loss of data arising from the use of the Game or from the impossibility of using it.
+
+13.2. Nothing in this document excludes or limits liability in cases where the law does not allow it, such as
+wilful misconduct, gross negligence, death or personal injury, or the rights of consumers.
+
+14. RIGHTS THAT CANNOT BE WAIVED
+
+14.1. This document does not affect the rights that consumer law gives you and that you cannot waive, nor the
+exceptions and limits to copyright established by law, such as quotation, parody or private copying where
+they apply.
+
+14.2. If a clause conflicts with a mandatory rule of the law that applies to you, that rule prevails.
+
+15. TERMINATION
+
+15.1. The permission in section 3 ends if you seriously breach this document. Where the breach can be
+corrected, you will be given a reasonable opportunity to correct it.
+
+15.2. When it ends you must stop using the Game and delete your copies of it. You may keep your saved worlds
+and the videos, images and publications that you made in accordance with section 4.
+
+16. GENERAL
+
+16.1. If a clause is found to be void, the remaining clauses continue to apply.
+
+16.2. Not exercising a right does not mean giving it up.
+
+16.3. The applicable law and the competent courts will be stated in the reviewed version. In all cases, the
+protection that the mandatory law of your place of residence gives you as a consumer is maintained.
+
+17. CONTACT
+
+Questions about this document and requests for permission can be raised through the official repository:
+https://github.com/richardogcc/Utmark
+
+All rights not expressly granted are reserved.

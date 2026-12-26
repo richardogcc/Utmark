@@ -1,0 +1,69 @@
+[Inicio](../../README.es.md) · [English](../en/multiplayer.md)
+
+# Multijugador
+
+> **Experimental.** Funciona en la versión de desarrollo para macOS y se ha probado con varios jugadores conectados en
+> un mismo ordenador. Todavía no se ha comprobado a fondo entre ordenadores distintos ni por Internet. La versión de
+> Windows no permite jugar con otras personas por ahora.
+
+## Cómo funciona
+
+Una persona abre su mundo y las demás se unen. Todo el mundo juega en el mundo del **anfitrión**, y se guarda en su
+ordenador. Cuando el anfitrión cierra el juego, la partida termina para todos.
+
+De origen hay sitio para **ocho jugadores**, contando al anfitrión.
+
+## Abrir tu mundo
+
+1. En el menú principal elige **Jugar juntos** y escribe tu nombre.
+2. Elige **Abrir una partida** y escoge el mundo.
+3. Pausa con **Esc**. Verás la dirección que necesitan tus amigos, algo como `192.168.1.20:27015`.
+4. Dásela.
+
+## Unirse
+
+1. Elige **Jugar juntos** y escribe tu nombre.
+2. Pon la dirección que te han dado en **Unirse a la dirección** y conecta.
+
+Necesitas la **misma versión del juego** que el anfitrión y el mismo contenido. Si no coinciden, el juego te avisa.
+
+Tu nombre puede tener hasta 32 caracteres. El mundo del anfitrión te recuerda por él, así que usa el mismo la próxima
+vez para encontrar tus cosas donde las dejaste.
+
+## Jugar desde casas distintas
+
+En la misma red basta con la dirección del menú de pausa. Desde fuera, el anfitrión tiene que permitir la conexión en
+su router: puerto **27015, UDP**, dirigido al ordenador que abre la partida. Cada router lo hace a su manera; busca en
+su manual «redirección de puertos». Tus amigos necesitarán la dirección pública del anfitrión en lugar de la local.
+
+Algunos proveedores de Internet no permiten este tipo de conexión. Utmark no ofrece servidores propios para
+evitarlo.
+
+## Jugar con seguridad
+
+- Comparte tu dirección solo con gente de confianza, y nunca en un sitio público como una incidencia o un debate.
+- Cierra el puerto del router cuando dejes de usarlo.
+- El juego recuerda la identidad de cada mundo al que te unes. Si un día te avisa de que **ha cambiado**, no entres
+  hasta que el anfitrión te confirme, por otra vía, que es correcto. La clave de su menú de pausa sirve para
+  compararla.
+
+## Qué se comparte
+
+El terreno, las construcciones, los arcones, la hora y el tiempo son los mismos para todos. Cada jugador tiene su
+propio morral, sus habilidades y sus necesidades. Si caes, solo tú puedes recoger lo que guarda tu túmulo.
+
+El anfitrión decide algunas reglas, por ejemplo si se puede usar la pesca asistida.
+
+## Cuando algo no funciona
+
+| Mensaje | Qué hacer |
+|---|---|
+| El anfitrión usa otra versión del juego | Necesitáis la misma versión |
+| El anfitrión juega con otros paquetes de contenido | Usa los mismos paquetes que el anfitrión |
+| La partida está llena | Espera a que salga alguien |
+| Ese nombre pertenece a otro jugador | Elige otro nombre |
+| Ya hay alguien jugando con ese nombre | Elige otro nombre, o espera un momento si se te acaba de cortar |
+| Conexión inestable | Acércate al router todo lo que puedas o usa un cable |
+
+Si no hay ninguna respuesta, revisa la dirección, el puerto y el cortafuegos del ordenador del anfitrión. Más en
+[Solución de problemas](troubleshooting.md).

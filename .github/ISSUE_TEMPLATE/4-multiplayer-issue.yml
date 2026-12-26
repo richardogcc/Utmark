@@ -1,0 +1,112 @@
+name: "Multiplayer issue / Problema de multijugador"
+description: "Trouble joining, connecting or playing with others. / Problemas al unirse, conectarse o jugar con otras personas."
+labels: ["multiplayer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you send this, please remove personal information**: names, passwords or keys, network addresses, and folder paths that contain your user name. Everything here is public. You can write in English or Spanish.
+
+        **Antes de enviarlo, quita la información personal**: nombres, contraseñas o claves, direcciones de red y rutas de carpetas con tu nombre de usuario. Todo lo que escribas aquí es público. Puedes escribir en español o en inglés.
+  - type: markdown
+    attributes:
+      value: |
+        **Do not write your address or your friends'.** / **No escribas tu dirección ni la de tus amigos.**
+  - type: input
+    id: version
+    attributes:
+      label: "Game version / Versión del juego"
+      description: "It is shown in the main menu and in the name of the file you downloaded. / Aparece en el menú principal y en el nombre del archivo que descargaste."
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "Operating system / Sistema operativo"
+      placeholder: "macOS 26.5, Windows 11…"
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: "Computer / Ordenador"
+      description: "Processor, graphics card and memory. / Procesador, tarjeta gráfica y memoria."
+      placeholder: "Apple M4, 24 GB"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Were you the host? / ¿Eras el anfitrión?"
+      options:
+        - "I was the host / Era el anfitrión"
+        - "I joined / Me uní"
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: "Where were the others? / ¿Dónde estaban los demás?"
+      options:
+        - "Same network / Misma red"
+        - "Over the Internet / Por Internet"
+        - "I do not know / No lo sé"
+    validations:
+      required: true
+  - type: input
+    id: players
+    attributes:
+      label: "How many players / Cuántos jugadores"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Pasos para reproducirlo"
+      placeholder: "1. \n2. \n3. "
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What you expected / Resultado esperado"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happened / Resultado obtenido"
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "How often / Frecuencia"
+      options:
+        - "Always / Siempre"
+        - "Often / A menudo"
+        - "Sometimes / A veces"
+        - "Once / Una vez"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots / Capturas"
+      description: "Optional. Check that they show nothing private. / Opcional. Comprueba que no muestran nada privado."
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Records you have already read / Registros que ya hayas revisado"
+      description: "Optional. The files are in the \"logs\" folder; see the troubleshooting guide. Remove anything private first. / Opcional. Están en la carpeta \"logs\"; mira la guía de solución de problemas. Quita antes lo privado."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: "Before sending / Antes de enviar"
+      options:
+        - label: "I have removed personal information, credentials, addresses and private paths. / He quitado información personal, credenciales, direcciones y rutas privadas."
+          required: true

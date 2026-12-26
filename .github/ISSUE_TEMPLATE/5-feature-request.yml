@@ -1,0 +1,36 @@
+name: "Feature request / Propuesta"
+description: "An idea for the game. / Una idea para el juego."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you send this, please remove personal information**: names, passwords or keys, network addresses, and folder paths that contain your user name. Everything here is public. You can write in English or Spanish.
+
+        **Antes de enviarlo, quita la información personal**: nombres, contraseñas o claves, direcciones de red y rutas de carpetas con tu nombre de usuario. Todo lo que escribas aquí es público. Puedes escribir en español o en inglés.
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea / Tu idea"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "What would it add? / ¿Qué aportaría?"
+      description: "What you miss when you play, or what it would improve. / Qué echas en falta al jugar o qué mejoraría."
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Anything else / Algo más"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: "Before sending / Antes de enviar"
+      options:
+        - label: "I have removed personal information, credentials, addresses and private paths. / He quitado información personal, credenciales, direcciones y rutas privadas."
+          required: true

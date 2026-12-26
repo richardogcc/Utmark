@@ -1,0 +1,62 @@
+[English](CHANGELOG.md) · **Español**
+
+# Novedades
+
+Lo que cambia en Utmark, contado para quien lo juega. Todavía no se ha publicado ninguna versión, así que todo está en
+*Sin publicar*: es lo que traería la primera si saliera hoy.
+
+## Sin publicar
+
+### El mundo
+
+- Mundos nacidos de una semilla, con seis tipos de tierra a elegir y uno a medida: islas, archipiélagos, tierras bajas,
+  cumbres nevadas y fiordos.
+- Montañas, ríos, lagos, playas, bosques de pinos y abedules, turberas y páramos.
+- Cuatro estaciones que cambian el paisaje, la comida y el trabajo. Los lagos se hielan y la nieve cuaja.
+- Niebla, lluvia, vendavales, tormentas eléctricas, ventiscas y auroras boreales.
+- Ciervos, liebres, jabalíes, lobos, ovejas y cuervos, cada uno con sus costumbres.
+
+### Supervivencia y fabricación
+
+- Hambre, sed, cansancio, frío y humedad, con tres niveles de dificultad.
+- Recolectar, talar, picar piedra y trabajar el terreno.
+- Del pedernal al hierro: mena de pantano, carbón vegetal, horno y fragua.
+- Cocinar, y ahumar, salar y secar para conservar la comida.
+- Huerto, colmena, gallinas, ovejas, queso, hidromiel y cerveza.
+- Ropa, armaduras y diecinueve habilidades que mejoran con el uso.
+
+### Construcción
+
+- Casas hechas pieza a pieza, con piezas que necesitan apoyo, se desgastan y se pueden reparar.
+- Muebles, hogares, bancos de trabajo, almacenes, vallas y adornos con una utilidad.
+
+### Asentamientos
+
+- Gente con un oficio, una rutina, necesidades y memoria de cómo la tratas.
+- Comercio, encargos, promesas, ayuda contratada, fiestas y comidas compartidas.
+- Asentamientos que construyen, reparan, prosperan o decaen.
+
+### Aventura
+
+- Lanza, hacha, espada, arco y escudo.
+- Túmulos con sus muertos y sus ajuares, runas y cuatro dioses a los que hacer ofrendas.
+- Once sagas y una lista de logros.
+- Juegos y pruebas: *hnefatafl*, glíma, levantamiento de piedras y tiro con arco.
+
+### En el mar y sobre el hielo
+
+- Dos embarcaciones: la færing, de remos, y el karve, de vela.
+- Pesca con caña, lanza, sedal y trampas, y a través del hielo, con ocho clases de peces.
+- Esquís, patines de hueso y un trineo para el invierno.
+
+### Jugar con otras personas (experimental)
+
+- Abre tu mundo e invita a otros, con chat, gestos y marcas de mapa compartidas.
+
+### Comodidad
+
+- Español e inglés.
+- Un tutorial aparte de tus mundos y una guía dentro del juego.
+- Subtítulos de los sonidos, destellos suaves, tamaño del texto, pesca asistida y teclas configurables.
+- Guardado automático y copias antes de actualizar un mundo.
+- Modo foto.

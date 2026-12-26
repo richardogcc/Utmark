@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Questions and conversation / Preguntas y conversación"
+    url: https://github.com/richardogcc/Utmark/discussions
+    about: "For doubts, ideas half formed and talk about the game. / Para dudas, ideas a medias y charlar sobre el juego."
+  - name: "Security problem / Problema de seguridad"
+    url: https://github.com/richardogcc/Utmark/security/advisories/new
+    about: "Tell us privately, never in an issue. / Cuéntanoslo en privado, nunca en una incidencia."
