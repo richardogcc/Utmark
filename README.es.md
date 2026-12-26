@@ -16,6 +16,15 @@
   <a href="https://github.com/richardogcc/Utmark/discussions">Comunidad</a>
 </p>
 
+<!-- launcher: written by a script -->
+<p align="center">
+  <picture><img src="assets/buttons/soon-windows.es.svg" alt="Utmark Launcher para Windows: todavía no disponible" width="300"></picture>
+  <picture><img src="assets/buttons/soon-macos.es.svg" alt="Utmark Launcher para macOS: todavía no disponible" width="300"></picture>
+</p>
+
+**Utmark Launcher está en camino.** Instalará el juego, te contará las novedades y lo mantendrá al día. Todavía no hay nada que descargar: esto no son enlaces. Mientras tanto, el juego está [más abajo](#descargas).
+<!-- /launcher -->
+
 ---
 
 En las antiguas granjas nórdicas, la *utmark* era todo lo que quedaba fuera de la cerca: bosque, páramo, costa
@@ -156,6 +165,13 @@ Para recibir el aviso de las próximas, elige **Watch → Custom → Releases** 
 | macOS (Apple silicon) | Disponible. Plataforma principal de desarrollo, jugada en un Mac |
 | Windows 10 y 11 (64 bits) | Disponible **sin probar**: una versión de desarrollo anterior se jugó en un ordenador; esta aún no se ha ejecutado en Windows. Solo para un jugador |
 | Linux | En evaluación, no disponible |
+
+### Más sobre las versiones
+
+- [Historial de versiones](https://github.com/richardogcc/Utmark/releases): todas las versiones del juego, con sus notas
+- [Novedades](CHANGELOG.es.md), contadas para quien juega
+- [Guías](docs/es/getting-started.md) y [solución de problemas](docs/es/troubleshooting.md)
+- [Descargas anteriores](https://github.com/richardogcc/Utmark/releases): los archivos de las versiones pasadas siguen en esa misma página
 
 ## Lo que necesitarás
 
