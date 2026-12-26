@@ -2,7 +2,7 @@
 
 # Instalación
 
-> Esta guía es para Utmark 0.1.0, la primera versión pública. Es **experimental**.
+> Utmark se instala con **Utmark Launcher**. Las versiones del juego son todavía **experimentales**.
 
 ## Antes de descargar
 
@@ -35,19 +35,19 @@ El número largo que obtengas tiene que coincidir con el de la lista.
 
 ## macOS
 
-1. Descarga el archivo que termina en `macOS-arm64.zip`.
-2. Haz doble clic en él para descomprimirlo.
-3. Mueve Utmark a la carpeta que prefieras, por ejemplo Aplicaciones.
-4. Ábrelo. La primera vez macOS se negará, y tendrás que permitirlo como se explica aquí abajo.
+1. Descarga [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg) y ábrelo.
+2. Arrastra Utmark Launcher sobre Aplicaciones.
+3. Ábrelo desde Aplicaciones. La primera vez macOS se negará, y tendrás que permitirlo como se explica aquí abajo.
+4. Sigue en [Instalar el juego](#instalar-el-juego).
 
 ### La primera vez en macOS
 
 Apple no ha revisado esta versión (no está *notarizada*), así que macOS la detiene. Si la descargaste de nuestra página
 de versiones y quieres abrirla:
 
-1. Abre Utmark una vez y cierra el aviso. Si te ofrece trasladarlo a la papelera, no aceptes.
+1. Abre Utmark Launcher una vez y cierra el aviso. Si te ofrece trasladarlo a la papelera, no aceptes.
 2. Abre **Ajustes del Sistema → Privacidad y seguridad** y baja hasta **Seguridad**.
-3. Junto a la línea que habla de Utmark, elige **Abrir igualmente**. El botón aparece durante una hora, más o menos,
+3. Junto a la línea que habla de Utmark Launcher, elige **Abrir igualmente**. El botón aparece durante una hora, más o menos,
    después del paso 1.
 4. Confirma con tu contraseña y elige abrirlo.
 
@@ -60,18 +60,27 @@ hacerlo.
 
 ## Windows
 
-1. Descarga el archivo que termina en `Windows-x64.zip`.
-2. Haz clic derecho en él y elige **Extraer todo**. No ejecutes el juego desde dentro del archivo comprimido.
-3. Abre la carpeta nueva e inicia `utmark.exe`. No lo separes de los archivos que lo acompañan.
+1. Descarga [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe) y ábrelo.
+2. Elige el idioma y la carpeta. No pide permisos de administrador.
+3. Abre Utmark Launcher y sigue en [Instalar el juego](#instalar-el-juego).
 
 Puede que Windows muestre un aviso azul diciendo que protegió tu PC, porque el programa no está firmado. Si lo
 descargaste de nuestra página de versiones, elige **Más información** y luego **Ejecutar de todas formas**.
 
-Esta versión para Windows es para jugar a solas, y todavía no hemos podido probarla en un ordenador con Windows. Si lo
-haces, [cuéntanos cómo ha ido](https://github.com/richardogcc/Utmark/issues/new/choose).
+El juego para Windows es para jugar a solas, y todavía no hemos podido probar ni el launcher ni esta versión en un ordenador
+con Windows. Puede que no arranquen. Si los pruebas, [cuéntanos cómo ha ido](https://github.com/richardogcc/Utmark/issues/new/choose).
 
 Si el juego no arranca, actualiza primero el controlador de la tarjeta gráfica. Hay más ideas en
 [Solución de problemas](troubleshooting.md).
+
+## Instalar el juego
+
+1. Pulsa **Ver las versiones alfa**. Utmark todavía no tiene una versión terminada, y el launcher pregunta antes de enseñarlas.
+2. Mira la carpeta y el espacio que necesita. Puedes elegir otra carpeta.
+3. Pulsa **Instalar**. El launcher descarga el juego, lo comprueba y lo deja en su sitio.
+4. Pulsa **Jugar**.
+
+Si descomprimiste la 0.1.0 a mano, después puedes borrar su carpeta: tus mundos están en otro sitio y la versión nueva los encuentra.
 
 ## Primer arranque
 
@@ -103,14 +112,17 @@ El juego guarda solo cada pocos minutos (puedes elegir la frecuencia en Ajustes)
 
 ## Actualizar
 
-1. Cierra el juego y haz una copia de tus mundos.
-2. Descarga la versión nueva y sustituye la antigua. Tus mundos están en una carpeta aparte y no se tocan.
-3. Al abrir un mundo de una versión anterior, el juego te avisa si hay que actualizarlo, te pregunta y hace antes
+1. Abre Utmark Launcher. Cuando hay una versión nueva te lo dice, con sus novedades.
+2. Copia tus mundos, si les tienes cariño: en **Herramientas**, **Copiar tus mundos**.
+3. Pulsa el botón de actualizar. Tus mundos están en una carpeta aparte y no se tocan.
+4. Al abrir un mundo de una versión anterior, el juego te avisa si hay que actualizarlo, te pregunta y hace antes
    una copia de seguridad.
+
+El launcher guarda la versión anterior, para que puedas volver a ella, y también se pone al día a sí mismo.
 
 Un mundo guardado con una versión más nueva no se abre en una más antigua. Las notas de cada versión dirán si es
 compatible con los mundos anteriores.
 
 ## Desinstalar
 
-Borra el juego. Tus mundos se quedan en el ordenador hasta que elimines su carpeta.
+En el launcher, elige **Herramientas → Desinstalar el juego**. Después quita el launcher como cualquier otro programa. Tus mundos se quedan en el ordenador hasta que elimines su carpeta.

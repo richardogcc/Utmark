@@ -8,7 +8,7 @@ Esta guía crece con los casos que nos cuentan quienes juegan.
 
 - Comprueba que tu ordenador cumple los [requisitos](installation.md#lo-que-sabemos-de-los-requisitos).
 - En macOS, la primera vez tienes que [permitirlo](installation.md#la-primera-vez-en-macos).
-- Descomprime el archivo entero antes de abrir el juego. Dentro de un archivo comprimido no funcionará.
+- En el launcher, elige **Herramientas → Verificar la instalación** y, si falta algo, **Reparar archivos**.
 - En Windows, actualiza el controlador de la tarjeta gráfica.
 - Reinicia el ordenador y prueba otra vez.
 

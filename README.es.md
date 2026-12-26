@@ -18,11 +18,11 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <picture><img src="assets/buttons/soon-windows.es.svg" alt="Utmark Launcher para Windows: todavía no disponible" width="300"></picture>
-  <picture><img src="assets/buttons/soon-macos.es.svg" alt="Utmark Launcher para macOS: todavía no disponible" width="300"></picture>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
 </p>
 
-**Utmark Launcher está en camino.** Instalará el juego, te contará las novedades y lo mantendrá al día. Todavía no hay nada que descargar: esto no son enlaces. Mientras tanto, el juego está [más abajo](#descargas).
+**Utmark Launcher 1.0.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
 ---
@@ -37,7 +37,7 @@ dice cómo vivir en el tuyo.
 
 Es un juego de supervivencia, exploración, construcción y simulación, para una persona o un grupo de amigos.
 
-> **Utmark está en desarrollo, y su primera versión pública, la 0.1.0, es experimental.** Está ahí para que la
+> **Utmark está en desarrollo, y sus versiones públicas son experimentales.** Están ahí para que las
 > pruebes, con sus asperezas. Lo que aún está por llegar se indica como tal o está en la
 > [hoja de ruta](ROADMAP.es.md).
 
@@ -139,19 +139,22 @@ Windows todavía no puede jugar con otras personas. Los detalles están en la
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, solo en macOS |
 | Cambiar el contenido del juego mediante paquetes de datos | Experimental, sin documentación pública todavía |
-| Versión pública | [0.1.0, experimental](https://github.com/richardogcc/Utmark/releases) |
+| Versión pública | [0.2.0-alpha.1, experimental](https://github.com/richardogcc/Utmark/releases) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Utmark 0.1.0 · experimental**
+**Utmark 0.2.0-alpha.1 · experimental**
 
-- **macOS:** [Utmark-v0.1.0-macOS-arm64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-macOS-arm64.zip)
-- **Windows:** [Utmark-v0.1.0-Windows-x64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-Windows-x64.zip)
+1. Descarga **Utmark Launcher**:
+   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe) ·
+   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg).
+2. Ábrelo y pulsa **Ver las versiones alfa**, porque Utmark todavía no tiene una versión terminada.
+3. Pulsa **Instalar** y, cuando acabe, **Jugar**.
 
-Ninguno de los dos sistemas conoce todavía esta versión, así que pueden avisarte la primera vez. macOS no la abrirá
+Ninguno de los dos sistemas conoce todavía el launcher, así que pueden avisarte la primera vez. macOS no lo abrirá
 hasta que lo permitas en **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**: la
 [guía de instalación](docs/es/installation.md#macos) lo explica paso a paso.
 
@@ -171,7 +174,7 @@ Para recibir el aviso de las próximas, elige **Watch → Custom → Releases** 
 - [Historial de versiones](https://github.com/richardogcc/Utmark/releases): todas las versiones del juego, con sus notas
 - [Novedades](CHANGELOG.es.md), contadas para quien juega
 - [Guías](docs/es/getting-started.md) y [solución de problemas](docs/es/troubleshooting.md)
-- [Descargas anteriores](https://github.com/richardogcc/Utmark/releases): los archivos de las versiones pasadas siguen en esa misma página
+- Descargas anteriores: 0.1.0, para descomprimir a mano ([macOS](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-macOS-arm64.zip), [Windows](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-Windows-x64.zip))
 
 ## Lo que necesitarás
 
@@ -188,7 +191,7 @@ Se juega con teclado y ratón. Por ahora, los mandos solo funcionan en los menú
 
 ## Instalar y empezar
 
-Descarga el archivo para tu sistema, descomprímelo y abre el juego. La [guía de instalación](docs/es/installation.md) lo explica paso a paso, incluido dónde se guardan tus partidas
+Descarga el launcher, ábrelo y deja que instale el juego. La [guía de instalación](docs/es/installation.md) lo explica paso a paso, incluido dónde se guardan tus partidas
 y cómo hacer copias de ellas.
 
 - [Primeros pasos](docs/es/getting-started.md): tu primer mundo, tu primera noche y lo que viene después

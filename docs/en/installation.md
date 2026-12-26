@@ -2,7 +2,7 @@
 
 # Installation
 
-> This guide is for Utmark 0.1.0, the first public version. It is **experimental**.
+> Utmark is installed with **Utmark Launcher**. The versions of the game are still **experimental**.
 
 ## Before you download
 
@@ -35,19 +35,19 @@ The long number you get has to match the one in the list.
 
 ## macOS
 
-1. Download the file that ends in `macOS-arm64.zip`.
-2. Double-click it to unpack it.
-3. Move Utmark to a folder of your choice, for example Applications.
-4. Open it. The first time macOS will refuse, and you have to allow it as explained below.
+1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
+2. Drag Utmark Launcher onto Applications.
+3. Open it from Applications. The first time macOS will refuse, and you have to allow it as explained below.
+4. Go on with [Installing the game](#installing-the-game).
 
 ### The first time on macOS
 
 Apple has not checked this version (it is not *notarised*), so macOS stops it. If you downloaded it from
 our Releases page and want to open it:
 
-1. Open Utmark once and close the warning. If it offers to move it to the Trash, do not accept.
+1. Open Utmark Launcher once and close the warning. If it offers to move it to the Trash, do not accept.
 2. Open **System Settings → Privacy & Security** and go down to **Security**.
-3. Beside the line about Utmark, choose **Open Anyway**. The button is there for about an hour after step 1.
+3. Beside the line about Utmark Launcher, choose **Open Anyway**. The button is there for about an hour after step 1.
 4. Confirm with your password and choose to open it.
 
 macOS remembers it, and from then on it opens like any other application. Holding Control while you click, the
@@ -59,18 +59,28 @@ against it.
 
 ## Windows
 
-1. Download the file that ends in `Windows-x64.zip`.
-2. Right-click it and choose **Extract all**. Do not run the game from inside the compressed file.
-3. Open the new folder and start `utmark.exe`. Do not separate it from the files beside it.
+1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe) and open it.
+2. Choose the language and the folder. It asks for no administrator.
+3. Open Utmark Launcher and go on with [Installing the game](#installing-the-game).
 
 Windows may show a blue notice saying that it protected your PC, because the program is not signed. If you
 downloaded it from our Releases page, choose **More info** and then **Run anyway**.
 
-This version for Windows is for playing alone, and we have not yet been able to try it on a Windows computer. If you do,
+The game for Windows is for playing alone, and we have not yet been able to try the launcher or this version on a Windows computer.
+They may not start. If you try them,
 [tell us how it went](https://github.com/richardogcc/Utmark/issues/new/choose).
 
 If the game does not start, update your graphics card's driver first. More ideas in
 [Troubleshooting](troubleshooting.md).
+
+## Installing the game
+
+1. Press **See the alpha versions**. Utmark has no finished version yet, and the launcher asks before showing those.
+2. Look at the folder and the room it needs. You can choose another folder.
+3. Press **Install**. The launcher downloads the game, checks it and puts it in place.
+4. Press **Play**.
+
+If you unpacked 0.1.0 by hand, you can delete its folder afterwards: your worlds are kept elsewhere and the new version finds them.
 
 ## First start
 
@@ -102,14 +112,17 @@ The game saves on its own every few minutes (you can choose how often in Setting
 
 ## Updating
 
-1. Close the game and make a copy of your worlds.
-2. Download the new version and replace the old one. Your worlds are kept in a separate folder and are not touched.
-3. When you open a world from an earlier version, the game tells you if it has to be updated, asks you, and
+1. Open Utmark Launcher. When there is a new version it says so, with its news.
+2. Copy your worlds, if you care for them: in **Tools**, **Copy your worlds**.
+3. Press the update button. Your worlds are kept in a separate folder and are not touched.
+4. When you open a world from an earlier version, the game tells you if it has to be updated, asks you, and
    makes a backup first.
+
+The launcher keeps the previous version, so that you can go back, and brings itself up to date too.
 
 A world saved with a newer version does not open in an older one. The notes of each release will say whether
 it is compatible with earlier worlds.
 
 ## Uninstalling
 
-Delete the game. Your worlds stay on your computer until you delete their folder.
+In the launcher, choose **Tools → Uninstall the game**. Then remove the launcher as any other program. Your worlds stay on your computer until you delete their folder.

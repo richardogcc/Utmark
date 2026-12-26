@@ -4,8 +4,12 @@
 
 ### Can I play it now?
 
-Yes. The first public version, 0.1.0, is on the
-[Releases page](https://github.com/richardogcc/Utmark/releases). It is experimental: expect faults and changes.
+Yes. Download Utmark Launcher from [the front page](../../README.md#downloads) and it installs the game. It is
+experimental: expect faults and changes.
+
+### Do I need the launcher?
+
+It is the way to install the game and keep it up to date. Once installed, the game can also be opened by itself.
 
 ### When will the finished game come out?
 

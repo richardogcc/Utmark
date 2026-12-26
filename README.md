@@ -18,11 +18,11 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <picture><img src="assets/buttons/soon-windows.en.svg" alt="Utmark Launcher for Windows: not available yet" width="300"></picture>
-  <picture><img src="assets/buttons/soon-macos.en.svg" alt="Utmark Launcher for macOS: not available yet" width="300"></picture>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.en.svg" alt="Download for Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.en.svg" alt="Download for macOS" width="300"></a>
 </p>
 
-**Utmark Launcher is on its way.** It will install the game, tell you what is new and keep it up to date. There is nothing to download yet: these are not links. Meanwhile, the game is [further down](#downloads).
+**Utmark Launcher 1.0.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
 ---
@@ -37,8 +37,8 @@ worlds are alike, and nobody tells you how to live in yours.
 
 It is a game of survival, exploration, building and simulation, for one player or a group of friends.
 
-> **Utmark is in development, and its first public version, 0.1.0, is experimental.** It is there for you to try,
-> with its rough edges. What is still to come is marked as such or lives in the [roadmap](ROADMAP.md).
+> **Utmark is in development, and its public versions are experimental.** They are there for you to try,
+> with their rough edges. What is still to come is marked as such or lives in the [roadmap](ROADMAP.md).
 
 ## A world that does not wait for you
 
@@ -137,19 +137,22 @@ play with others yet. The details are in the [multiplayer guide](docs/en/multipl
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, macOS only |
 | Changing the game's content through data packs | Experimental, no public documentation yet |
-| Public version | [0.1.0, experimental](https://github.com/richardogcc/Utmark/releases) |
+| Public version | [0.2.0-alpha.1, experimental](https://github.com/richardogcc/Utmark/releases) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.1.0 · experimental**
+**Utmark 0.2.0-alpha.1 · experimental**
 
-- **macOS:** [Utmark-v0.1.0-macOS-arm64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-macOS-arm64.zip)
-- **Windows:** [Utmark-v0.1.0-Windows-x64.zip](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-Windows-x64.zip)
+1. Get **Utmark Launcher**:
+   [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe) ·
+   [for macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg).
+2. Open it and press **See the alpha versions**, because Utmark has no finished version yet.
+3. Press **Install** and, when it is done, **Play**.
 
-Neither system knows this version yet, so both may warn you the first time. macOS will not open it until you
+Neither system knows the launcher yet, so both may warn you the first time. macOS will not open it until you
 allow it in **System Settings → Privacy & Security → Open Anyway**: the
 [installation guide](docs/en/installation.md#macos) explains it step by step.
 
@@ -169,7 +172,7 @@ To be told of new versions, choose **Watch → Custom → Releases** at the top 
 - [Version history](https://github.com/richardogcc/Utmark/releases): every version of the game, with its notes
 - [What is new](CHANGELOG.md), told for those who play
 - [Guides](docs/en/getting-started.md) and [troubleshooting](docs/en/troubleshooting.md)
-- [Earlier downloads](https://github.com/richardogcc/Utmark/releases): the files of older versions stay on the same page
+- Earlier downloads: 0.1.0, to unpack by hand ([macOS](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-macOS-arm64.zip), [Windows](https://github.com/richardogcc/Utmark/releases/download/v0.1.0/Utmark-v0.1.0-Windows-x64.zip))
 
 ## What you will need
 
@@ -186,7 +189,7 @@ You need a keyboard and mouse. Gamepads only work in the menus for now.
 
 ## Installing and starting out
 
-Download the file for your system, unpack it and open the game. The
+Download the launcher, open it and let it install the game. The
 [installation guide](docs/en/installation.md) explains it step by step, including where your worlds are kept
 and how to make copies of them.
 

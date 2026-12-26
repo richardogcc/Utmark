@@ -4,8 +4,12 @@
 
 ### ¿Puedo jugar ya?
 
-Sí. La primera versión pública, la 0.1.0, está en la
-[página de versiones](https://github.com/richardogcc/Utmark/releases). Es experimental: cuenta con fallos y con cambios.
+Sí. Descarga Utmark Launcher desde [la portada](../../README.es.md#descargas) y él instala el juego. Es experimental:
+cuenta con fallos y con cambios.
+
+### ¿Necesito el launcher?
+
+Es la forma de instalar el juego y tenerlo al día. Una vez instalado, el juego también se puede abrir por su cuenta.
 
 ### ¿Cuándo saldrá el juego terminado?
 
