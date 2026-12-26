@@ -56,6 +56,9 @@ The Windows version also uses:
 Portions of this software are copyright © 2026 The FreeType Project (<https://freetype.org/>). All rights
 reserved.
 
+Utmark Launcher also uses [pl_mpeg](https://github.com/phoboslab/pl_mpeg) (commit c871f2b, MIT) for the moving picture of its
+first page. The text of its licence travels with the launcher.
+
 ## Typefaces
 
 | Typeface | Copyright | Licence |
@@ -94,10 +97,11 @@ Many of these were reworked for the game. That does not change the licence of th
 ### Generated with AI
 
 - The longhouse and the campfire were generated with Google's Gemini for Utmark, and adapted for the game.
+- The song of Utmark Launcher, “Beyond the Frozen Peak”, was generated with Google's Gemini for Utmark.
 
 ## Sounds and music
 
-The music of Utmark is original and belongs to the rights holder of the game. All rights reserved.
+The music of the game is original and belongs to the rights holder of the game. All rights reserved.
 
 Many sound effects come from recordings that their authors dedicated to the public domain (CC0 1.0),
 published mainly on [OpenGameArt](https://opengameart.org/), [Freesound](https://freesound.org/) and

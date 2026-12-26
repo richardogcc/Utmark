@@ -4,6 +4,13 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## Utmark Launcher 1.1.0 · 26 December 2026
+
+- A quiet song plays in a loop while the launcher is open, with pause and volume at the top of every page. It fades away when
+  the game starts.
+- The picture behind Home moves: a karve under sail at dusk, filmed in the game. You can turn the movement off in Settings.
+- If you have the launcher already, it offers to bring itself up to date.
+
 ## 0.2.0-alpha.1 · 26 December 2026 · experimental
 
 The first version that Utmark Launcher installs. For macOS and, still untested, for Windows. Worlds of 0.1.0 open as they are.

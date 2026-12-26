@@ -4,6 +4,13 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## Utmark Launcher 1.1.0 · 26 de diciembre de 2026
+
+- Una canción tranquila suena en bucle mientras el launcher está abierto, con pausa y volumen arriba en todas las páginas. Se
+  apaga poco a poco cuando empieza el juego.
+- La imagen de Inicio se mueve: un karve a vela al atardecer, filmado en el propio juego. Puedes quitar el movimiento en Ajustes.
+- Si ya tienes el launcher, él mismo te ofrece ponerse al día.
+
 ## 0.2.0-alpha.1 · 26 de diciembre de 2026 · experimental
 
 La primera versión que instala Utmark Launcher. Para macOS y, todavía sin probar, para Windows. Los mundos de la 0.1.0 se abren
