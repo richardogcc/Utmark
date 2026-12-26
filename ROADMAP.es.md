@@ -22,14 +22,13 @@ El detalle está en las [novedades](CHANGELOG.es.md).
 
 - **Estabilidad,** con lo que nos cuente quien pruebe la primera versión pública.
 - **Windows:** falta probar la versión publicada en ordenadores reales.
-- **Jugar con amigos:** pruebas entre ordenadores distintos y por Internet.
+- **Jugar con amigos:** pruebas entre Windows y macOS, entre ordenadores distintos y por Internet.
 - **Rendimiento** y calidad de imagen en más tipos de ordenador.
 
 ## Mejoras previstas
 
 - Más variedad de animales y de asentamientos.
 - Más cosas que descubrir al explorar.
-- Multijugador en Windows.
 - Ajustar la dificultad y las primeras horas con la opinión de quienes jueguen.
 
 ## En evaluación

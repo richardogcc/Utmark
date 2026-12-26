@@ -67,8 +67,7 @@ hacerlo.
 Puede que Windows muestre un aviso azul diciendo que protegió tu PC, porque el programa no está firmado. Si lo
 descargaste de nuestra página de versiones, elige **Más información** y luego **Ejecutar de todas formas**.
 
-El juego para Windows es para jugar a solas, y todavía no hemos podido probar ni el launcher ni esta versión en un ordenador
-con Windows. Puede que no arranquen. Si los pruebas, [cuéntanos cómo ha ido](https://github.com/richardogcc/Utmark/issues/new/choose).
+Todavía no hemos podido probar ni el launcher ni esta versión en un ordenador con Windows. Puede que no arranquen. Si los pruebas, [cuéntanos cómo ha ido](https://github.com/richardogcc/Utmark/issues/new/choose).
 
 Si el juego no arranca, actualiza primero el controlador de la tarjeta gráfica. Hay más ideas en
 [Solución de problemas](troubleshooting.md).

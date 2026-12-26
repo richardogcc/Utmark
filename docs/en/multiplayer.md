@@ -2,9 +2,9 @@
 
 # Multiplayer
 
-> **Experimental.** It works in the macOS version and has been tried with several players connected on
-> one computer. It has not yet been checked thoroughly between separate computers, nor over the Internet. The
-> Windows version cannot play with others for now.
+> **Experimental.** It is there on macOS and, since 0.2.0-alpha.2, on Windows, and the two can play together. It has
+> been tried with several players connected on one Mac. It has not been checked yet with a Windows computer, nor
+> thoroughly between separate computers or over the Internet.
 
 ## How it works
 
@@ -20,10 +20,14 @@ By default there is room for **eight players**, counting the host.
 3. Pause with **Esc**. You will see the address your friends need, something like `192.168.1.20:27015`.
 4. Give it to them.
 
+The first time, the system may ask whether to allow connections. On Windows, allow them on **private networks**.
+
 ## Joining
 
 1. Choose **Play together** and write your name.
-2. Enter the address you were given in **Join at address** and connect.
+2. Enter the address you were given in **Join at address** and connect. The name of the computer works too, and `:27015` may be left out.
+
+The host's island loads by itself: you do not need a world with the same seed.
 
 You need the **same version of the game** as the host and the same content. If they do not match, the game tells you.
 
@@ -57,6 +61,7 @@ The host decides some rules, for example whether assisted fishing may be used.
 
 | Message | What to do |
 |---|---|
+| No answer from that address | Check the address, that the game is open, and the firewall of the host's computer |
 | The host runs another version of the game | Both of you need the same version |
 | The host plays with other content packs | Use the same packs as the host |
 | The game is full | Wait for somebody to leave |

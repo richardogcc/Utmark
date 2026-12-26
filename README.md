@@ -126,25 +126,25 @@ midsummer bonfire, or sitting down to play the lyre.
 You can open your world to friends and share everything in it: the building, the harvest and the bad nights.
 The world belongs to whoever opens it and is saved on that computer.
 
-Multiplayer works in the macOS version and is still **experimental**. It has been tried with
-several players connected on one computer, but not yet widely over the Internet. The Windows version cannot
-play with others yet. The details are in the [multiplayer guide](docs/en/multiplayer.md).
+Multiplayer is there on macOS and, since 0.2.0-alpha.2, on Windows, and the two can play together. It is still
+**experimental**: it has been tried with several players connected on one Mac, but not yet with a Windows
+computer, nor widely over the Internet. The details are in the [multiplayer guide](docs/en/multiplayer.md).
 
 ## Where the game stands
 
 | | State |
 |---|---|
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
-| Playing with friends | Experimental, macOS only |
+| Playing with friends | Experimental, on macOS and Windows |
 | Changing the game's content through data packs | Experimental, no public documentation yet |
-| Public version | [0.2.0-alpha.1, experimental](https://github.com/richardogcc/Utmark/releases) |
+| Public version | [0.2.0-alpha.2, experimental](https://github.com/richardogcc/Utmark/releases) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.2.0-alpha.1 · experimental**
+**Utmark 0.2.0-alpha.2 · experimental**
 
 1. Get **Utmark Launcher**:
    [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-Windows-x64.exe) ·
@@ -164,7 +164,7 @@ To be told of new versions, choose **Watch → Custom → Releases** at the top 
 | Platform | State |
 |---|---|
 | macOS (Apple silicon) | Available. Main development platform, played on one Mac |
-| Windows 10 and 11 (64-bit) | Available **untested**: an earlier development version was played on one computer; this one has not been run on Windows yet. Single player only |
+| Windows 10 and 11 (64-bit) | Available **untested**: an earlier development version was played on one computer; this one has not been run on Windows yet |
 | Linux | Under evaluation, not available |
 
 ### More about the versions

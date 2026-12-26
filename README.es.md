@@ -127,9 +127,9 @@ hoguera de verano o sentarse a tocar la lira.
 Puedes abrir tu mundo a tus amigos y compartirlo todo: la obra, la cosecha y las malas noches. El mundo es de
 quien lo abre y se guarda en su ordenador.
 
-El multijugador funciona en la versión para macOS y todavía es **experimental**. Se ha probado con
-varios jugadores conectados en un mismo ordenador, pero aún no de forma amplia por Internet. La versión de
-Windows todavía no puede jugar con otras personas. Los detalles están en la
+El multijugador está en macOS y, desde la 0.2.0-alpha.2, también en Windows, y se puede jugar entre los dos. Todavía es
+**experimental**: se ha probado con varios jugadores conectados en un mismo Mac, pero aún no con un ordenador
+con Windows ni de forma amplia por Internet. Los detalles están en la
 [guía del multijugador](docs/es/multiplayer.md).
 
 ## En qué punto está el juego
@@ -137,16 +137,16 @@ Windows todavía no puede jugar con otras personas. Los detalles están en la
 | | Estado |
 |---|---|
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
-| Jugar con amigos | Experimental, solo en macOS |
+| Jugar con amigos | Experimental, en macOS y Windows |
 | Cambiar el contenido del juego mediante paquetes de datos | Experimental, sin documentación pública todavía |
-| Versión pública | [0.2.0-alpha.1, experimental](https://github.com/richardogcc/Utmark/releases) |
+| Versión pública | [0.2.0-alpha.2, experimental](https://github.com/richardogcc/Utmark/releases) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Utmark 0.2.0-alpha.1 · experimental**
+**Utmark 0.2.0-alpha.2 · experimental**
 
 1. Descarga **Utmark Launcher**:
    [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-Windows-x64.exe) ·
@@ -166,7 +166,7 @@ Para recibir el aviso de las próximas, elige **Watch → Custom → Releases** 
 | Plataforma | Estado |
 |---|---|
 | macOS (Apple silicon) | Disponible. Plataforma principal de desarrollo, jugada en un Mac |
-| Windows 10 y 11 (64 bits) | Disponible **sin probar**: una versión de desarrollo anterior se jugó en un ordenador; esta aún no se ha ejecutado en Windows. Solo para un jugador |
+| Windows 10 y 11 (64 bits) | Disponible **sin probar**: una versión de desarrollo anterior se jugó en un ordenador; esta aún no se ha ejecutado en Windows |
 | Linux | En evaluación, no disponible |
 
 ### Más sobre las versiones

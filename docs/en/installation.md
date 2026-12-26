@@ -66,7 +66,7 @@ against it.
 Windows may show a blue notice saying that it protected your PC, because the program is not signed. If you
 downloaded it from our Releases page, choose **More info** and then **Run anyway**.
 
-The game for Windows is for playing alone, and we have not yet been able to try the launcher or this version on a Windows computer.
+We have not yet been able to try the launcher or this version on a Windows computer.
 They may not start. If you try them,
 [tell us how it went](https://github.com/richardogcc/Utmark/issues/new/choose).
 

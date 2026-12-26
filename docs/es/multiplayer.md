@@ -2,9 +2,9 @@
 
 # Multijugador
 
-> **Experimental.** Funciona en la versión para macOS y se ha probado con varios jugadores conectados en
-> un mismo ordenador. Todavía no se ha comprobado a fondo entre ordenadores distintos ni por Internet. La versión de
-> Windows no permite jugar con otras personas por ahora.
+> **Experimental.** Está en macOS y, desde la 0.2.0-alpha.2, también en Windows, y se puede jugar entre los dos. Se ha
+> probado con varios jugadores conectados en un mismo Mac. Todavía no se ha comprobado con un ordenador con Windows,
+> ni a fondo entre ordenadores distintos o por Internet.
 
 ## Cómo funciona
 
@@ -20,10 +20,14 @@ De origen hay sitio para **ocho jugadores**, contando al anfitrión.
 3. Pausa con **Esc**. Verás la dirección que necesitan tus amigos, algo como `192.168.1.20:27015`.
 4. Dásela.
 
+La primera vez, el sistema puede preguntar si permites las conexiones. En Windows, permítelas en **redes privadas**.
+
 ## Unirse
 
 1. Elige **Jugar juntos** y escribe tu nombre.
-2. Pon la dirección que te han dado en **Unirse a la dirección** y conecta.
+2. Pon la dirección que te han dado en **Unirse a la dirección** y conecta. También sirve el nombre del ordenador, y `:27015` se puede omitir.
+
+La isla del anfitrión se carga sola: no necesitas un mundo con la misma semilla.
 
 Necesitas la **misma versión del juego** que el anfitrión y el mismo contenido. Si no coinciden, el juego te avisa.
 
@@ -58,6 +62,7 @@ El anfitrión decide algunas reglas, por ejemplo si se puede usar la pesca asist
 
 | Mensaje | Qué hacer |
 |---|---|
+| Nadie responde en esa dirección | Revisa la dirección, que la partida esté abierta y el cortafuegos del ordenador del anfitrión |
 | El anfitrión usa otra versión del juego | Necesitáis la misma versión |
 | El anfitrión juega con otros paquetes de contenido | Usa los mismos paquetes que el anfitrión |
 | La partida está llena | Espera a que salga alguien |

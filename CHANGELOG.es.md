@@ -4,6 +4,21 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## 0.2.0-alpha.2 · 26 de diciembre de 2026 · experimental
+
+En Windows ya se puede jugar con otras personas, también con quien tenga un Mac. Para macOS y, todavía sin probar, para Windows. Los
+mundos de versiones anteriores se abren tal como están.
+
+- Windows: **Jugar juntos**, para abrir una partida o unirse a otra, también entre Windows y macOS.
+- Al unirte se carga sola la isla del anfitrión. El nombre de un ordenador sirve como dirección, se recuerda la última y, si no se
+  puede entrar, el mensaje dice qué revisar.
+- Mundo nuevo: Sorpréndeme enseña el siguiente mundo al momento, y los mapas llegan cinco o seis veces antes. Puedes volver a los mundos
+  que has visto, marcar tus favoritos y usar una palabra como semilla.
+- Se puede pescar desde un barco, y una piedra de guarda te dice cómo están los muertos, también de día.
+- Las casas de paja de los asentamientos se apoyan en el suelo, el dintel de los túmulos es una sola piedra larga y quien recibe un
+  golpe ya no se vuelve una figura blanca.
+- Crear un mundo y abrirlo tardan más de un segundo menos.
+
 ## Utmark Launcher 1.1.0 · 26 de diciembre de 2026
 
 - Una canción tranquila suena en bucle mientras el launcher está abierto, con pausa y volumen arriba en todas las páginas. Se

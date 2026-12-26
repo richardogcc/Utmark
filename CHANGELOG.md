@@ -4,6 +4,21 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## 0.2.0-alpha.2 · 26 December 2026 · experimental
+
+Windows can play together with others now, with Macs too. For macOS and, still untested, for Windows. Worlds of earlier versions
+open as they are.
+
+- Windows: **Play together**, to host a game or join one, also between Windows and macOS.
+- Joining a game loads the host's island by itself. The name of a computer works as an address, the last one is remembered, and when a
+  game cannot be joined the message says what to check.
+- A new world: Surprise me shows the next world at once, and the maps come five or six times sooner. You can go back through the worlds
+  you have seen, mark your favourites, and use a word as a seed.
+- You can fish from a boat, and a ward-stone tells how the dead are, by day too.
+- The thatched houses of the settlements stand on their ground, the lintel of a barrow is one long stone, and whoever is struck no
+  longer turns into a white figure.
+- Making a new world and opening one take over a second less.
+
 ## Utmark Launcher 1.1.0 · 26 December 2026
 
 - A quiet song plays in a loop while the launcher is open, with pause and volume at the top of every page. It fades away when

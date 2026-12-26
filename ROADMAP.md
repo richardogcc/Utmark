@@ -22,14 +22,13 @@ The detail is in the [changelog](CHANGELOG.md).
 
 - **Stability,** with what those who try the first public version tell us.
 - **Windows:** the published version has yet to be tested on real computers.
-- **Playing with friends:** testing between separate computers and over the Internet.
+- **Playing with friends:** testing between Windows and macOS, between separate computers and over the Internet.
 - **Performance** and image quality on more kinds of computer.
 
 ## Planned improvements
 
 - More variety of animals and settlements.
 - More things to discover while exploring.
-- Multiplayer on Windows.
 - Adjusting the difficulty and the first hours with the opinions of those who play.
 
 ## Under evaluation
