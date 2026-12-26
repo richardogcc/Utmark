@@ -35,7 +35,7 @@ The long number you get has to match the one in the list.
 
 ## macOS
 
-1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
+1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
 2. Drag Utmark Launcher onto Applications.
 3. Open it from Applications. The first time macOS will refuse, and you have to allow it as explained below.
 4. Go on with [Installing the game](#installing-the-game).
@@ -59,7 +59,7 @@ against it.
 
 ## Windows
 
-1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.0.0/Utmark-Launcher-Windows-x64.exe) and open it.
+1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-Windows-x64.exe) and open it.
 2. Choose the language and the folder. It asks for no administrator.
 3. Open Utmark Launcher and go on with [Installing the game](#installing-the-game).
 
