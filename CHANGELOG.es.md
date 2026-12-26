@@ -4,6 +4,22 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## 0.2.0-alpha.1 · 26 de diciembre de 2026 · experimental
+
+La primera versión que instala Utmark Launcher. Para macOS y, todavía sin probar, para Windows. Los mundos de la 0.1.0 se abren
+tal como están.
+
+- Una página con la versión que tienes, si hay otra más nueva y qué trajo cada una. Mira una vez al día, no envía nada sobre
+  ti y se puede desactivar.
+- Se oyen el casco de un barco a vela, el trineo sobre sus patines, las tijeras de esquilar y la manivela del pozo.
+- En los mundos nuevos, ningún árbol tapa una piedra rúnica ni crece en medio de un barco o de un círculo de piedra.
+
+## Utmark Launcher 1.0.0 · 26 de diciembre de 2026
+
+- Instala el juego, te cuenta las novedades, lo mantiene al día y lo inicia, sin nada que descomprimir a mano.
+- Comprueba cada archivo, repara una instalación dañada y permite volver a la versión que tenías antes.
+- Nunca toca tus mundos. En español y en inglés.
+
 ## 0.1.0 · 26 de diciembre de 2026 · experimental
 
 La primera versión pública. Para macOS y, todavía sin probar, para Windows.

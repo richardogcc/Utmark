@@ -4,6 +4,21 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## 0.2.0-alpha.1 · 26 December 2026 · experimental
+
+The first version that Utmark Launcher installs. For macOS and, still untested, for Windows. Worlds of 0.1.0 open as they are.
+
+- A page with the version you have, whether there is a newer one, and what each version brought. It looks once a day, sends
+  nothing about you, and can be turned off.
+- You can hear a hull under sail, a sledge on its runners, the shears at work and the crank of a well.
+- In new worlds, no tree hides a runestone, or stands in the middle of a stone ship or a stone circle.
+
+## Utmark Launcher 1.0.0 · 26 December 2026
+
+- Installs the game, tells you what is new, keeps it up to date and starts it, with nothing to unpack by hand.
+- Checks every file, repairs a damaged installation, and goes back to the version you had before.
+- Never touches your worlds. In English and Spanish.
+
 ## 0.1.0 · 26 December 2026 · experimental
 
 The first public version. For macOS and, still untested, for Windows.
