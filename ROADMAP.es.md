@@ -21,7 +21,7 @@ El detalle está en las [novedades](CHANGELOG.es.md).
 ## En desarrollo activo
 
 - **La primera versión pública para macOS:** últimos retoques, estabilidad y preparación del paquete.
-- **Windows:** el juego se compila y falta probarlo en ordenadores reales.
+- **Windows:** una versión anterior se ha jugado en un ordenador; falta probar la actual, en ese y en otros.
 - **Jugar con amigos:** pruebas entre ordenadores distintos y por Internet.
 - **Rendimiento** y calidad de imagen en más tipos de ordenador.
 

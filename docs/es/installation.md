@@ -16,8 +16,8 @@ otros sitios, por favor.
 | | macOS | Windows |
 |---|---|---|
 | **Requisito técnico confirmado** | macOS 26 o posterior, en un Mac con Apple silicon compatible con Metal 4 | Windows 10 u 11, de 64 bits, con tarjeta gráfica y controlador compatibles con Vulkan 1.3 |
-| **Hardware probado** | Apple M4 con 24 GB de memoria | Ninguno todavía |
-| **Sin verificar** | Otros Mac con Apple silicon | Cualquier configuración |
+| **Hardware probado** | Apple M4 con 24 GB de memoria | Windows 11, AMD Ryzen 7 5700X y NVIDIA GeForce RTX 3060 Ti, con una versión de desarrollo anterior |
+| **Sin verificar** | Otros Mac con Apple silicon | Windows 10 y cualquier otra configuración |
 
 Los Mac con procesador Intel no son compatibles. No publicamos un hardware mínimo ni recomendado porque no hemos
 probado suficientes ordenadores como para hacerlo con honestidad.

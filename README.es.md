@@ -146,7 +146,7 @@ Para recibir el aviso, elige **Watch → Custom → Releases** en la parte super
 | Plataforma | Estado |
 |---|---|
 | macOS (Apple silicon) | Plataforma principal de desarrollo |
-| Windows 10 y 11 (64 bits) | En preparación. Compila, pero aún no se ha probado en un ordenador real |
+| Windows 10 y 11 (64 bits) | En preparación. Una versión de desarrollo anterior se ha jugado en un ordenador; la actual aún no se ha probado ahí |
 | Linux | En evaluación, no disponible |
 
 ## Lo que necesitarás
@@ -158,7 +158,7 @@ muy pocos ordenadores, y preferimos decirlo a inventar una tabla.
 |---|---|---|
 | Sistema | macOS 26 o posterior | Windows 10 u 11, de 64 bits |
 | Ordenador | Mac con Apple silicon y compatible con Metal 4 | Tarjeta gráfica y controlador con Vulkan 1.3 |
-| Probado en | Apple M4 con 24 GB de memoria | Sin probar todavía |
+| Probado en | Apple M4 con 24 GB de memoria | Windows 11, AMD Ryzen 7 5700X y NVIDIA GeForce RTX 3060 Ti, con una versión de desarrollo anterior |
 
 Se juega con teclado y ratón. Por ahora, los mandos solo funcionan en los menús.
 

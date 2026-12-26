@@ -21,7 +21,7 @@ The detail is in the [changelog](CHANGELOG.md).
 ## In active development
 
 - **The first public version for macOS:** finishing touches, stability and packaging.
-- **Windows:** the game builds, and it has to be tested on real computers.
+- **Windows:** an earlier version has been played on one computer; the current one has to be tested, there and on others.
 - **Playing with friends:** testing between separate computers and over the Internet.
 - **Performance** and image quality on more kinds of computer.
 

@@ -145,7 +145,7 @@ To be told, choose **Watch → Custom → Releases** at the top of this page.
 | Platform | State |
 |---|---|
 | macOS (Apple silicon) | Main development platform |
-| Windows 10 and 11 (64-bit) | In preparation. It builds, but has not been tested on a real computer yet |
+| Windows 10 and 11 (64-bit) | In preparation. An earlier development version has been played on one computer; the current one has not been tested there yet |
 | Linux | Under evaluation, not available |
 
 ## What you will need
@@ -157,7 +157,7 @@ tested on very few computers, and we would rather say so than invent a table.
 |---|---|---|
 | System | macOS 26 or later | Windows 10 or 11, 64-bit |
 | Computer | Mac with Apple silicon and Metal 4 support | Graphics card and driver with Vulkan 1.3 |
-| Tested on | Apple M4 with 24 GB of memory | Not tested yet |
+| Tested on | Apple M4 with 24 GB of memory | Windows 11, AMD Ryzen 7 5700X and NVIDIA GeForce RTX 3060 Ti, with an earlier development version |
 
 You need a keyboard and mouse. Gamepads only work in the menus for now.
 
