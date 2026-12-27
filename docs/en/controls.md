@@ -70,7 +70,7 @@ Utmark is played with keyboard and mouse. Gamepads only work in the menus for no
 | **.** held | Keep the notices on screen |
 | **N** and **Backspace** | Next and previous lesson, in the tutorial |
 
-In the guide, use **Ctrl+Tab** and **Ctrl+Shift+Tab** or the shoulder buttons to change section. **Page Up** and **Page Down** scroll a long article. **Esc** steps back. The corner cross closes the guide. Softer flashes also keeps notices still.
+In the guide, use **Ctrl+Tab** and **Ctrl+Shift+Tab** or the shoulder buttons to change section. **Page Up** and **Page Down** scroll a long article. Press **Esc** once to close the guide and return to play or Pause. **Backspace** and **Back** revisit an earlier entry. The right face button on a controller and the corner cross also close the guide. Unassigned side mouse buttons go back and forward. In the search field Backspace deletes text. Softer flashes also keeps notices still.
 
 Saved bindings take priority. Check Settings → Controls if J still opens Progression.
 

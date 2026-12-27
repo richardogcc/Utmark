@@ -25,7 +25,7 @@
 **Utmark Launcher 1.3.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
-**Official Launcher 1.3.0** · The game remains in [Alpha 0.2.0-alpha.7](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.7).
+**Official Launcher 1.3.0** · The game remains in [Alpha 0.2.0-alpha.8](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.8).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -146,6 +146,8 @@ computer, nor widely over the Internet. The details are in the [multiplayer guid
 
 Press **J** to look up places, plants and animals you discover. Use the star to save favourites. Open quests with **L**, notices with **I** and progression with **O**. Use **Ctrl+Tab** or the shoulder buttons to visit all six sections.
 
+Press **Esc** once to close the guide and return to play or Pause. **Backspace** and **Back** revisit an earlier entry.
+
 <img src="assets/screenshots/journal/journal.png" alt="The wet valleys" width="100%">
 
 <img src="assets/screenshots/journal/deer.png" alt="Red deer" width="32%"> <img src="assets/screenshots/journal/trout.png" alt="Brown trout" width="32%"> <img src="assets/screenshots/journal/fern.png" alt="Fern" width="32%">
@@ -163,14 +165,14 @@ Press **J** to look up places, plants and animals you discover. Use the star to 
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
 | Changing the game's content through data packs | [Guides and examples](https://github.com/richardogcc/Utmark-Mods) |
-| Public version | [0.2.0-alpha.7, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.7) |
+| Public version | [0.2.0-alpha.8, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.8) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.2.0-alpha.7 · Alpha**
+**Utmark 0.2.0-alpha.8 · Alpha**
 
 1. Get **Utmark Launcher**:
    [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.3.0/Utmark-Launcher-Windows-x64.exe) ·

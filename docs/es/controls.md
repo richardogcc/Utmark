@@ -70,7 +70,7 @@ Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús po
 | **.** mantenida | Dejar los avisos en pantalla |
 | **N** y **Retroceso** | Lección siguiente y anterior, en el tutorial |
 
-En el cuaderno, usa **Ctrl+Tab** y **Ctrl+Mayús+Tab** o los botones superiores del mando para cambiar de sección. **Re Pág** y **Av Pág** desplazan una ficha larga. **Esc** vuelve atrás. La cruz de la esquina cierra el cuaderno. La opción de destellos suaves evita el movimiento de los avisos.
+En el cuaderno, usa **Ctrl+Tab** y **Ctrl+Mayús+Tab** o los botones superiores del mando para cambiar de sección. **Re Pág** y **Av Pág** desplazan una ficha larga. Pulsa **Esc** una vez para cerrar el cuaderno y volver al juego o a Pausa. **Retroceso** y **Volver** sirven para consultar la ficha anterior. El botón frontal derecho del mando y el aspa también cierran el cuaderno. Los botones laterales del ratón sin asignar permiten volver y avanzar. Dentro del buscador, Retroceso borra texto. La opción de destellos suaves evita el movimiento de los avisos.
 
 Las asignaciones guardadas tienen prioridad. Revisa Ajustes → Controles si J aún abre Progresión.
 

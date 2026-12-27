@@ -4,6 +4,29 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.8](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.8)
+
+**game-v0.2.0-alpha.8** · alpha · build 3644 · `0656633eb`
+
+27 December 2026 · Utmark 0.2.0-alpha.8
+
+### Close the journal with one press
+
+- Press **Esc** to close the field guide from any of its six sections. If you opened it from Pause, you return to Pause. If you opened it while playing, you regain control of your character. You can also use the right face button on a controller or press the active section’s shortcut again.
+- Use **Backspace** or **Back** to revisit an entry. Backspace still deletes text in search. Unassigned side mouse buttons go back and forward.
+- The guide remembers your place in each section. Try browsing several entries, following a link to Progression and pressing Esc once.
+
+### Other controls
+
+- Selecting coordinates no longer adds a step when closing the map. Esc dismisses an open dropdown or cancels an active pin edit first.
+- Esc also cancels a salvage confirmation, a pending administrator confirmation or a mod choice without carrying out the action.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 7. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.7](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.7)
 
 **game-v0.2.0-alpha.7** · alpha · build 3631 · `d171a82d0`

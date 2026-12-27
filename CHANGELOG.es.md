@@ -4,6 +4,29 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.8](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.8)
+
+**game-v0.2.0-alpha.8** · alpha · compilación 3644 · `0656633eb`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.8
+
+### Cierra el Diario con una pulsación
+
+- Pulsa **Esc** para cerrar el cuaderno desde cualquiera de sus seis secciones. Si lo abriste en pausa, volverás a Pausa. Si lo abriste durante la partida, recuperarás el control del personaje. También puedes pulsar el botón frontal derecho del mando o repetir el atajo de la sección.
+- Para volver a una ficha anterior usa **Retroceso** o **Volver**. En el buscador, Retroceso borra texto. Los botones laterales del ratón permiten volver y avanzar si no tienen otra asignación.
+- El cuaderno recuerda dónde estabas en cada sección. Prueba a consultar varias fichas, seguir un enlace a Progresión y pulsar Esc una vez.
+
+### Otros controles
+
+- Seleccionar coordenadas ya no obliga a pulsar Esc dos veces para cerrar el mapa. Si hay un desplegable abierto o estás editando un marcador, Esc cancela ese paso primero.
+- Esc también cancela una confirmación de desguace, una acción administrativa pendiente de confirmación o una elección de un mod sin ejecutar la acción.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 7. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.7](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.7)
 
 **game-v0.2.0-alpha.7** · alpha · compilación 3631 · `d171a82d0`
