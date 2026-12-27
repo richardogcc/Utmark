@@ -4,6 +4,34 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.13](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.13)
+
+**game-v0.2.0-alpha.13** · alpha · compilación 3712 · `bc0510eeb`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.13
+
+### Cortar madera en la ladera
+
+- Tala un árbol, quita las ramas y corta el fuste desde un lado. El tramo se separa cuando llega el hacha. Si la pendiente cruza la dirección de la madera, puedes ver cómo gira la corteza mientras el leño baja unos centímetros.
+- Oirás el filo del hacha en el punto de impacto y el crujido de las fibras donde se abre el corte. Los troncos grandes crujen con un sonido más grave y largo.
+- El terreno y los obstáculos influyen en el recorrido. En terreno llano el leño se queda en su sitio. Junto a una roca se tiene en cuenta el costado de la madera al buscar apoyo.
+
+### Recoger desde los extremos
+
+- Apunta cerca de cualquiera de los cortes de un leño largo y pulsa E. Antes podía aparecer el aviso de que no había nada. La mano sigue el punto elegido.
+- Si estás demasiado lejos, acércate al centro del tramo. El alcance sigue siendo de tres metros y el morral debe tener espacio.
+
+### Límites de esta prueba
+
+- El giro tras el corte es breve. El desplazamiento lateral llega como máximo a 26 cm y se detiene ante un paso dudoso. La madera que flota conserva su apoyo en el agua. La corriente aún no la arrastra.
+- Al cargar una partida o entrar en una sesión ya empezada, verás los tramos cortados en su posición de reposo.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 12. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.12](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.12)
 
 **game-v0.2.0-alpha.12** · alpha · compilación 3703 · `a26c511bc`

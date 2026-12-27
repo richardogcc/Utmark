@@ -4,6 +4,34 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.13](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.13)
+
+**game-v0.2.0-alpha.13** · alpha · build 3712 · `bc0510eeb`
+
+28 December 2026 · Utmark 0.2.0-alpha.13
+
+### Cutting wood on a hillside
+
+- Fell a tree, limb it and cut the trunk from the side. The section parts as the axe lands. If the slope runs across the grain, watch the bark turn as the log rolls a short way downhill.
+- Listen for the axe where the blade hits and the fibres breaking where the cut opens. Larger stems give a deeper, longer crack.
+- The ground and nearby obstacles affect how far the log goes. It stays put on level ground. The rounded side of the wood now counts when a boulder supports it.
+
+### Picking up logs by the ends
+
+- Aim near either cut face of a long log and press E. You could previously get an empty ground message there. Your hand follows the point you chose.
+- If the log is out of reach, step closer to its middle. The reach remains three metres and you still need space in your bag.
+
+### Limits of this build
+
+- A short roll covers up to 26 cm across the grain. The log stops if the path is uncertain. Floating wood stays supported by the water. It does not yet drift with the current.
+- When you load a save or join a session in progress, cut sections appear at rest.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 12. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.12](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.12)
 
 **game-v0.2.0-alpha.12** · alpha · build 3703 · `a26c511bc`

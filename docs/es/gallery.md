@@ -52,6 +52,10 @@ El paisaje acompaña la descarga. Abre **Novedades → Versiones** para consulta
 
 *Acércate por un lado para cortar los leños. Si el morral está lleno, la madera se queda donde cayó.*
 
+[![En la ladera del valle, un tramo de madera se aparta unos centímetros al soltarse del tronco.](../../assets/screenshots/survival/downhill.webp)](../../assets/screenshots/survival/downhill.webp)
+
+*En la ladera del valle, un tramo de madera se aparta unos centímetros al soltarse del tronco.*
+
 [![Con el hacha en la derecha, la mano izquierda se cierra al recoger un leño de abedul.](../../assets/screenshots/survival/pickup.webp)](../../assets/screenshots/survival/pickup.webp)
 
 *Con el hacha en la derecha, la mano izquierda se cierra al recoger un leño de abedul.*
