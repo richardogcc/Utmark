@@ -4,6 +4,30 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.9](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.9)
+
+**game-v0.2.0-alpha.9** · alpha · build 3668 · `cb7b9bd7c`
+
+27 December 2026 · Utmark 0.2.0-alpha.9
+
+### The weight of a jump
+
+- Try jumping at a walk and then at a run. In first person the view dips briefly on dry ground, with a deeper dip after a harder fall. A small step down does not trigger it.
+- In third person your pose carries through the top of a jump, touchdown and the end of a swim. In co-op your companions' feet now meet the ground with the stance you see.
+- Head bob is still optional. Turn on “Softer flashes, no shaking” to avoid walking bob, the landing dip and head movement when striking a tree.
+
+### Sound and performance
+
+- Leaving deep water or returning to your character no longer plays the sound of an earlier landing. Jumping into shallow water still makes a single splash.
+- Repeated terrain edits reuse nearby plant data while checking which plants and trees are still there. This reduces the work done during construction.
+- We are still checking tree felling on slopes. Some trunks or log sections can end up partly below the ground.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 8. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.8](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.8)
 
 **game-v0.2.0-alpha.8** · alpha · build 3644 · `0656633eb`

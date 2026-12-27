@@ -4,6 +4,30 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.9](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.9)
+
+**game-v0.2.0-alpha.9** · alpha · compilación 3668 · `cb7b9bd7c`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.9
+
+### El peso del salto
+
+- Prueba a saltar primero al caminar y después en carrera. En primera persona la vista baja brevemente al tocar tierra. La intensidad depende de la caída. Bajar un escalón pequeño no activa este movimiento.
+- En tercera persona se conserva la postura al pasar del salto a la caída, al apoyar los pies y al salir del agua. En cooperativo el apoyo de los pies cambia a la vez que la postura que ves.
+- «Balanceo al caminar» sigue siendo opcional. Activa «Destellos suaves, sin sacudidas» si prefieres evitar el balanceo, el impulso de la caída y el movimiento de cabeza al golpear un árbol.
+
+### Sonido y rendimiento
+
+- Al salir de aguas profundas o recuperar el control del personaje, los pasos ya no reproducen el golpe de una caída anterior. Saltar a un vado sigue produciendo un solo chapoteo.
+- Al modificar repetidamente el terreno, el juego reutiliza los datos de las plantas cercanas y vuelve a comprobar qué árboles y plantas siguen ahí. Esto reduce el trabajo durante las obras.
+- Seguimos revisando la tala en pendientes. Algunos troncos o fragmentos pueden quedar parcialmente bajo el suelo.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 8. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.8](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.8)
 
 **game-v0.2.0-alpha.8** · alpha · compilación 3644 · `0656633eb`
