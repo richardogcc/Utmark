@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.6](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.6)
+
+**game-v0.2.0-alpha.6** · alpha · build 3625 · `bce07917d`
+
+27 December 2026 · Utmark 0.2.0-alpha.6
+
+### From the sea to the mountains
+
+- The crest that welcomes you to the Launcher now opens the island menu. The landscape remains visible. In a short window the crest makes room for your game controls.
+- The field guide and the Launcher share symbols, charcoal and brush marks. To read the chronicles and return to an older version, open News in Launcher 1.3.0.
+
+### Crops and performance
+
+- Mod crops that allow sowing in frost can now be planted in dormant beds. Standard crops retain their seasonal requirements.
+- The interface reuses its illustrations. The Mac menu was checked at two sizes. You may still see occasional hitches while exploring. Online mod catalogue downloads remain closed.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 5. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark Launcher 1.3.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0)
 
 **launcher-v1.3.0** · stable · build 3621 · `20da36000`

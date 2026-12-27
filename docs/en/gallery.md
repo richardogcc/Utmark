@@ -8,9 +8,11 @@ Screenshots of the game and Launcher. Select one to see it at full size.
 
 The landscape stays in view as you download. Open **News → Versions** for earlier builds. Choose mods for new worlds in **Profiles**. Find game repair in **Settings → Tools**.
 
-<img src="../../assets/screenshots/launcher/home-en.png" width="49%" alt="Launcher Home"> <img src="../../assets/screenshots/launcher/news-en.png" width="49%" alt="The Alpha 5 chronicle">
+<img src="../../assets/screenshots/launcher/home-en.png" width="49%" alt="Launcher Home"> <img src="../../assets/screenshots/launcher/news-en.png" width="49%" alt="The Alpha 6 chronicle">
 
 <img src="../../assets/screenshots/launcher/settings-es.png" width="49%" alt="Launcher settings in Spanish"> <img src="../../assets/screenshots/launcher/handoff.png" width="49%" alt="Opening the game">
+
+<img src="../../assets/screenshots/launcher/menu-en.png" width="100%" alt="Island menu">
 
 ## The land
 

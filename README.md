@@ -25,13 +25,13 @@
 **Utmark Launcher 1.3.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
-**Official Launcher 1.3.0** · The game remains in [Alpha 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5).
+**Official Launcher 1.3.0** · The game remains in [Alpha 0.2.0-alpha.6](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.6).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
 The landscape stays in view as you download. Open **News → Versions** for earlier builds. Choose mods for new worlds in **Profiles**. Find game repair in **Settings → Tools**.
 
-<img src="assets/screenshots/launcher/home-en.png" width="49%" alt="Launcher Home"> <img src="assets/screenshots/launcher/news-en.png" width="49%" alt="The Alpha 5 chronicle">
+<img src="assets/screenshots/launcher/home-en.png" width="49%" alt="Launcher Home"> <img src="assets/screenshots/launcher/menu-en.png" width="49%" alt="Island menu">
 
 ---
 
@@ -163,14 +163,14 @@ Press **J** to look up places, plants and animals you discover. Use the star to 
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
 | Changing the game's content through data packs | [Guides and examples](https://github.com/richardogcc/Utmark-Mods) |
-| Public version | [0.2.0-alpha.5, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5) |
+| Public version | [0.2.0-alpha.6, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.6) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.2.0-alpha.5 · Alpha**
+**Utmark 0.2.0-alpha.6 · Alpha**
 
 1. Get **Utmark Launcher**:
    [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.3.0/Utmark-Launcher-Windows-x64.exe) ·

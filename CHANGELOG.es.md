@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.6](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.6)
+
+**game-v0.2.0-alpha.6** · alpha · compilación 3625 · `bce07917d`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.6
+
+### Del mar a las montañas
+
+- El emblema que ves en el Launcher ahora abre también el menú de la isla. El paisaje sigue a la vista. Al reducir la ventana, el emblema deja espacio a los controles de la partida.
+- El cuaderno y el Launcher comparten los símbolos, la textura de carbón y las marcas de selección. Para leer las crónicas y volver a una versión anterior abre Novedades en el Launcher 1.3.0.
+
+### Cultivos y rendimiento
+
+- Los cultivos de mods que permiten la siembra con heladas ya se pueden plantar en bancales en reposo. Se mantienen los requisitos de temporada de los cultivos normales.
+- Se reutilizan las ilustraciones de la interfaz. En Mac se comprobó el menú a dos tamaños. Todavía puede haber tirones al explorar. El catálogo de mods en línea sigue cerrado.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 5. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark Launcher 1.3.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0)
 
 **launcher-v1.3.0** · stable · compilación 3621 · `20da36000`
