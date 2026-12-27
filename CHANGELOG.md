@@ -4,6 +4,25 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.7](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.7)
+
+**game-v0.2.0-alpha.7** · alpha · build 3631 · `d171a82d0`
+
+27 December 2026 · Utmark 0.2.0-alpha.7
+
+### Control Center
+
+- Visit Players, Inventories or Quests and return to Summary to make a backup. The clock and host actions now run independently of player selection.
+- Save now reports when the write completes. Save and back up waits for verification and displays the backup name. If the connection drops, check the operation status before repeating it.
+- Player selection can be cleared and resets on disconnect. Item kits, carving and painting forms have been corrected. Settlement warnings include coordinates.
+- Errors include an explanation and diagnostic details. Reopen any active panel after updating.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 6. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.6](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.6)
 
 **game-v0.2.0-alpha.6** · alpha · build 3625 · `bce07917d`

@@ -4,6 +4,25 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.7](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.7)
+
+**game-v0.2.0-alpha.7** · alpha · compilación 3631 · `d171a82d0`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.7
+
+### Control Center
+
+- Puedes volver de Jugadores, Inventarios o Misiones a Resumen y guardar una copia sin que la acción herede el jugador seleccionado. El reloj y las acciones del anfitrión también funcionan por separado.
+- Guardar ahora indica cuándo termina la escritura. Guardar y hacer copia espera a que se verifique la copia y muestra su nombre. Si pierdes la conexión, comprueba los resultados antes de repetir una operación.
+- El selector permite quitar al jugador y se limpia si se desconecta. Se han corregido los lotes de objetos y los formularios para tallar y pintar. Los avisos de asentamientos incluyen coordenadas.
+- Los errores incluyen una explicación y detalles de diagnóstico. Si tenías el panel abierto, vuelve a abrirlo después de actualizar.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 6. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.6](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.6)
 
 **game-v0.2.0-alpha.6** · alpha · compilación 3625 · `bce07917d`
