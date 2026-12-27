@@ -4,6 +4,30 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.3.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0)
+
+**launcher-v1.3.0** · stable · compilación 3621 · `20da36000`
+
+27 de diciembre de 2026 · Utmark Launcher 1.3.0
+
+### De la costa al cuaderno
+
+- Inicio deja el paisaje a la vista mientras instalas, actualizas y juegas. Al descargar, puedes consultar el tamaño, el avance, la velocidad y, cuando hay una medida fiable, el tiempo restante.
+- Abre Novedades para leer las crónicas ilustradas y elegir Versiones. Perfiles tiene acceso propio. En Ajustes encontrarás Herramientas, donde puedes verificar y reparar el juego.
+- Al importar un archivo .utmod se distingue el código Lua de las reglas de temporada. Revisa los permisos antes de autorizar scripts. La instalación local está disponible. El catálogo en línea sigue cerrado.
+
+### Rendimiento y arranque
+
+- La película se detiene al ocultar Inicio y se libera al jugar. Usa vídeo AV1 por hardware en Mac compatibles con Metal y un decodificador portátil en otros equipos. En Ajustes puedes elegir una imagen fija.
+- Cada inicio espera una nueva respuesta del juego. Si se cierra demasiado pronto, el Launcher vuelve a ofrecerte las opciones de recuperación.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. El Launcher tiene una única línea oficial. Elige Alfa en Ajustes para probar el juego. Se conservan perfiles, partidas y rutas.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- Probado en Mac M4. La aplicación no está notarizada. Windows se ha compilado de forma cruzada, sin Authenticode. Quedan pendientes Windows nativo y una partida entre dos equipos reales. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Esta actualización del Launcher mantiene el protocolo 118, el generador 22, el formato de guardado 18, la API de paquetes 1, Lua 5.4.9 y la API de scripts preliminar 1.0.0-rc.3 del juego.
+
 ## [Utmark 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5)
 
 **game-v0.2.0-alpha.5** · alpha · compilación 3603 · `502461005`

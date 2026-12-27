@@ -4,7 +4,7 @@
 
 > Utmark is installed with **Utmark Launcher**. The versions of the game are still **experimental**.
 
-**Official Launcher 1.2.0** · The game remains in [Alpha 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5).
+**Official Launcher 1.3.0** · The game remains in [Alpha 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -47,7 +47,7 @@ The long number you get has to match the one in the list.
 
 ## macOS
 
-1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
+1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.3.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
 2. Drag Utmark Launcher onto Applications.
 3. Open it from Applications. The first time macOS will refuse, and you have to allow it as explained below.
 4. Go on with [Installing the game](#installing-the-game).
@@ -71,7 +71,7 @@ against it.
 
 ## Windows
 
-1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-Windows-x64.exe) and open it.
+1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.3.0/Utmark-Launcher-Windows-x64.exe) and open it.
 2. Choose the language and the folder. It asks for no administrator.
 3. Open Utmark Launcher and go on with [Installing the game](#installing-the-game).
 
@@ -125,7 +125,7 @@ The game saves on its own every few minutes (you can choose how often in Setting
 ## Updating
 
 1. Open Utmark Launcher. When there is a new version it says so, with its news.
-2. Copy your worlds, if you care for them: in **Tools**, **Copy your worlds**.
+2. Copy your worlds, if you care for them: in **Settings → Tools**, **Copy your worlds**.
 3. Press the update button. Your worlds are kept in a separate folder and are not touched.
 4. When you open a world from an earlier version, the game tells you if it has to be updated, asks you, and
    makes a backup first.
@@ -137,4 +137,4 @@ it is compatible with earlier worlds.
 
 ## Uninstalling
 
-In the launcher, choose **Tools → Uninstall the game**. Then remove the launcher as any other program. Your worlds stay on your computer until you delete their folder.
+In the launcher, choose **Settings → Tools → Uninstall the game**. Then remove the launcher as any other program. Your worlds stay on your computer until you delete their folder.

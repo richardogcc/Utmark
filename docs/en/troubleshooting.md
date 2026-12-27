@@ -8,7 +8,7 @@ This guide grows with the cases that players tell us about.
 
 - Check that your computer meets the [requirements](installation.md#what-we-know-about-requirements).
 - On macOS, the first time you have to [allow it](installation.md#the-first-time-on-macos).
-- In the launcher, choose **Tools → Check the installation** and, if something is missing, **Repair files**.
+- In the launcher, choose **Settings → Tools → Check the installation** and, if something is missing, **Repair files**.
 - On Windows, update the graphics card's driver.
 - Restart the computer and try again.
 

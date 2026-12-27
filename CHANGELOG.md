@@ -4,6 +4,30 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.3.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0)
+
+**launcher-v1.3.0** · stable · build 3621 · `20da36000`
+
+27 December 2026 · Utmark Launcher 1.3.0
+
+### From the coast to the field guide
+
+- Home keeps the landscape in view while you install, update and play. See transfer size, progress, speed and an estimated time remaining when enough data is available.
+- Read illustrated chronicles and reach Versions from News. Profiles has its own tab. Open Tools in Settings to verify or repair the game.
+- Local .utmod imports now distinguish Lua from seasonal rules. Check the permissions before allowing scripts. Local installation is available. The online catalogue remains closed.
+
+### Performance and startup
+
+- Leaving Home pauses the film. Starting the game frees the film and its decoder. Compatible Macs use hardware AV1 through Metal. Other systems use a portable decoder. Select a still image in Settings.
+- Each launch waits for a new answer from the game. If the game closes too soon, the Launcher returns with recovery options.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 to update automatically. Earlier versions may ask you to press Update. The Launcher has one official line. Choose Alpha in Settings to try the game. Profiles, saves and paths stay in place.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- Tested on Mac M4. The app is unnotarised. Windows is cross-compiled without Authenticode. Native Windows and a session across two real machines are pending. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher update leaves the game on protocol 118, generator 22, save format 18, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+
 ## [Utmark 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5)
 
 **game-v0.2.0-alpha.5** · alpha · build 3603 · `502461005`

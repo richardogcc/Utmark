@@ -2,7 +2,15 @@
 
 # Galería
 
-Todas las imágenes se han tomado en la versión de desarrollo del juego, sin retoques. Elige una para verla a tamaño completo.
+Capturas del juego y del Launcher. Pulsa una imagen para verla a tamaño completo.
+
+## Del mar al cuaderno
+
+El paisaje acompaña la descarga. Abre **Novedades → Versiones** para consultar las ediciones anteriores. En **Perfiles** eliges los mods de los nuevos mundos. Busca la reparación del juego en **Ajustes → Herramientas**.
+
+<img src="../../assets/screenshots/launcher/home-es.png" width="49%" alt="Inicio del Launcher"> <img src="../../assets/screenshots/launcher/news-es.png" width="49%" alt="Crónica de la Alpha 5">
+
+<img src="../../assets/screenshots/launcher/settings-es.png" width="49%" alt="Ajustes del Launcher"> <img src="../../assets/screenshots/launcher/handoff.png" width="49%" alt="Al abrir el juego">
 
 ## La tierra
 
