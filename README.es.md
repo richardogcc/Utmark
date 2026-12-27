@@ -25,6 +25,10 @@
 **Utmark Launcher 1.1.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
+**Pruebas de diciembre** · [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3) y [Launcher 1.2.0-alpha.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1).
+Para gestionar mods, instala el Launcher de pruebas para [Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0-alpha.1/Utmark-Launcher-Windows-x64.exe) o [macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0-alpha.1/Utmark-Launcher-macOS-arm64.dmg) y selecciona **Alfa**.
+Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
+
 ---
 
 En las antiguas granjas nórdicas, la *utmark* era todo lo que quedaba fuera de la cerca: bosque, páramo, costa
@@ -132,21 +136,29 @@ El multijugador está en macOS y, desde la 0.2.0-alpha.2, también en Windows, y
 con Windows ni de forma amplia por Internet. Los detalles están en la
 [guía del multijugador](docs/es/multiplayer.md).
 
+## Diario y misiones
+
+Pulsa **J** para buscar lo que has descubierto y guardar favoritos. Con **L** puedes seguir una misión y ver la recompensa. Abre **I** para recuperar un aviso que haya desaparecido.
+
+<img src="assets/screenshots/journal/journal.png" alt="Descubrimientos favoritos" width="49%"> <img src="assets/screenshots/journal/quests.png" alt="Objetivo y recompensas" width="49%">
+
+<img src="assets/screenshots/journal/tracking.png" alt="Seguimiento de una misión en el mundo" width="100%">
+
 ## En qué punto está el juego
 
 | | Estado |
 |---|---|
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
-| Cambiar el contenido del juego mediante paquetes de datos | Experimental, sin documentación pública todavía |
-| Versión pública | [0.2.0-alpha.2, experimental](https://github.com/richardogcc/Utmark/releases) |
+| Cambiar el contenido del juego mediante paquetes de datos | [Guías y ejemplos](https://github.com/richardogcc/Utmark-Mods) |
+| Versión pública | [0.2.0-alpha.3, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Utmark 0.2.0-alpha.2 · experimental**
+**Utmark 0.2.0-alpha.3 · Alpha**
 
 1. Descarga **Utmark Launcher**:
    [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-Windows-x64.exe) ·

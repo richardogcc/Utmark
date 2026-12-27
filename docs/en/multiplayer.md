@@ -25,14 +25,29 @@ The first time, the system may ask whether to allow connections. On Windows, all
 ## Joining
 
 1. Choose **Play together** and write your name.
-2. Enter the address you were given in **Join at address** and connect. The name of the computer works too, and `:27015` may be left out.
+2. Select a local game or double-click to join. You can also save favourites.
+3. If it is missing, enter the address you were given in **Join at address** and connect. The name of the computer works too, and `:27015` may be left out.
 
 The host's island loads by itself: you do not need a world with the same seed.
 
 You need the **same version of the game** as the host and the same content. If they do not match, the game tells you.
 
-Your name can have up to 32 characters. The host's world remembers you by it, so use the same one next time to find
-your things where you left them.
+Your character is tied to your installation's identity. Use `/nick Name` to rename it.
+Choose **New character** only to start another. Keep your identity key private.
+
+Alpha.3 uses protocol 118 and generator 22. Review versions and content if the host uses mods.
+A separate profile preserves your own selection. You can cancel and install trusted packages manually.
+
+### Dedicated server and local network
+
+Discovery uses UDP 47778 on the local network. Hide your game or use `--no-lan-announce` to opt out.
+The list shows active sessions. Saved worlds stay on the hosting computer.
+
+The game includes the server. In the Windows game folder open PowerShell and run
+`.\utmark_server.exe --content content --port 27015 --user-dir "$env:LOCALAPPDATA\Utmark-Trial"`.
+On Mac, from the folder containing Utmark.app, use
+`./Utmark.app/Contents/MacOS/utmark_server --content Utmark.app/Contents/Resources/content --port 27015 --user-dir "$HOME/Utmark-Trial"`.
+Use a separate writable user directory and stop the server before updating.
 
 ## Playing from different homes
 

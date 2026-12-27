@@ -10,7 +10,7 @@ The keys mentioned are the default ones. The full list is in [Controls](controls
 ## Your character
 
 There is no character editor at the moment. You begin with a set figure and what changes your look is what you
-wear: cloaks, hoods, boots, leather, mail or a helmet. You only choose a name when you play with others.
+wear: cloaks, hoods, boots, leather, mail or a helmet. Change your name under Settings → Profile.
 
 ## Your first world
 
@@ -77,7 +77,7 @@ The pack shows what you can make with what you carry. Many things need something
 Iron is a journey in itself. You need bog ore, charcoal from a clamp and a bloomery to turn them into bars. After
 that come axes, swords, spears, helmets and mail.
 
-If you want to know how something is made, press **J**. The guide shows each object and what it takes.
+Press **J** to search your discoveries and save favourites. Press **L** to follow a quest and see its reward. Open **I** to revisit a notice after it disappears.
 
 ## Building
 

@@ -61,10 +61,16 @@ Utmark is played with keyboard and mouse. Gamepads only work in the menus for no
 | Key | Action |
 |---|---|
 | **M** | Map |
-| **J** | Guide: what there is and how it is made |
+| **J** | Journal, search and favourites |
+| **L** | Quests, tracking and rewards |
+| **I** | Notice history and filters |
+| **O** | Progression |
+| **F8** | Mark an issue during an active local playtest |
 | **Y** | Year wheel, with its seasons and feasts |
 | **.** held | Keep the notices on screen |
 | **N** and **Backspace** | Next and previous lesson, in the tutorial |
+
+Saved bindings take priority. Check Settings → Controls if J still opens Progression.
 
 ## With others
 

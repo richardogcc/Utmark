@@ -84,7 +84,7 @@ y sus descargas.
 
 ### ¿Puedo hacer modificaciones?
 
-El juego puede cargar paquetes de datos, pero es una función experimental y todavía no tiene documentación pública.
+Sí. Usa el [Launcher de pruebas](installation.md) y archivos .utmod de confianza. Prueba los [ejemplos](https://github.com/richardogcc/Utmark-Mods) en un perfil y mundo aparte. Los scripts Lua necesitan aprobación para ese paquete. El catálogo de descargas sigue cerrado.
 
 ### ¿Mis mundos servirán en versiones futuras?
 

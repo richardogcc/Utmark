@@ -25,14 +25,29 @@ La primera vez, el sistema puede preguntar si permites las conexiones. En Window
 ## Unirse
 
 1. Elige **Jugar juntos** y escribe tu nombre.
-2. Pon la dirección que te han dado en **Unirse a la dirección** y conecta. También sirve el nombre del ordenador, y `:27015` se puede omitir.
+2. Selecciona una partida de la red local o haz doble clic para entrar. También puedes marcar favoritas.
+3. Si no aparece, pon la dirección que te han dado en **Unirse a la dirección** y conecta. También sirve el nombre del ordenador, y `:27015` se puede omitir.
 
 La isla del anfitrión se carga sola: no necesitas un mundo con la misma semilla.
 
 Necesitas la **misma versión del juego** que el anfitrión y el mismo contenido. Si no coinciden, el juego te avisa.
 
-Tu nombre puede tener hasta 32 caracteres. El mundo del anfitrión te recuerda por él, así que usa el mismo la próxima
-vez para encontrar tus cosas donde las dejaste.
+El personaje está vinculado a la identidad de tu instalación. Usa `/nick Nombre` para cambiar el nombre.
+Elige **Nuevo personaje** solo si quieres empezar otro. Conserva tu clave de identidad en privado.
+
+La alpha.3 usa el protocolo 118 y el generador 22. Revisa versiones y contenido si el anfitrión usa mods.
+Un perfil separado deja intacta tu selección personal. Puedes cancelar e instalar manualmente los paquetes de confianza.
+
+### Servidor dedicado y red local
+
+El descubrimiento usa UDP 47778 en la red local. Puedes ocultar tu partida o usar `--no-lan-announce`.
+La lista muestra partidas en curso. Los mundos guardados se quedan en el equipo que los aloja.
+
+El servidor viene instalado con el juego. Desde la carpeta del juego en Windows abre PowerShell y ejecuta
+`.\utmark_server.exe --content content --port 27015 --user-dir "$env:LOCALAPPDATA\Utmark-Prueba"`.
+En Mac, desde la carpeta que contiene Utmark.app, usa
+`./Utmark.app/Contents/MacOS/utmark_server --content Utmark.app/Contents/Resources/content --port 27015 --user-dir "$HOME/Utmark-Prueba"`.
+Usa un directorio escribible aparte y detén el servidor antes de actualizar.
 
 ## Jugar desde casas distintas
 

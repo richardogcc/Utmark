@@ -4,6 +4,15 @@
 
 > Utmark is installed with **Utmark Launcher**. The versions of the game are still **experimental**.
 
+**December preview** · [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3) and [Launcher 1.2.0-alpha.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1).
+To manage mods, install the preview Launcher for [Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0-alpha.1/Utmark-Launcher-Windows-x64.exe) or [macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0-alpha.1/Utmark-Launcher-macOS-arm64.dmg) and choose **Alpha**.
+Keep a copy of your alpha.2 world before upgrading it to format 18.
+
+The stable Launcher can get the game on the Alpha channel. Use the links above to switch the Launcher itself to the preview.
+Experimental requires separate confirmation. This release ran on an M4 Mac. Windows x64 was cross-compiled on Mac and awaits native testing.
+
+**Games → Update** makes a backup before converting. To return to alpha.2, keep the newer world separate and use the format 17 backup.
+
 ## Before you download
 
 Utmark is published only on the

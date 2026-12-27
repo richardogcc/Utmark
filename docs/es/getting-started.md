@@ -10,8 +10,7 @@ Las teclas que se mencionan son las que vienen de serie. La lista completa está
 ## Tu personaje
 
 Por ahora no hay un editor de personajes. Empiezas con una figura dada, y lo que cambia tu aspecto es lo que llevas
-puesto: capas, capuchas, botas, cuero, cota de malla o un yelmo. Solo eliges un nombre cuando juegas con otras
-personas.
+puesto: capas, capuchas, botas, cuero, cota de malla o un yelmo. Cambia tu nombre en Ajustes → Perfil.
 
 ## Tu primer mundo
 
@@ -80,7 +79,7 @@ El morral muestra lo que puedes hacer con lo que llevas. Muchas cosas necesitan 
 El hierro es un viaje en sí mismo. Necesitas mena de pantano, carbón de una carbonera y un horno que los convierta en
 barras. Después vienen hachas, espadas, lanzas, yelmos y cotas de malla.
 
-Si quieres saber cómo se hace algo, pulsa **J**. La guía muestra cada objeto y lo que hace falta.
+Pulsa **J** para buscar lo que has descubierto y guardar favoritos. Con **L** puedes seguir una misión y ver la recompensa. Abre **I** para recuperar un aviso que haya desaparecido.
 
 ## Construir
 

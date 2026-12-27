@@ -14,6 +14,7 @@ It can already be played, and it will keep changing.
 - Building piece by piece and working the ground.
 - Settlements with people, trades, trade and errands.
 - Barrows, sagas, boats, fishing, winter travel and games.
+- Dedicated server, LAN discovery, journal, quests and [mod examples](https://github.com/richardogcc/Utmark-Mods).
 - Tutorial, guide and settings for comfort, in English and Spanish.
 
 The detail is in the [changelog](CHANGELOG.md).
@@ -37,8 +38,6 @@ We like these, but have not decided whether or how to do them.
 
 - Playing entirely with a gamepad.
 - Linux.
-- A server that stays open without a host playing.
-- Public documentation for making data packs.
 - More languages.
 
 Would you like to weigh in? Come to [Discussions](https://github.com/richardogcc/Utmark/discussions).

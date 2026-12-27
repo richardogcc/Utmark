@@ -4,6 +4,62 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3)
+
+**game-v0.2.0-alpha.3** · alpha · compilación 3587 · `ac0c6a232`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.3
+
+### Qué probar
+
+- Abre el diario con **J**. Busca una entrada descubierta, márcala como favorita y vuelve a tu mundo para comprobar que sigue ahí.
+- Pulsa **L**, elige una misión y sigue un objetivo en pantalla. Consulta requisitos, recompensas y las alternativas de las promesas.
+- Con **I** revisas avisos. Puedes silenciar los informativos sin ocultar peligros. **O** abre la progresión. Consulta las teclas guardadas en Ajustes si ya tenías una asignación distinta.
+
+### Jugabilidad y rendimiento
+
+- El agua sigue los cortes en las orillas. Los ríos lejanos se ven más continuos. Arrastra una presa flotante a tierra con **E**.
+- Apunta al muro desde el interior para cubrir la habitación. La hierba alta deja de atravesar los suelos bajo techo.
+- Se reutilizan cálculos de vegetación y del seguimiento de misiones. Aún puede haber tirones al entrar en zonas nuevas.
+
+### Jugar juntos y mods
+
+- En **Jugar juntos**, selecciona una partida de la red local o haz doble clic para entrar. También puedes usar la dirección manual. Guarda favoritas o desactiva los anuncios de tu partida.
+- Para cambiar tu nombre sin cambiar de personaje, usa **Esc → Ajustes → Perfil** o `/nick Nombre`. Conserva la clave de identidad de tu instalación.
+- Revisa los paquetes requeridos por el anfitrión antes de entrar con un perfil separado. Instala los archivos que falten desde una fuente de confianza. La descarga del catálogo sigue cerrada.
+- El [Launcher de pruebas](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1) gestiona perfiles, permisos y paquetes locales. El juego incluye el servidor dedicado y `utmark-mod`. API de packs 1, Lua 5.4.9, API de scripts 1.0.0-rc.3 en pruebas.
+
+### Instalación y compatibilidad
+
+- Selecciona **Alfa** en el Launcher. Los archivos .utpack son para el actualizador. Para jugar juntos hay que actualizar anfitrión, servidor y clientes al protocolo 118, con generador 22 y los mismos mods de simulación.
+- **Partidas → Actualizar** convierte el formato 17 al 18 con copia previa. Puedes aplazarlo. Si vuelves a la alpha.2, restaura la copia de formato 17 y conserva aparte la partida actualizada.
+- macOS 26 o posterior con Apple Silicon. Sin notarización. Si macOS lo bloquea, comprueba el origen antes de permitirlo en Privacidad y seguridad.
+- Windows 10 y 11 x64, compilación cruzada sin firma de Windows. Pendientes la ejecución nativa y la prueba entre un PC y un Mac reales. Usa copias para las pruebas.
+
+## [Utmark Launcher 1.2.0-alpha.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1)
+
+**launcher-v1.2.0-alpha.1** · alpha · compilación 3587 · `ac0c6a232`
+
+27 de diciembre de 2026 · Utmark Launcher 1.2.0-alpha.1
+
+### Novedades y correcciones
+
+- En **Mods**, instala archivos .utmod locales, revisa dependencias y conflictos y repara paquetes. Crea y duplica perfiles, intercámbialos con archivos .utprofile y consulta qué necesita cada mundo.
+- Revisa los permisos de cada script. Un paquete modificado requiere otra aprobación. Si algo falla, prueba el inicio sin mods o sin scripts.
+- La recuperación de instalaciones interrumpidas protege el contenido en uso. El fondo animado de Inicio se ha vuelto a grabar con más detalle. Puedes desactivar el movimiento en Ajustes.
+- **Ajustes → Alfa** busca versiones de prueba del juego y recuerda tu elección. Experimental queda separado y requiere confirmación.
+
+### Qué probar
+
+Instala el Launcher de pruebas con el DMG o el EXE. El Launcher estable mantiene su propio canal. Selecciona Alfa para el juego. Con Utmark 0.2.0-alpha.3, importa una receta en un perfil nuevo, actívala y abre una partida de prueba. Comprueba después el inicio sin mods.
+
+### Compatibilidad y límites
+
+- Los .utpack los usa el actualizador. Los ejemplos se instalan a mano mientras siga cerrado el catálogo de descargas.
+- El Launcher deja la conversión de mundos al juego. La alpha.3 pasa del formato 17 al 18 con copia previa. Todos los jugadores necesitan protocolo 118 y generador 22. Packs API 1, Lua 5.4.9, API de scripts 1.0.0-rc.3.
+- macOS 26 o posterior con Apple Silicon. Arrastra la aplicación a Aplicaciones. Sin notarización. Si se bloquea, comprueba el origen antes de permitirla en Privacidad y seguridad.
+- Windows 10 y 11 x64, instalador y aplicación de compilación cruzada sin firma de Windows. Falta probar en Windows y jugar entre un PC y un Mac físicos.
+
 ## 0.2.0-alpha.2 · 26 de diciembre de 2026 · experimental
 
 En Windows ya se puede jugar con otras personas, también con quien tenga un Mac. Para macOS y, todavía sin probar, para Windows. Los

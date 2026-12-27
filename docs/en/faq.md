@@ -84,7 +84,7 @@ its guides and its downloads.
 
 ### Can I make modifications?
 
-The game can load data packs, but it is an experimental feature and has no public documentation yet.
+Yes. Use the [preview Launcher](installation.md) and trusted .utmod files. Try the [examples](https://github.com/richardogcc/Utmark-Mods) with a separate profile and world. Lua scripts require approval for that package. Catalogue downloads remain closed.
 
 ### Will my worlds still work in future versions?
 

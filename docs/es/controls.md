@@ -61,10 +61,16 @@ Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús po
 | Tecla | Acción |
 |---|---|
 | **M** | Mapa |
-| **J** | Guía: qué hay y cómo se hace |
+| **J** | Diario, búsquedas y favoritos |
+| **L** | Misiones, seguimiento y recompensas |
+| **I** | Historial de avisos y filtros |
+| **O** | Progresión |
+| **F8** | Marcar una incidencia durante una prueba local activa |
 | **Y** | Rueda del año, con sus estaciones y fiestas |
 | **.** mantenida | Dejar los avisos en pantalla |
 | **N** y **Retroceso** | Lección siguiente y anterior, en el tutorial |
+
+Las asignaciones guardadas tienen prioridad. Revisa Ajustes → Controles si J aún abre Progresión.
 
 ## Con otras personas
 

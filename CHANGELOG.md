@@ -4,6 +4,62 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3)
+
+**game-v0.2.0-alpha.3** · alpha · build 3587 · `ac0c6a232`
+
+27 December 2026 · Utmark 0.2.0-alpha.3
+
+### Try this first
+
+- Press **J** for the journal. Find a discovery, mark it as a favourite and check it again after returning to your world.
+- Press **L**, select a quest and follow a goal on screen. Check requirements, rewards and the alternative ways of keeping a promise.
+- **I** opens notice history. Mute information cards while keeping danger warnings. **O** opens progression. Check Settings if an existing binding takes priority.
+
+### Gameplay and performance
+
+- Water follows cuts in the bank. Distant rivers look more continuous. Use **E** to tow floating prey ashore.
+- Aim at the wall from inside to roof the room. Tall grass stays out of roofed interiors.
+- Vegetation and quest tracking reuse calculations. Entering new areas can still cause occasional hitches.
+
+### Play together and mods
+
+- In **Play together**, select a local game or double-click to join. You can still enter an address, save favourites or hide your game from the list.
+- Change names and keep your character with **Esc → Settings → Profile** or `/nick Name`. Keep your installation's identity key safe.
+- Review the host's required packs before joining with a separate profile. Install missing files from a trusted source. Online catalogue downloads remain closed.
+- The [preview Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1) manages profiles, permissions and local packs. The game includes the dedicated server and `utmark-mod`. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+
+### Installation and compatibility
+
+- Choose **Alpha** in the Launcher. The updater handles .utpack files. Update hosts, servers and guests to protocol 118, generator 22 and matching simulation mods.
+- **Games → Update** converts format 17 to 18 with a backup. You can postpone this step. If you go back to alpha.2, restore the format 17 backup and keep the upgraded world separate.
+- macOS 26 or later on Apple silicon. The app is unnotarised. If blocked, check its origin before allowing it under Privacy & Security.
+- Windows 10 and 11 x64, cross-compiled without a Windows signature. Native Windows and real PC-to-Mac play are pending. Use copies for testing.
+
+## [Utmark Launcher 1.2.0-alpha.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1)
+
+**launcher-v1.2.0-alpha.1** · alpha · build 3587 · `ac0c6a232`
+
+27 December 2026 · Utmark Launcher 1.2.0-alpha.1
+
+### Changes and fixes
+
+- In **Mods**, install local .utmod files, review dependencies and conflicts and repair packages. Create or duplicate profiles, exchange .utprofile files and see which packs each world needs.
+- Check script permissions. A changed package requires fresh approval. Try launching without mods or without scripts if something goes wrong.
+- Recovery from interrupted installations protects content in use. Home has a more detailed animated background. Turn off motion in Settings if you prefer.
+- **Settings → Alpha** looks for game previews and remembers your choice. Experimental requires separate confirmation.
+
+### Try this first
+
+Install the preview Launcher with the DMG or EXE. The stable Launcher follows its own update channel. Choose Alpha for the game. With Utmark 0.2.0-alpha.3, import a recipe into a new profile, enable it and open a test world. Then try starting without mods.
+
+### Compatibility and limits
+
+- The updater handles .utpack files. Install examples by hand while catalogue downloads remain closed.
+- The game handles world conversion. Alpha.3 backs up worlds before converting format 17 to 18. Everyone needs protocol 118 and generator 22. Pack API 1, Lua 5.4.9, scripting API 1.0.0-rc.3.
+- macOS 26 or later on Apple silicon. Drag the app to Applications. It is unnotarised. If blocked, check its origin before allowing it under Privacy & Security.
+- Windows 10 and 11 x64, cross-compiled installer and application without Windows signatures. Native Windows and real PC-to-Mac play are pending.
+
 ## 0.2.0-alpha.2 · 26 December 2026 · experimental
 
 Windows can play together with others now, with Macs too. For macOS and, still untested, for Windows. Worlds of earlier versions
