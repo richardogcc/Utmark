@@ -18,7 +18,7 @@ Ya se puede jugar, y seguirá cambiando.
 - Construcción pieza a pieza y trabajo del terreno.
 - Asentamientos con gente, oficios, comercio y encargos.
 - Túmulos, sagas, barcos, pesca, viajes de invierno y juegos.
-- Servidor dedicado, red local, diario, misiones y [ejemplos de mods](https://github.com/richardogcc/Utmark-Mods).
+- Servidor dedicado, red local, cuaderno ilustrado, misiones, avisos por día y [ejemplos de mods](https://github.com/richardogcc/Utmark-Mods).
 - Tutorial, guía y ajustes de comodidad, en español e inglés.
 
 El detalle está en las [novedades](CHANGELOG.es.md).

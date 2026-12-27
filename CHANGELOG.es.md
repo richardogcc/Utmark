@@ -4,6 +4,30 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.4](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4)
+
+**game-v0.2.0-alpha.4** · alpha · compilación 3599 · `f9c50fa8b`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.4
+
+### Un cuaderno de campo para la isla
+
+- Pulsa **J**. Busca **Los valles húmedos** y compara el paisaje con los peces, plantas y animales que hayas estudiado. Si solo has visto un animal, las notas completas siguen ocultas. La estrella guarda la entrada en Favoritos.
+- **L** muestra los objetivos, el progreso y las recompensas. **I** agrupa los avisos por día. Los antiguos sin fecha aparecen en «Antes». Puedes consultar un descubrimiento desde su aviso.
+- Revisa tus logros y recoge las recompensas pendientes. Consulta cómo mejorar cada habilidad y qué aporta el próximo nivel. **O** abre Progresión. Selecciona un material para ver cómo conseguirlo.
+- Cambia de sección con la barra superior, **Ctrl+Tab**, **Ctrl+Mayús+Tab** o los botones superiores del mando. Re Pág y Av Pág desplazan la ficha. Esc vuelve atrás. Se conservan las teclas personalizadas. La opción de destellos suaves también reduce el movimiento de la interfaz.
+
+### Rendimiento y correcciones
+
+- Las ilustraciones se preparan de antemano y se cargan al consultarlas. Al cambiar la búsqueda, la ficha respeta los filtros. Se reutilizan las listas y los detalles que no han cambiado. En una comparación breve con un Apple M4 los tiempos por fotograma fueron similares. Todavía puede haber tirones al explorar.
+
+### Instalación y compatibilidad
+
+- Selecciona **Alpha** en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0) y actualiza el juego. Puedes conservar tu instalación. El Launcher mantiene su única línea oficial.
+- Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 3. Conserva copias de seguridad. Para mundos antiguos de formato 17, Partidas ofrece una actualización independiente con copia previa.
+- Actualizad juntos anfitrión, servidor dedicado e invitados y usad los mismos paquetes de simulación. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3. Se incluyen el servidor y utmark-mod. Las descargas del catálogo en línea siguen cerradas.
+- macOS 26 o posterior con Apple Silicon, probado en un M4. La aplicación no está notarizada. Comprueba el origen antes de elegir Abrir igualmente en Privacidad y seguridad. Consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Faltan la prueba nativa de Windows y una partida entre Windows y Mac reales.
+
 ## [Utmark Launcher 1.2.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0)
 
 **launcher-v1.2.0** · stable · compilación 3593 · `c032417a0`

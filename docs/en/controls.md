@@ -70,6 +70,8 @@ Utmark is played with keyboard and mouse. Gamepads only work in the menus for no
 | **.** held | Keep the notices on screen |
 | **N** and **Backspace** | Next and previous lesson, in the tutorial |
 
+In the guide, use **Ctrl+Tab** and **Ctrl+Shift+Tab** or the shoulder buttons to change section. **Page Up** and **Page Down** scroll a long article. **Esc** steps back. The corner cross closes the guide. Softer flashes also keeps notices still.
+
 Saved bindings take priority. Check Settings → Controls if J still opens Progression.
 
 ## With others

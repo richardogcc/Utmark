@@ -4,6 +4,30 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.4](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4)
+
+**game-v0.2.0-alpha.4** · alpha · build 3599 · `f9c50fa8b`
+
+27 December 2026 · Utmark 0.2.0-alpha.4
+
+### A field guide for the island
+
+- Press **J**. Look for **The wet valleys**, then compare the landscape with the fish, plants and animals you have studied. A sighting keeps the full notes hidden. Select the star to keep an entry in your favourites.
+- **L** shows objectives, progress and rewards. **I** groups notices by day. Older notices without dates appear under Earlier. Open a discovery directly from its notice.
+- Review your achievements and collect pending rewards. Check how a skill grows and what the next level brings. **O** opens progression. Select a material to trace its own route.
+- Use the top bar, **Ctrl+Tab** and **Ctrl+Shift+Tab** or the shoulder buttons. Page Up and Page Down scroll a long article. Escape steps back. Custom bindings take priority. Soft effects also reduce interface motion.
+
+### Performance and fixes
+
+- Illustrations are prepared offline and opened on demand. Filters and selection now stay together when the search changes. The guide reuses unchanged lists and details. A short Apple M4 comparison showed similar frame times. Brief hitches while exploring are still possible.
+
+### Installation and compatibility
+
+- Choose **Alpha** in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0) and update the game. Existing installs can update in place. The Launcher remains on its single official line.
+- Save format 18 and generator 22 are unchanged from alpha.3. Keep backups. For older format 17 worlds, Games offers a separate upgrade with a backup.
+- Update hosts, dedicated servers and guests together and use matching simulation packs. Protocol 118, Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3. The server and utmark-mod are included. Online mod catalogue downloads remain closed.
+- macOS 26 or later on Apple silicon, tested on an M4. The app is unnotarised. Check the source before choosing Open Anyway in Privacy & Security. See the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64, cross-compiled without Authenticode. Native Windows and real Windows to Mac play await testing.
+
 ## [Utmark Launcher 1.2.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0)
 
 **launcher-v1.2.0** · stable · build 3593 · `c032417a0`

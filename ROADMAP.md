@@ -18,7 +18,7 @@ It can already be played, and it will keep changing.
 - Building piece by piece and working the ground.
 - Settlements with people, trades, trade and errands.
 - Barrows, sagas, boats, fishing, winter travel and games.
-- Dedicated server, LAN discovery, journal, quests and [mod examples](https://github.com/richardogcc/Utmark-Mods).
+- Dedicated server, LAN discovery, illustrated field guide, quests, notices by day and [mod examples](https://github.com/richardogcc/Utmark-Mods).
 - Tutorial, guide and settings for comfort, in English and Spanish.
 
 The detail is in the [changelog](CHANGELOG.md).
