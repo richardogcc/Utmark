@@ -18,11 +18,11 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.en.svg" alt="Download for Windows" width="300"></a>
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.en.svg" alt="Download for macOS" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.en.svg" alt="Download for Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.en.svg" alt="Download for macOS" width="300"></a>
 </p>
 
-**Utmark Launcher 1.1.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
+**Utmark Launcher 1.2.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
 **Official Launcher 1.2.0** · The game remains in [Alpha 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3).
@@ -159,8 +159,8 @@ tells where it is going.
 **Utmark 0.2.0-alpha.3 · Alpha**
 
 1. Get **Utmark Launcher**:
-   [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-Windows-x64.exe) ·
-   [for macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.1.0/Utmark-Launcher-macOS-arm64.dmg).
+   [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-Windows-x64.exe) ·
+   [for macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-macOS-arm64.dmg).
 2. Open it and press **See the alpha versions**, because Utmark has no finished version yet.
 3. Press **Install** and, when it is done, **Play**.
 
