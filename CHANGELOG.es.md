@@ -4,6 +4,33 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.12](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.12)
+
+**game-v0.2.0-alpha.12** · alpha · compilación 3703 · `a26c511bc`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.12
+
+### Recoger a mano
+
+- Prueba a recoger una mata de hierba con la mano vacía y después un leño con el hacha equipada. Verás cómo se cierran los dedos de la mano libre. La madera tarda un poco más en levantarse.
+- En tercera persona, al alcanzar un objeto bajo desde parado, el personaje flexiona las rodillas y mantiene los pies apoyados.
+- Arroja una lanza de madera al suelo o dispara una flecha y recupera el proyectil si sigue entero. La mano se dirige al asta. Si llevas una segunda lanza, se queda en la otra mano. Mantener pulsada la tecla de recoger ya no arranca también la planta que había debajo.
+
+### El contacto y el sonido
+
+- Recoger un leño ya no deja un aviso de que no hay nada en el suelo. La hierba vuelve a sonar al entrar en el morral aunque la mira esté en otro sitio al llegar la respuesta.
+- La recogida automática sigue siendo discreta. Si abres un menú o se rechaza la acción, la mano queda libre.
+
+### Límites de esta prueba
+
+- El gesto es local. Los compañeros ven los cambios del mundo. El contacto es aproximado en pendientes y al límite del alcance. La recogida lejana conserva su alcance habitual sin estirar los brazos. Las acciones que ocupan las dos manos, como tensar el arco, tienen prioridad.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 11. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.11](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.11)
 
 **game-v0.2.0-alpha.11** · alpha · compilación 3695 · `37709d701`

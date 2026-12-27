@@ -4,6 +4,33 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.12](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.12)
+
+**game-v0.2.0-alpha.12** · alpha · build 3703 · `a26c511bc`
+
+27 December 2026 · Utmark 0.2.0-alpha.12
+
+### Picking things up
+
+- Gather grass with an empty hand, then pick up a birch log with an axe equipped. Watch the fingers of the free hand close. Timber takes a little longer to lift.
+- In third person, reach for a low item from a standstill. Your character bends at the knees and keeps both feet planted.
+- Throw a wooden spear or shoot an arrow into the ground. Recover it if it is still intact. Your hand reaches for the shaft. If you have a spare spear, you keep it in your other hand. Holding the key after pickup no longer gathers plants underneath the projectile on the same press.
+
+### Contact and sound
+
+- Taking a log no longer leaves an empty-ground warning. Grass makes a sound as it goes into your bag, even if you have moved the crosshair by the time the reply arrives.
+- Automatic pickup stays unobtrusive. Opening a menu or having the action refused releases the hand.
+
+### Limits of this preview
+
+- The gesture is local. Other players see changes to the world. Contact is approximate on slopes and at the edge of reach. Distant gathering retains its usual range without stretching the arms. Actions that occupy both hands, such as drawing a bow, take priority.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 11. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.11](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.11)
 
 **game-v0.2.0-alpha.11** · alpha · build 3695 · `37709d701`

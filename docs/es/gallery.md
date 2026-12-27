@@ -52,6 +52,10 @@ El paisaje acompaña la descarga. Abre **Novedades → Versiones** para consulta
 
 *Acércate por un lado para cortar los leños. Si el morral está lleno, la madera se queda donde cayó.*
 
+[![Con el hacha en la derecha, la mano izquierda se cierra al recoger un leño de abedul.](../../assets/screenshots/survival/pickup.webp)](../../assets/screenshots/survival/pickup.webp)
+
+*Con el hacha en la derecha, la mano izquierda se cierra al recoger un leño de abedul.*
+
 [![En camino: así se ve el juego con todo en pantalla](../../assets/screenshots/survival/exploring.webp)](../../assets/screenshots/survival/exploring.webp)
 
 *En camino: así se ve el juego con todo en pantalla*
