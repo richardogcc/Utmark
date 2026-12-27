@@ -25,8 +25,8 @@
 **Utmark Launcher 1.1.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
-**Pruebas de diciembre** · [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3) y [Launcher 1.2.0-alpha.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0-alpha.1).
-Para gestionar mods, instala el Launcher de pruebas para [Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0-alpha.1/Utmark-Launcher-Windows-x64.exe) o [macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0-alpha.1/Utmark-Launcher-macOS-arm64.dmg) y selecciona **Alfa**.
+**Launcher 1.2.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3).
+Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 
 ---

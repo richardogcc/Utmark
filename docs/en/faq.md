@@ -7,6 +7,12 @@
 Yes. Download Utmark Launcher from [the front page](../../README.md#downloads) and it installs the game. It is
 experimental: expect faults and changes.
 
+### Do I need another installer?
+
+Versions 1.0.0, 1.1.0 and 1.2.0-alpha.1 may require a manual check and one press of **Update**. On macOS open the installed app from a writable folder and keep the original name.
+
+The Launcher has one official release line. When online it checks the signature and files, updates itself and restarts. If the replacement exits during startup, the earlier copy returns. You can play an installed game offline. Stable, Beta, Alpha and Experimental apply only to the game.
+
 ### Do I need the launcher?
 
 It is the way to install the game and keep it up to date. Once installed, the game can also be opened by itself.
@@ -84,7 +90,7 @@ its guides and its downloads.
 
 ### Can I make modifications?
 
-Yes. Use the [preview Launcher](installation.md) and trusted .utmod files. Try the [examples](https://github.com/richardogcc/Utmark-Mods) with a separate profile and world. Lua scripts require approval for that package. Catalogue downloads remain closed.
+Yes. Use the [official Launcher](installation.md) and trusted .utmod files. Try the [examples](https://github.com/richardogcc/Utmark-Mods) with a separate profile and world. Lua scripts require approval for that package. Catalogue downloads remain closed.
 
 ### Will my worlds still work in future versions?
 

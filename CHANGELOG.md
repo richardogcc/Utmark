@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.2.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0)
+
+**launcher-v1.2.0** · stable · build 3593 · `c032417a0`
+
+27 December 2026 · Utmark Launcher 1.2.0
+
+### One installation
+
+Open your installed Launcher. Versions 1.0.0, 1.1.0 and 1.2.0-alpha.1 can show an **Update** button. If necessary, check for updates first. Starting with 1.2.0, each online startup looks for the latest compatible official Launcher, verifies its signature and files, and restarts automatically after installing it. If the replacement exits before its window opens, the previous copy returns. You can play an installed game offline.
+
+### What to try
+
+- In Settings, choose **Alpha** to find Utmark 0.2.0-alpha.3. Stable, Beta, Alpha and Experimental apply only to the game. Your channel, paths, profiles and worlds stay in place.
+- In Mods, install a trusted local .utmod, review its dependencies, make a profile and try a fresh world. You can also launch without mods or scripts. Online catalogue downloads remain closed.
+
+### First installation and compatibility
+
+- Install the DMG on macOS 26 or later with Apple silicon. Drag Utmark Launcher to Applications before opening it. Keep the original name in a writable location. The app is unnotarised. Check its origin before allowing it under Privacy & Security.
+- Use the EXE on Windows 10 or 11 x64. The installer and app were cross-compiled and lack Authenticode signatures. Native Windows and real Windows-to-Mac play are pending. The .utpack files are for automatic updates.
+- The game remains Alpha. This Launcher update leaves protocol 118, generator 22, save format 18, pack API 1, Lua 5.4.9 and scripting API 1.0.0-rc.3 unchanged. Keep your backup before converting older worlds in the game.
+
 ## [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3)
 
 **game-v0.2.0-alpha.3** · alpha · build 3587 · `ac0c6a232`

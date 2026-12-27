@@ -5,6 +5,10 @@
 Where Utmark is and where it is going. This is a statement of intent and not a promise: the order may change and some
 ideas may be left out. There are no dates here, on purpose.
 
+## Official Launcher
+
+From 1.2.0 it updates itself and manages mods and profiles. Only the game has channels.
+
 ## Available in the experimental version
 
 It can already be played, and it will keep changing.

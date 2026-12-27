@@ -5,6 +5,10 @@
 Dónde está Utmark y hacia dónde va. Es una declaración de intenciones y no una promesa: el orden puede cambiar y alguna idea
 puede quedarse fuera. No hay fechas, a propósito.
 
+## Launcher oficial
+
+Desde la 1.2.0 se actualiza automáticamente y gestiona mods y perfiles. Los canales solo afectan al juego.
+
 ## Disponible en la versión experimental
 
 Ya se puede jugar, y seguirá cambiando.

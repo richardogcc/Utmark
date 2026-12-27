@@ -7,6 +7,12 @@
 Sí. Descarga Utmark Launcher desde [la portada](../../README.es.md#descargas) y él instala el juego. Es experimental:
 cuenta con fallos y con cambios.
 
+### ¿Tengo que volver a descargarlo?
+
+Las versiones 1.0.0, 1.1.0 y 1.2.0-alpha.1 pueden necesitar una búsqueda manual y una pulsación de **Actualizar**. En macOS abre la aplicación instalada en una carpeta con permiso de escritura y conserva el nombre original.
+
+El Launcher tiene una única versión oficial. Con conexión, verifica la firma y los archivos, se actualiza y se reinicia. Si la nueva versión se cierra durante el arranque, recupera la anterior. Puedes jugar sin conexión con el juego instalado. Los canales Estable, Beta, Alfa y Experimental solo afectan al juego.
+
 ### ¿Necesito el launcher?
 
 Es la forma de instalar el juego y tenerlo al día. Una vez instalado, el juego también se puede abrir por su cuenta.
@@ -84,7 +90,7 @@ y sus descargas.
 
 ### ¿Puedo hacer modificaciones?
 
-Sí. Usa el [Launcher de pruebas](installation.md) y archivos .utmod de confianza. Prueba los [ejemplos](https://github.com/richardogcc/Utmark-Mods) en un perfil y mundo aparte. Los scripts Lua necesitan aprobación para ese paquete. El catálogo de descargas sigue cerrado.
+Sí. Usa el [Launcher oficial](installation.md) y archivos .utmod de confianza. Prueba los [ejemplos](https://github.com/richardogcc/Utmark-Mods) en un perfil y mundo aparte. Los scripts Lua necesitan aprobación para ese paquete. El catálogo de descargas sigue cerrado.
 
 ### ¿Mis mundos servirán en versiones futuras?
 

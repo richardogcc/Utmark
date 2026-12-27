@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.2.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0)
+
+**launcher-v1.2.0** · stable · compilación 3593 · `c032417a0`
+
+27 de diciembre de 2026 · Utmark Launcher 1.2.0
+
+### Una sola instalación
+
+Abre el Launcher instalado. Las versiones 1.0.0, 1.1.0 y 1.2.0-alpha.1 pueden mostrar un botón **Actualizar**. Si hace falta, busca actualizaciones primero. Desde la 1.2.0, cada inicio con conexión busca el último Launcher oficial compatible, comprueba la firma y los archivos y se reinicia automáticamente tras instalarlo. Si la nueva versión se cierra antes de abrir la ventana, se recupera la anterior. Puedes jugar sin conexión con el juego instalado.
+
+### Qué probar
+
+- En Ajustes, elige **Alfa** para encontrar Utmark 0.2.0-alpha.3. Los canales Estable, Beta, Alfa y Experimental solo afectan al juego. Se conservan el canal, las rutas, los perfiles y las partidas.
+- En Mods, instala un archivo .utmod local de confianza, revisa sus dependencias, crea un perfil y prueba un mundo nuevo. También puedes iniciar sin mods o sin scripts. Las descargas del catálogo en línea siguen cerradas.
+
+### Primera instalación y compatibilidad
+
+- En macOS 26 o posterior con Apple silicon abre el DMG y arrastra Utmark Launcher a Aplicaciones antes de ejecutarlo. Conserva el nombre original en una carpeta con permiso de escritura. La aplicación carece de notarización. Comprueba su origen antes de permitirla en Privacidad y seguridad.
+- En Windows 10 u 11 x64 utiliza el EXE. El instalador y el Launcher proceden de compilación cruzada y carecen de firma Authenticode. Quedan pendientes Windows nativo y el juego entre un PC y un Mac reales. Los .utpack sirven para la actualización automática.
+- El juego sigue en Alfa. Se mantienen el protocolo 118, el generador 22, el formato de guardado 18, la API de packs 1, Lua 5.4.9 y la API de scripts 1.0.0-rc.3. Conserva tu copia antes de convertir mundos antiguos desde el juego.
+
 ## [Utmark 0.2.0-alpha.3](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.3)
 
 **game-v0.2.0-alpha.3** · alpha · compilación 3587 · `ac0c6a232`
