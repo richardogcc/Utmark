@@ -25,7 +25,7 @@
 **Utmark Launcher 1.2.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
-**Launcher 1.2.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.4](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4).
+**Launcher 1.2.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5).
 Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 
@@ -89,6 +89,10 @@ Las casas se levantan pieza a pieza: suelos, postes, paredes de zarzo, puertas, 
 tiene que apoyarse en el suelo o en otra. Por dentro, un hogar es algo que se usa. El fuego calienta y
 cocina, el arcón guarda, el telar teje y la cama es donde despiertas si las cosas salen mal. También puedes
 cavar, elevar y nivelar el terreno para hacerte sitio.
+
+Consulta los materiales que te faltan en el morral y elige las piezas de tu casa en el catálogo de construcción.
+
+<img src="assets/screenshots/equipment/pack.png" alt="Morral y fabricación" width="49%"> <img src="assets/screenshots/equipment/workshop.png" alt="Catálogo de construcción" width="49%">
 
 ## Vecinos con vida propia
 
@@ -157,14 +161,14 @@ Pulsa **J** para consultar los lugares, las plantas y los animales que descubras
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
 | Cambiar el contenido del juego mediante paquetes de datos | [Guías y ejemplos](https://github.com/richardogcc/Utmark-Mods) |
-| Versión pública | [0.2.0-alpha.4, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4) |
+| Versión pública | [0.2.0-alpha.5, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Utmark 0.2.0-alpha.4 · Alpha**
+**Utmark 0.2.0-alpha.5 · Alpha**
 
 1. Descarga **Utmark Launcher**:
    [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-Windows-x64.exe) ·

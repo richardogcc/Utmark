@@ -25,7 +25,7 @@
 **Utmark Launcher 1.2.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
-**Official Launcher 1.2.0** · The game remains in [Alpha 0.2.0-alpha.4](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4).
+**Official Launcher 1.2.0** · The game remains in [Alpha 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -89,6 +89,10 @@ Houses are built piece by piece: floors, posts, wattle walls, doors, windows, ro
 on the ground or on another. Inside, a home is something you use. The hearth warms and
 cooks, the chest stores, the loom weaves, and the bed is where you wake if things go badly. You can also
 dig, raise and level the ground to make room.
+
+Check the materials you need in your pack and choose pieces for your home in the building catalogue.
+
+<img src="assets/screenshots/equipment/pack.png" alt="Pack and crafting" width="49%"> <img src="assets/screenshots/equipment/workshop.png" alt="Building catalogue" width="49%">
 
 ## Neighbours with lives of their own
 
@@ -155,14 +159,14 @@ Press **J** to look up places, plants and animals you discover. Use the star to 
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
 | Changing the game's content through data packs | [Guides and examples](https://github.com/richardogcc/Utmark-Mods) |
-| Public version | [0.2.0-alpha.4, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4) |
+| Public version | [0.2.0-alpha.5, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.2.0-alpha.4 · Alpha**
+**Utmark 0.2.0-alpha.5 · Alpha**
 
 1. Get **Utmark Launcher**:
    [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.2.0/Utmark-Launcher-Windows-x64.exe) ·

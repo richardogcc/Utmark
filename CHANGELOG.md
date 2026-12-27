@@ -4,6 +4,30 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5)
+
+**game-v0.2.0-alpha.5** · alpha · build 3603 · `502461005`
+
+27 December 2026 · Utmark 0.2.0-alpha.5
+
+### From the pack to the workshop
+
+- Open your pack to see how the air and wind affect the temperature you feel. Check worn gear beside your recipe list. The selected recipe stays highlighted even when you are short of materials.
+- The building catalogue gives the photos and piece names more room to stand out. The map keeps its light parchment. Notices and interaction prompts sit on dark charcoal.
+- Look for new marks in the main menu, Settings, Games and Play together. Pause to read recent notices beside the game options or open the field guide.
+
+### Fixes and performance
+
+- Fixed clipped effect text in the pack. When joining a server, you can review required mods and cancel without scrolling to the end of the list.
+- The menus reuse the field guide artwork and materials. Short Mac checks covered inventory, building and the map. Exploration may still stutter.
+
+### Installation and compatibility
+
+- Choose **Alpha** in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0) and update the game. Existing installs can update in place. The Launcher remains on its single official line.
+- Save format 18 and generator 22 are unchanged from alpha.4. Keep backups. For older format 17 worlds, Games offers a separate upgrade with a backup.
+- Update hosts, dedicated servers and guests together and use matching simulation packs. Protocol 118, Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3. The server and utmark-mod are included. Online mod catalogue downloads remain closed.
+- macOS 26 or later on Apple silicon, tested on an M4. The app is unnotarised. Check the source before choosing Open Anyway in Privacy & Security. See the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64, cross-compiled without Authenticode. Native Windows and real Windows to Mac play await testing.
+
 ## [Utmark 0.2.0-alpha.4](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4)
 
 **game-v0.2.0-alpha.4** · alpha · build 3599 · `f9c50fa8b`

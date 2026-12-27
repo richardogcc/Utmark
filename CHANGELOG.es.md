@@ -4,6 +4,30 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.5](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.5)
+
+**game-v0.2.0-alpha.5** · alpha · compilación 3603 · `502461005`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.5
+
+### Del morral al taller
+
+- Al abrir el morral verás juntas la sensación térmica y sus causas. Los objetos que llevas puestos y las recetas comparten espacio con la búsqueda y los filtros. La receta seleccionada se distingue incluso cuando faltan materiales.
+- En Construcción, las fotografías y los nombres de las piezas tienen más espacio visual. El mapa conserva su papel claro. Los avisos y los textos de interacción se leen sobre carbón oscuro.
+- Busca los nuevos símbolos en la portada, Ajustes, Partidas y Jugar juntos. En pausa puedes consultar los últimos avisos junto a las opciones de la partida y abrir el cuaderno desde allí.
+
+### Correcciones y rendimiento
+
+- Se corrigió el recorte del texto de efectos en el morral. En la pantalla de mods necesarios puedes consultar los detalles y cancelar la conexión sin desplazarte hasta el final de la lista.
+- Se reutilizan las ilustraciones y los materiales del cuaderno. Las comprobaciones breves en Mac incluyeron el morral, la construcción y el mapa. Todavía puede haber tirones al explorar.
+
+### Instalación y compatibilidad
+
+- Selecciona **Alpha** en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.2.0) y actualiza el juego. Puedes conservar tu instalación. El Launcher mantiene su única línea oficial.
+- Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 4. Conserva copias de seguridad. Para mundos antiguos de formato 17, Partidas ofrece una actualización independiente con copia previa.
+- Actualizad juntos anfitrión, servidor dedicado e invitados y usad los mismos paquetes de simulación. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3. Se incluyen el servidor y utmark-mod. Las descargas del catálogo en línea siguen cerradas.
+- macOS 26 o posterior con Apple Silicon, probado en un M4. La aplicación no está notarizada. Comprueba el origen antes de elegir Abrir igualmente en Privacidad y seguridad. Consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Faltan la prueba nativa de Windows y una partida entre Windows y Mac reales.
+
 ## [Utmark 0.2.0-alpha.4](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.4)
 
 **game-v0.2.0-alpha.4** · alpha · compilación 3599 · `f9c50fa8b`
