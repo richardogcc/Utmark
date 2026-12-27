@@ -48,6 +48,10 @@ El paisaje acompaña la descarga. Abre **Novedades → Versiones** para consulta
 
 ## Salir adelante
 
+[![Acércate por un lado para cortar los leños. Si el morral está lleno, la madera se queda donde cayó.](../../assets/screenshots/survival/timber.webp)](../../assets/screenshots/survival/timber.webp)
+
+*Acércate por un lado para cortar los leños. Si el morral está lleno, la madera se queda donde cayó.*
+
 [![En camino: así se ve el juego con todo en pantalla](../../assets/screenshots/survival/exploring.webp)](../../assets/screenshots/survival/exploring.webp)
 
 *En camino: así se ve el juego con todo en pantalla*

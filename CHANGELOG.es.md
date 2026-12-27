@@ -4,6 +4,33 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.10](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.10)
+
+**game-v0.2.0-alpha.10** · alpha · compilación 3686 · `28e20c7e1`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.10
+
+### Del tocón al morral
+
+- Derriba un árbol en una ladera. El tronco tiene en cuenta el ancho de la madera, la pendiente, las rocas y las construcciones al buscar apoyo. Puede desviarse ligeramente para esquivar otro árbol.
+- Acércate por un lado para desramarlo. Ahora puedes apoyarte en el tronco. Cada corte deja un leño independiente y la madera restante vuelve a asentarse. Si el morral está lleno, libera espacio y vuelve a recogerlo.
+- Al retirar un muro o modificar el terreno vuelve a comprobarse el apoyo. Los cortes recientes conservan mejor la longitud, la dirección de la fibra y la corteza de su árbol.
+
+### Cámara y sonido
+
+- En primera persona puedes observar la corteza de cerca. El crujido de separación se sitúa en la cara del corte y sigue el golpe del hacha. El impacto al caer sigue el primer rebote visible.
+- Si cargas una partida anterior con el personaje dentro de un tronco, aléjate antes de volver a acercarte.
+
+### Límites de esta prueba
+
+- El asentamiento es dirigido. Los leños todavía no ruedan libremente ni flotan con la corriente. En pilas antiguas o desplazadas la forma de la madera puede ser aproximada. Sigue en revisión el contacto con obstáculos muy estrechos y copas entrelazadas.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 9. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.9](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.9)
 
 **game-v0.2.0-alpha.9** · alpha · compilación 3668 · `cb7b9bd7c`

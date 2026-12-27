@@ -48,6 +48,10 @@ The landscape stays in view as you download. Open **News → Versions** for earl
 
 ## Making a living
 
+[![Approach the trunk from the side to cut logs. If your pack is full, the wood stays where it fell.](../../assets/screenshots/survival/timber.webp)](../../assets/screenshots/survival/timber.webp)
+
+*Approach the trunk from the side to cut logs. If your pack is full, the wood stays where it fell.*
+
 [![Setting out: this is how the game looks with everything on screen](../../assets/screenshots/survival/exploring.webp)](../../assets/screenshots/survival/exploring.webp)
 
 *Setting out: this is how the game looks with everything on screen*
