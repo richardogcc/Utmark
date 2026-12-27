@@ -4,6 +4,32 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.11](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.11)
+
+**game-v0.2.0-alpha.11** · alpha · compilación 3695 · `37709d701`
+
+27 de diciembre de 2026 · Utmark 0.2.0-alpha.11
+
+### Madera en la orilla
+
+- Al talar junto a un lago o un río, fíjate en el momento en que la copa toca el agua. Verás ondas y gotas y oirás la entrada en el agua, incluso si el tronco golpea tierra primero. El peso del sonido cambia con el tamaño del árbol.
+- El agua sostiene los troncos y los leños separados. En la orilla, una pieza puede quedar apoyada en dos superficies distintas. En un lago helado, el hielo también cuenta como apoyo. Puedes recoger la madera después del deshielo si la pila sigue allí.
+
+### Entre los árboles
+
+- En un bosque cerrado, un árbol al caer puede quedar apoyado en un tronco vecino. Al talar el que lo sujeta, el primero vuelve a asentarse.
+- Los leños de abedul conservan la corteza y la longitud de cada corte incluso cuando la horquilla del árbol estaba muy baja. También corregimos extremos incompletos al alejar la cámara en las coníferas.
+
+### Límites de esta prueba
+
+- El agua se calcula a nivel medio. No hay deriva libre con la corriente ni rodadura libre. Al quitar un apoyo se recalcula de inmediato la posición de reposo. En pilas antiguas o desplazadas, la forma de la madera puede ser aproximada.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 10. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.10](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.10)
 
 **game-v0.2.0-alpha.10** · alpha · compilación 3686 · `28e20c7e1`

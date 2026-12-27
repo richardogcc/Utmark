@@ -4,6 +4,32 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.11](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.11)
+
+**game-v0.2.0-alpha.11** · alpha · build 3695 · `37709d701`
+
+27 December 2026 · Utmark 0.2.0-alpha.11
+
+### Timber at the water's edge
+
+- Fell a tree by a lake or river and watch the crown touch the water. Ripples, droplets and a splash follow that contact, even if the trunk hits land first. The impact sound changes with the size of the tree.
+- Water supports both fallen trees and the logs you cut from them. One end can rest on the bank while the other floats. Lake ice carries wood too. You can pick it up after the thaw if the pile is still there.
+
+### Among the trees
+
+- In a dense stand, a falling tree can lean against a neighbouring trunk. Cut down the supporting tree and the first one settles again.
+- Birch logs keep their bark and cut length even when the original tree forked low down. We also fixed incomplete cut ends on conifers as you move away.
+
+### Limits of this build
+
+- Wood rests at mean water level. Free drift and free rolling are still pending. Removing support updates the resting pose immediately. Older or moved piles can use an approximate shape.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 10. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.10](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.10)
 
 **game-v0.2.0-alpha.10** · alpha · build 3686 · `28e20c7e1`
