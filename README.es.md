@@ -25,7 +25,7 @@
 **Utmark Launcher 1.3.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
-**Launcher 1.3.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.20](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.20).
+**Launcher 1.3.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.21](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.21).
 Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 
@@ -167,14 +167,14 @@ Pulsa **Esc** una vez para cerrar el cuaderno y volver al juego o a Pausa. **Ret
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
 | Cambiar el contenido del juego mediante paquetes de datos | [Guías y ejemplos](https://github.com/richardogcc/Utmark-Mods) |
-| Versión pública | [0.2.0-alpha.20, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.20) |
+| Versión pública | [0.2.0-alpha.21, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.21) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Utmark 0.2.0-alpha.20 · Alpha**
+**Utmark 0.2.0-alpha.21 · Alpha**
 
 1. Descarga **Utmark Launcher**:
    [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.3.0/Utmark-Launcher-Windows-x64.exe) ·

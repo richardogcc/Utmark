@@ -4,6 +4,43 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.21](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.21)
+
+**game-v0.2.0-alpha.21** · alpha · compilación 3760 · `7ee0a2a6f`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.21
+
+### Órdenes para tu propio personaje
+
+Ahora puedes dar a tu personaje una tarea acotada y verla hacerse. Tú decides siempre qué, dónde y durante cuánto tiempo. Cuando la orden termina, tu personaje te espera: nunca elige la siguiente tarea.
+
+- Pulsa coma para abrir la rueda de órdenes. La tecla se puede cambiar en Controles.
+- Pescar una cantidad o pescar un tiempo: con una caña en la mano y agua delante. Tu personaje lanza, espera al corcho, clava y recoge como lo haría una mano. Nada está garantizado: los peces se siguen escapando.
+- Recoger esta clase o recoger todo: tu personaje anda de planta en planta dentro de un círculo alrededor de donde estabas y las recoge a mano. Nunca tala un árbol ni toca un arcón.
+- Asarlo todo: junto a una hoguera encendida, cada pieza va al espetón, se asa su tiempo real y se retira. Mientras tanto puedes moverte.
+- Toda orden tiene una cantidad y un tiempo máximo. Termina cuando se cumple, cuando se acaba el tiempo, cuando la bolsa se llena, cuando la caña se gasta, cuando el fuego se apaga o en cuanto tocas una tecla de movimiento o usas las manos.
+- El daño, una amenaza, el hambre, la sed, el frío o la falta de aire detienen la orden con un aviso rojo y un sonido. Tu personaje no come, bebe, huye ni pelea por ti.
+- Una placa pequeña bajo la brújula dice la actividad, lo conseguido, el tiempo y el estado de la caña. Abre la rueda otra vez para pausar, seguir o cancelar.
+
+### Qué probar
+
+- Con la caña en la mano en una orilla: coma, «Pescar una cantidad». Mira dos o tres lances y pulsa W para recuperar el control.
+- En un prado: coma, «Recoger todo». Mira antes una planta y elige «Recoger esta clase» para llevarte solo esa.
+- Enciende una hoguera con carne cruda en la bolsa: coma, «Asarlo todo». Aléjate y vuelve.
+
+### Límites de esta prueba
+
+- Tres peces, cinco minutos, quince metros y un hueco libre son los números de partida. Por ahora se cambian en el fichero de ajustes; el panel llegará con el menú de acciones completo.
+- Solo platos de espetón. Los que necesitan olla y agua siguen a mano. No se pesca desde una barca.
+- Las órdenes se han ejecutado en sesiones de fondo en un Mac. Faltan ratón y mando reales, Windows y dos equipos, y el sonido del aviso no se ha valorado de oído.
+
+### Instalación y compatibilidad
+
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.20](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.20)
 
 **game-v0.2.0-alpha.20** · alpha · compilación 3757 · `033bb1328`

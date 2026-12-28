@@ -14,6 +14,7 @@ Utmark is played with keyboard and mouse. Gamepads only work in the menus for no
 | **W A S D** | Walk |
 | **Left Shift** | Run (Settings can make it a toggle) |
 | **U** | Auto-forward: keep walking ahead until you press it again, take over, or a drop, deep water, an obstacle, a fight or a menu stops it |
+| **,** | Orders: a wheel of bounded tasks for your character (fish a number or for a time, gather one kind or all around you, roast all of it); again to pause or cancel |
 | **Space** | Jump |
 | **Left Ctrl** | Crouch |
 | **C** | Spring aside, the way you are moving, or back |

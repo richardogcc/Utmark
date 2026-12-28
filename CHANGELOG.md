@@ -4,6 +4,43 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.21](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.21)
+
+**game-v0.2.0-alpha.21** · alpha · build 3760 · `7ee0a2a6f`
+
+28 December 2026 · Utmark 0.2.0-alpha.21
+
+### Orders for your own character
+
+You can now give your character one bounded task and watch it done. You always decide what, where and for how long. When the order ends, your character waits for you: it never picks the next thing to do.
+
+- Press comma for the order wheel. The key can be changed in Controls.
+- Fish a number of fish, or fish for a time: with a rod in hand and water in front of you. Your character casts, waits for the float, strikes and reels as a hand would. Nothing is guaranteed: fish still get away.
+- Gather this kind, or gather it all: your character walks from plant to plant inside a circle around where you stood and picks them by hand. It never fells a tree and never touches a chest.
+- Roast all of it: beside a lit campfire, each piece goes on the spit, cooks for its real time and comes off. You are free to walk about meanwhile.
+- Every order has a count and a longest time. It ends when it is done, when time is up, when the bag is full, when the rod wears out, when the fire dies, or the moment you touch a movement key or use your hands.
+- Harm, a threat, hunger, thirst, cold or lack of air stop the order with a red notice and a sound. Your character does not eat, drink, flee or fight for you.
+- A small plate under the compass tells the activity, what you have so far, the time and the rod's condition. Open the wheel again to pause, go on or cancel.
+
+### What to try
+
+- Rod in hand at a shore: comma, "Fish a number". Watch two or three casts, then press W to take over.
+- In a meadow: comma, "Gather it all". Look at one plant first and choose "Gather this kind" to take only that one.
+- Light a campfire with raw meat in the bag: comma, "Roast all of it". Walk away and come back.
+
+### Limits of this test
+
+- Three fish, five minutes, fifteen metres and one free slot are the starting numbers. They can be changed in the settings file for now; the panel comes with the full action menu.
+- Only spit dishes. Dishes that need a pot and water stay by hand. No fishing from a boat.
+- The orders were run in background sessions on one Mac. A real mouse, a pad, Windows and two machines are not checked, and the alert sound was not judged by ear.
+
+### Installation and compatibility
+
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.20](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.20)
 
 **game-v0.2.0-alpha.20** · alpha · build 3757 · `033bb1328`
