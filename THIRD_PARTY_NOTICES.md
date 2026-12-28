@@ -110,10 +110,11 @@ published mainly on [OpenGameArt](https://opengameart.org/), [Freesound](https:/
 
 aglinder, Ambient-X, artisticdude, bassimat, betchkal, BlueDelta, BurghRecords, D4XX,
 Dave Welsh, DBlover, Defelozedd94, Department64 (cleaned up by antumdeluge), ecfike, EcosuMaia,
-Ekrcoaster, Fantozzi, inspire153, Iwan Gabovitch (qubodup), jaromarsalek, jmbphilmes, Kenney, kheetor,
-Kinoton, kyles, LookIMadeAThing, lunchmoney, macro, matt_beer, MentalSanityOff, mikala_oidua, moxobna,
-Nivatius, Ogrebane, Patrick_Corra, Prauchi, pulswelle, rubberduck, samararaine, Selector, Shamewap,
-spookymodem, straget, themightyglider, Timmeh515, TinyWorlds, TRP and unfa.
+Ekrcoaster, Fantozzi, Fission9, Guy_Personface, inspire153, Iwan Gabovitch (qubodup), jaromarsalek,
+jmbphilmes, Kenney, kheetor, Kinoton, kyles, LookIMadeAThing, lunchmoney, macro, matt_beer,
+MentalSanityOff, mikala_oidua, moxobna, Nivatius, Nox_Sound, Ogrebane, Patrick_Corra, Prauchi, pulswelle,
+rubberduck, samararaine, scarbelly25, Selector, Shamewap, spookymodem, straget, themightyglider,
+Timmeh515, TinyWorlds, TRP, u3190 and unfa.
 
 ## Something missing or wrong?
 

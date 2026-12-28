@@ -13,6 +13,7 @@ Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús po
 |---|---|
 | **W A S D** | Caminar |
 | **Mayús izquierda** | Correr (en Ajustes puede quedarse activado al pulsar) |
+| **U** | Autoavance: sigue andando hasta que la pulses otra vez, retomes el control o lo detenga una caída, agua profunda, un obstáculo, una pelea o un menú |
 | **Espacio** | Saltar |
 | **Ctrl izquierda** | Agacharse |
 | **C** | Apartarse de un salto, hacia donde te mueves, o hacia atrás |
@@ -61,6 +62,7 @@ Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús po
 | Tecla | Acción |
 |---|---|
 | **M** | Mapa |
+| **Clic derecho** en el mapa (o **Intro**) | Menú del lugar: ir hasta aquí, establecer marcador, añadir a la ruta, iniciar ruta, cancelar |
 | **J** | Diario, búsquedas y favoritos |
 | **L** | Misiones, seguimiento y recompensas |
 | **I** | Historial de avisos y filtros |

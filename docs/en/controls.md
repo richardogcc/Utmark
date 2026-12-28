@@ -13,6 +13,7 @@ Utmark is played with keyboard and mouse. Gamepads only work in the menus for no
 |---|---|
 | **W A S D** | Walk |
 | **Left Shift** | Run (Settings can make it a toggle) |
+| **U** | Auto-forward: keep walking ahead until you press it again, take over, or a drop, deep water, an obstacle, a fight or a menu stops it |
 | **Space** | Jump |
 | **Left Ctrl** | Crouch |
 | **C** | Spring aside, the way you are moving, or back |
@@ -61,6 +62,7 @@ Utmark is played with keyboard and mouse. Gamepads only work in the menus for no
 | Key | Action |
 |---|---|
 | **M** | Map |
+| **Right click** on the map (or **Enter**) | Menu of the place: go here, set a marker, add to the route, start the route, cancel |
 | **J** | Journal, search and favourites |
 | **L** | Quests, tracking and rewards |
 | **I** | Notice history and filters |

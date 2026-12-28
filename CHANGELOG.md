@@ -4,6 +4,50 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.20](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.20)
+
+**game-v0.2.0-alpha.20** · alpha · build 3757 · `033bb1328`
+
+28 December 2026 · Utmark 0.2.0-alpha.20
+
+### Sound: a quieter body
+
+After the owner's own play test, the sounds of your character step back so the world is what you hear.
+
+- You no longer hear yourself breathe when you stand, walk, run or work. Breath is heard only when you have run yourself out, nearly drowned or are freezing, and then as a few short recorded breaths that fade.
+- Your own footsteps are much quieter than before and sit under other walkers' steps. Each ground has its own recording: dry and wet grass, the floor of a wood, earth, mud, sand, gravel, rock, planks and snow. The same take is not heard twice in a row.
+- No more grunts when you land or are hit. Gear is heard only now and then, and only under a heavy load.
+- New sound settings: your footsteps, your breath, your body and gear. "Your character" is now "Other people and actions". Your earlier choices are kept.
+
+### Moving
+
+- Walk to a place from the map: right click a spot or a mark and choose "Go here", or add up to eight stops and start the route. Your character walks there over the ground your map knows and stops when you touch a movement key, when hurt or threatened, or when no known way leads there. The map's journey panel holds the choices.
+- Auto-forward: press U and your character keeps walking ahead until you press it again, take over, or a drop, deep water, an obstacle, a fight or a menu stops it. The key can be changed in Controls.
+
+### Also
+
+- You can sit down and gesture beside a hearth, a wall or a stone.
+- Grass no longer crosses the picture when the camera is low behind you.
+- Changing what you hold is seen: the hand goes to the belt and comes back with the new thing.
+
+### What to try
+
+- Walk and run through a wood for a few minutes. Your steps and breath should not tire you. Then run until the stamina bar is empty and listen to the recovery.
+- Cross grass, a wood, a beach, rock and a plank floor and tell us which ground sounds wrong.
+- Open the map (M), right click a place you have already seen and choose "Go here". Close the map, watch the walk, and take over with W, A, S or D.
+
+### Limits of this test
+
+- The sound was checked with measurements and renders of the game's own mix, not by ear. Before and after samples are kept for the owner to compare. The final levels wait for a human judgement.
+- The breath and step recordings are CC0 field recordings. Snow and wading still use the earlier takes.
+- The map walk and auto-forward were run in background sessions on one Mac. A real mouse, a pad, Windows and two machines are not checked. Following another player is not built yet.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.19](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.19)
 
 **game-v0.2.0-alpha.19** · alpha · build 3749 · `0f084cb51`

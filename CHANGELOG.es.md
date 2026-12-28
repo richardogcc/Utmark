@@ -4,6 +4,50 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.20](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.20)
+
+**game-v0.2.0-alpha.20** · alpha · compilación 3757 · `033bb1328`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.20
+
+### Sonido: un cuerpo más callado
+
+Tras la prueba del propietario, los sonidos de tu personaje pasan a segundo plano para que lo que oigas sea el mundo.
+
+- Ya no te oyes respirar al estar quieto, andar, correr o trabajar. La respiración solo suena cuando te has quedado sin fuerzas, has estado a punto de ahogarte o te estás helando, y entonces son unas pocas respiraciones grabadas, cortas, que se apagan.
+- Tus pasos suenan mucho más bajos que antes y quedan por debajo de los de los demás. Cada suelo tiene su grabación: hierba seca y mojada, suelo de bosque, tierra, barro, arena, grava, roca, tablas y nieve. La misma toma no se repite dos veces seguidas.
+- Se acabaron los gruñidos al caer o al recibir un golpe. El equipo solo se oye de vez en cuando y solo con mucha carga.
+- Nuevos ajustes de sonido: tus pasos, tu respiración, tu cuerpo y equipo. «Tu personaje» pasa a llamarse «Otras personas y acciones». Se conservan tus ajustes anteriores.
+
+### Moverse
+
+- Ir andando a un lugar desde el mapa: clic derecho en un punto o en una marca y «Ir hasta aquí», o añade hasta ocho paradas e inicia la ruta. Tu personaje va por el terreno que tu mapa conoce y se detiene cuando tocas una tecla de movimiento, cuando recibe daño o hay una amenaza, o cuando no hay camino conocido. El panel «Viaje» del mapa guarda las preferencias.
+- Autoavance: pulsa U y tu personaje sigue andando hasta que la pulses otra vez, retomes el control o lo detenga una caída, agua profunda, un obstáculo, una pelea o un menú. La tecla se cambia en Controles.
+
+### Además
+
+- Puedes sentarte y hacer gestos junto a un hogar, una pared o una piedra.
+- La hierba ya no cruza la imagen cuando la cámara queda baja detrás de ti.
+- Cambiar lo que llevas en la mano se ve: la mano va al cinto y vuelve con lo nuevo.
+
+### Qué probar
+
+- Anda y corre por un bosque unos minutos. Tus pasos y tu respiración no deberían cansarte. Después corre hasta vaciar la barra de energía y escucha la recuperación.
+- Cruza hierba, bosque, playa, roca y un suelo de tablas y dinos qué suelo suena mal.
+- Abre el mapa (M), clic derecho en un lugar que ya hayas visto y «Ir hasta aquí». Cierra el mapa, mira cómo anda y retoma el control con W, A, S o D.
+
+### Límites de esta prueba
+
+- El sonido se ha comprobado con medidas y con grabaciones de la mezcla del propio juego, no de oído. Se conservan muestras de antes y después para que el propietario las compare. Los niveles definitivos esperan una valoración humana.
+- Las grabaciones de respiración y pasos son grabaciones de campo CC0. Nieve y vadeo siguen con las tomas anteriores.
+- El paseo por el mapa y el autoavance se han ejecutado en sesiones de fondo en un Mac. Faltan ratón y mando reales, Windows y dos equipos. Seguir a otro jugador aún no está hecho.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.19](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.19)
 
 **game-v0.2.0-alpha.19** · alpha · compilación 3749 · `0f084cb51`
