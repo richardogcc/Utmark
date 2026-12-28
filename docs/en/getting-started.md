@@ -143,3 +143,4 @@ earlier counts. If you prefer to go your own way, do not follow any.
 - Always carry something to light a fire.
 - Look at the sky. If a storm is coming, turn back.
 - Friends make the winter shorter: see [Multiplayer](multiplayer.md).
+- Want to help us polish how the game feels? Take the [immersion walk](immersion-walk.md): fifteen minutes.

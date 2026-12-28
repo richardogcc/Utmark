@@ -147,3 +147,4 @@ prefieres ir a tu aire, no sigas ninguna.
 - Lleva siempre algo con lo que hacer fuego.
 - Mira el cielo. Si viene tormenta, da la vuelta.
 - Con amigos el invierno se hace más corto: mira [Multijugador](multiplayer.md).
+- ¿Quieres ayudarnos a pulir cómo se siente el juego? Haz el [recorrido de inmersión](recorrido-de-inmersion.md): quince minutos.
