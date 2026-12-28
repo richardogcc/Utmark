@@ -4,6 +4,43 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.24](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.24)
+
+**game-v0.2.0-alpha.24** · alpha · compilación 3782 · `7830aa177`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.24
+
+### Jornaleros: zonas en el mapa, arcones con destino, cuánto guardar y nuevas formas de pago
+
+- Zonas de trabajo. En el mapa, una tarjeta bajo la rosa traza hasta ocho círculos o rectángulos para tus jornaleros. Una zona protegida se deja en paz; una zona de tala, de recolección o de cantera es el único sitio donde tus jornaleros hacen ese trabajo. Cada una tiene nombre, color y tamaño, y se puede ocultar, mover o borrar. Las zonas no te limitan a ti.
+- Arcones con destino. Un botón en la pestaña del arcón dice para qué es. «Solo yo» deja fuera a los jornaleros; leña, comida y piedra y mineral son donde los jornaleros guardan primero esas cosas.
+- Cuánto guardar. Dices al jornalero cuánto quieres de cada cosa en los arcones (20, 60, 120 o 240). Al llegar ahí la deja en paz y trae más solo cuando falta la mitad.
+- Paga de fiado. Recibes un aviso cuando le quedan dos tareas pagadas. Sin paga hace cuatro tareas más de fiado y luego espera; la próxima paga cubre primero lo que le debes. Si le despides debiéndole, la deuda sale de la próxima paga que entregues a cualquier jornalero.
+- A cambio de una parte. Un jornalero puede trabajar la tierra por una parte: talar, recoger y picar piedra dejan de gastar tareas pagadas y se queda con una de cada tres cosas que trae. Sus otras tareas y la guardia se pagan como siempre.
+- Picar piedra. Préstale un mazo, un pico o una pala en vez del hacha y da un orden a «Picar piedra»: rompe las rocas pequeñas cerca de su sitio y guarda la piedra en el arcón.
+- Práctica. Tras doce tareas de una clase, una de cada seis de esa clase no gasta de las pagadas; diestro, una de cada cuatro; maestro, una de cada tres. Sus cuentas dicen el nivel.
+- Un caserío no deja marchar a más de dos de los suyos a la vez, los contrate quien los contrate.
+
+### Qué probar
+
+- Abre el mapa, despliega la tarjeta de zonas, traza una zona protegida sobre un bosquecillo junto a tu casa y una de tala más lejos, y mira dónde tala tu jornalero.
+- Abre un arcón, cambia para qué es y deja cosas sueltas cerca para que el jornalero las guarde.
+- En el panel del jornalero, cambia «Cuánto guarda de cada cosa» y activa «Trabajar la tierra a cambio de una parte»; mira después sus cuentas.
+- Deja que se le acabe la paga: lee los avisos, mira lo que le debes en su panel y paga.
+
+### Límites de esta prueba
+
+- Las zonas se han visto trazadas en el mapa en una partida en marcha; un jornalero obedeciéndolas, el fiado, la deuda y la parte se han comprobado con pruebas automáticas.
+- Las zonas aún no se trazan arrastrando y no afectan a tus propias órdenes, a la construcción ni al transporte. El jornalero no se marcha por impago: espera. No hay todavía salario por jornada ni día de cobro.
+- Todo se ha ejecutado en sesiones de fondo en un Mac: faltan ratón y mando reales, Windows y dos equipos.
+
+### Instalación y compatibilidad
+
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia. Un mundo guardado con esta versión que tenga zonas, deudas o jornaleros a cambio de una parte no se abre con una Alpha anterior.
+- Protocolo 119: quien siga en la Alpha 23 o anterior no puede unirse a un anfitrión con esta versión. Actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.23](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.23)
 
 **game-v0.2.0-alpha.23** · alpha · compilación 3773 · `d01771634`

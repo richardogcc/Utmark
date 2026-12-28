@@ -4,6 +4,43 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.24](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.24)
+
+**game-v0.2.0-alpha.24** · alpha · build 3782 · `7830aa177`
+
+28 December 2026 · Utmark 0.2.0-alpha.24
+
+### Hired hands: zones on the map, chests set aside, how much to keep and new ways to pay
+
+- Work zones. On the map, a card under the compass draws up to eight circles or boxes for your hired hands. A kept zone is left alone; a felling, gathering or quarry zone is the only place your hands do that work. Each has a name, a colour and a size, and can be hidden, moved or rubbed out. Zones do not limit you.
+- Chests set aside. A button in the chest's tab says what it is for. "Me only" keeps hired hands out of it; wood, food, and stone and ore are where hired hands put those goods first.
+- How much to keep. You tell a hired hand how much of each thing you want in the chests (20, 60, 120 or 240). At that amount it leaves the thing alone, and brings more only when half is gone.
+- Pay on trust. You are warned when two paid jobs are left. Out of pay a hand does four jobs more on trust and then waits; the next wage pays what you owe first. If you let a hand go while you owe it, the debt comes out of the next wage you pay any hand.
+- For a share. A hand can work the land for a share: felling, gathering and breaking rock then cost no pay, and it keeps one in three of what it brings. Its other jobs and the watch are paid as before.
+- Breaking rocks. Lend a hand a maul, a pick or a shovel in place of the axe and rank "Break rocks": it breaks the smaller rocks near its place and puts the stone in the chest.
+- Practice. After twelve jobs of a kind, one job in six of that kind takes nothing from the jobs you paid for; skilled, one in four; a master, one in three. Its account names the level.
+- A yard lets no more than two of its people work away at a time, whoever hires them.
+
+### What to try
+
+- Open the map, unfold the zones card, draw a kept zone over a grove by your house and a felling zone further off, and watch where your hand fells.
+- Open a chest, change what it is for, and leave things on the ground nearby for the hand to put away.
+- In the hand's panel, change "How much to keep of each thing" and turn on "Work the land for a share"; read its account afterwards.
+- Let its pay run out: read the notices, see what you owe in its panel, and pay.
+
+### Limits of this test
+
+- Zones were seen drawn on the map in a running game; a hand heeding them, trust, the debt and the share were checked by automatic tests.
+- Zones are not yet drawn by dragging and do not affect your own orders, building or carrying. A hand does not walk out over an unpaid debt: it waits. There is no pay by the day or pay day yet.
+- Everything ran in background sessions on one Mac: real mouse and gamepad, Windows and two machines are pending.
+
+### Installation and compatibility
+
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup. A world saved by this version that holds zones, debts or hands on a share does not open in an earlier Alpha.
+- Protocol 119: players on Alpha 23 or earlier cannot join a host on this version. Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.23](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.23)
 
 **game-v0.2.0-alpha.23** · alpha · build 3773 · `d01771634`
