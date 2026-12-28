@@ -4,6 +4,34 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.14](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.14)
+
+**game-v0.2.0-alpha.14** · alpha · build 3717 · `e4b60abe5`
+
+28 December 2026 · Utmark 0.2.0-alpha.14
+
+### Cutting a trunk into logs
+
+- Each log now comes off where you strike. With an axe in hand, a pale line across the bark shows where the next log will part. Stand beside it and cut.
+- From further along the trunk an arrow points to the line and a message asks you to move to the mark. In Alpha 13 the axe could land near you while the wood parted metres away.
+- The first log comes off the far end of the trunk, away from the stump. Walk the trunk towards the stump as you go.
+
+### The last swing
+
+- The crown and its branches stay in place until the axe lands when you limb a trunk. They used to vanish while the blade was still rising.
+- Holding E during the last swing no longer picks up a log that is still part of the trunk.
+
+### Limits of this build
+
+- The mark can be reached from either side of the trunk and while afloat. A trunk lying against a rock face may leave its mark out of reach. Tell us if you find one.
+- A short roll still covers up to 26 cm. Floating wood does not yet drift with the current.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 13. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.13](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.13)
 
 **game-v0.2.0-alpha.13** · alpha · build 3712 · `bc0510eeb`

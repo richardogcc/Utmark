@@ -4,6 +4,34 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.14](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.14)
+
+**game-v0.2.0-alpha.14** · alpha · compilación 3717 · `e4b60abe5`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.14
+
+### Cortar el tronco en leños
+
+- Cada leño se separa donde golpeas. Con el hacha en la mano, una línea clara sobre la corteza señala por dónde se soltará el siguiente. Ponte a su lado y corta.
+- Desde más lejos, una flecha apunta a la línea y un aviso te pide acercarte a la marca. En la Alpha 13 el hacha podía caer a tu lado mientras la madera se separaba a varios metros.
+- El primer leño sale del extremo del tronco más alejado del tocón. Avanza hacia el tocón a medida que cortas.
+
+### El último golpe
+
+- Al quitar las ramas, la copa sigue en su sitio hasta que llega el hacha. Antes desaparecía mientras el filo aún subía.
+- Mantener pulsada la E durante el último golpe ya no recoge un leño que todavía forma parte del tronco.
+
+### Límites de esta prueba
+
+- La marca se alcanza desde cualquiera de los dos lados del tronco y también a nado. Si un tronco queda pegado a una pared de roca, la marca podría quedar fuera de alcance. Avísanos si encuentras un caso.
+- El giro tras el corte sigue siendo breve, de 26 cm como máximo. La corriente aún no arrastra la madera que flota.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 13. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.13](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.13)
 
 **game-v0.2.0-alpha.13** · alpha · compilación 3712 · `bc0510eeb`
