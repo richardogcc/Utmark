@@ -4,7 +4,7 @@
 
 > Utmark se instala con **Utmark Launcher**. Las versiones del juego son todavía **experimentales**.
 
-**Launcher 1.3.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.16](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.16).
+**Launcher 1.3.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.17](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.17).
 Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 

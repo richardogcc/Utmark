@@ -4,6 +4,50 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.17](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.17)
+
+**game-v0.2.0-alpha.17** · alpha · compilación 3738 · `3a9087f08`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.17
+
+### Guarda una copia y actualiza tus mundos
+
+- Esta versión usa el generador de mundos 23, porque algunos ríos salían sobre el lago como un acueducto. Ahora entran por la orilla.
+- Los mundos que ya tienes se actualizan desde el menú Partidas, que guarda una copia. Un mundo actualizado no puede volver a una versión anterior.
+
+### Plantas y rastros
+
+- La hierba, los helechos y los arbustos se apartan cuando pasáis tú, otros jugadores o los animales, y se levantan poco a poco.
+- Las huellas, las salpicaduras al vadear y el sonido de los pasos siguen a los pies que ves, también en las cuestas.
+
+### Agua y lluvia
+
+- Saltar al agua, salir de ella, los animales y las flechas salpican. Goteas al salir, y bajo el agua el mundo suena apagado.
+- La lluvia salpica en los tejados y abre anillos en los charcos. Al vadear, la ropa se moja hasta donde llegó el agua, y en primera persona los brazos se ven mojados.
+- En el lado abierto de un porche, un viento fuerte te moja un poco. Entre cuatro paredes sigues seco.
+
+### Luz
+
+- De noche, el humo del hogar ya no tapa la casa, y una casa encendida resulta más cálida frente a la oscuridad.
+- Puertas y paredes ya no se vuelven negras de cerca. En un día de lluvia, la casa está más oscura por dentro que con sol.
+
+### Qué probar
+
+- Corre por una pradera en tercera persona y mira atrás. Después entra en el mar corriendo.
+- Entra en una casa larga a mediodía, con lluvia y de noche.
+
+### Límites de esta prueba
+
+- Las plantas a más de unos 12 metros no reaccionan, y su sombra no acompaña el movimiento.
+- La lluvia que entra bajo un alero te moja, pero ahí no se ven las gotas. Las herramientas en la mano no se ven mojadas.
+- Si tu mundo tiene un molino de agua o nasas junto a la entrada de un río en un lago, revísalos después de actualizar.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantiene el formato de guardado 18 de la Alpha 16. El generador de mundos pasa del 22 al 23.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.16](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.16)
 
 **game-v0.2.0-alpha.16** · alpha · compilación 3730 · `25d0f6b89`

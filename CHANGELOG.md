@@ -4,6 +4,50 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.17](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.17)
+
+**game-v0.2.0-alpha.17** · alpha · build 3738 · `3a9087f08`
+
+28 December 2026 · Utmark 0.2.0-alpha.17
+
+### Back up and update your worlds
+
+- This version uses world generator 23, because some rivers ran out over a lake like an aqueduct. They now enter it at the shore.
+- Existing worlds have to be updated from the Games menu, which keeps a backup. An updated world cannot go back to an older version.
+
+### Plants and tracks
+
+- Grass, ferns and bushes part when you, other players or animals pass, and rise again little by little.
+- Footprints, wading splashes and the sound of steps follow the feet you see, on slopes too.
+
+### Water and rain
+
+- Jumping in, climbing out, animals and arrows splash. You drip when you come out, and the world sounds muffled under water.
+- Rain splashes on roofs and rings the puddles. Wading wets your clothes as high as the water came, and your arms look wet in first person.
+- At the open side of a porch a strong wind wets you a little. Inside four walls you stay dry.
+
+### Light
+
+- By night the hearth smoke no longer hides the room, and a lit house feels warmer against the dark.
+- Doors and walls no longer turn black up close. A rainy day is dimmer indoors than a sunny one.
+
+### Try this
+
+- Run through a meadow in third person and look back. Then enter the sea at a run.
+- Walk into a longhouse at noon, in the rain and by night.
+
+### Limits of this build
+
+- Plants more than about 12 metres away do not react, and their shadows do not follow the movement.
+- Rain blown under an eave wets you, but its streaks are not drawn there. Held tools do not look wet.
+- Updating a world that already has a water mill or fish traps by a lake mouth is worth a look afterwards.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 carries over from Alpha 16. The world generator goes from 22 to 23.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.16](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.16)
 
 **game-v0.2.0-alpha.16** · alpha · build 3730 · `25d0f6b89`
