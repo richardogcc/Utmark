@@ -4,6 +4,43 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.18](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.18)
+
+**game-v0.2.0-alpha.18** · alpha · build 3744 · `21e792153`
+
+28 December 2026 · Utmark 0.2.0-alpha.18
+
+### Settlements
+
+- People running from a wolf or a storm open the door to get in, and come out one after the other.
+- Whoever sells watches the road, turns to you without haste as you come near, and puts up a hood in foul weather.
+- Settlements with a forge use it: by day, every other hour, somebody hammers a hot bar at the anvil.
+- The fish on the rack and the sacks show how much food a settlement has. Yards among trees now have them too.
+- A house with its hearth burning is known from afar by its smoke, and people still out after dark carry a torch.
+- Ferns, bushes and saplings no longer grow through houses, benches and trodden paths.
+
+### Animals
+
+- Deer and other animals raise their head when they notice you.
+- They move their feet when they turn on the spot, and lean into a bend at a run.
+- In the rain they lower their head and now and then shake off the water.
+
+### Try this
+
+- Visit a settlement by day and by night. If it has a forge, wait there for a while.
+- Walk upright towards a deer until it looks at you, and keep going.
+
+### Limits of this build
+
+- The work at the forge is there to be seen: it uses and makes nothing.
+- People still vanish as they cross a doorway. They do not live inside the house.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.17](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.17)
 
 **game-v0.2.0-alpha.17** · alpha · build 3738 · `3a9087f08`

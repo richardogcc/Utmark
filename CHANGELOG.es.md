@@ -4,6 +4,43 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.18](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.18)
+
+**game-v0.2.0-alpha.18** · alpha · compilación 3744 · `21e792153`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.18
+
+### Asentamientos
+
+- Al huir de un lobo o de una tormenta, la gente abre la puerta para entrar y después sale de uno en uno.
+- Quien vende mira al camino, se vuelve hacia ti sin prisa cuando te acercas y se pone la capucha con mal tiempo.
+- Los asentamientos con fragua la usan: de día, cada dos horas, alguien golpea una barra al rojo en el yunque.
+- El pescado del secadero y los sacos muestran cuánta comida tiene el asentamiento. En los patios entre árboles ahora también aparecen.
+- El humo de una casa con el hogar encendido se ve desde lejos, y quien sigue fuera de noche lleva antorcha.
+- Los helechos, arbustos y brotes ya no atraviesan casas, bancos ni caminos pisados.
+
+### Animales
+
+- Los ciervos y otros animales levantan la cabeza cuando te descubren.
+- Mueven las patas al girar parados y se inclinan en las curvas al correr.
+- Bajo la lluvia bajan la cabeza y a veces se sacuden el agua.
+
+### Qué probar
+
+- Visita un asentamiento de día y de noche. Si tiene fragua, espera allí un rato.
+- Acércate de pie a un ciervo hasta que te mire, y sigue avanzando.
+
+### Límites de esta prueba
+
+- El trabajo en la fragua es ambiente: no gasta ni produce nada.
+- La gente todavía desaparece al cruzar la puerta. No vive dentro de la casa.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.17](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.17)
 
 **game-v0.2.0-alpha.17** · alpha · compilación 3738 · `3a9087f08`
