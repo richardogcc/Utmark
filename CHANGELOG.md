@@ -4,6 +4,39 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.25](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.25)
+
+**game-v0.2.0-alpha.25** · alpha · build 3788 · `9f358ec47`
+
+28 December 2026 · Utmark 0.2.0-alpha.25
+
+### Hired hands: carrying, the book's page of your people, and notices when one stops
+
+- Carrying. A new job for a hired hand, "Carry": what lies in a chest for anything goes to the chest you set aside for wood, food or stone, one load a job. It never touches a chest you keep for yourself or a tool you lent. Nothing is made or lost on the way.
+- Your people. The book has a new page: how many work for you, who has stopped and why, where each one works (direction and distance), what you asked of them, and what they have all cost and brought. It shows no gain: goods in a chest are not counted as sold. To give an order you still speak with them.
+- One notice when a hand stops. If a hired hand stops for something you can fix (no tool, no chest, a full chest, nothing left to do, no bed) you get one short notice, not one every few minutes. The book says who and why.
+- No two at the same thing. Two hired hands no longer go for the same tree, rock, pile, fire or chest.
+- Plainer reasons. A hand that sees work it cannot reach, or is to keep a fire with nothing to burn in its chests, now says so.
+
+### What to try
+
+- Set a chest aside for wood or stone, put some of it in another chest by the hand's bed, rank "Carry" in its panel and watch it move a load.
+- Open the book and turn to "Your people" far from home: read who is stopped and what they have cost.
+- Take the axe back from a hand ranked to fell: wait for the notice and read the reason in the book.
+
+### Limits of this test
+
+- The page of your people was seen in a running game with one hired hand. Carrying, the notice, the reasons and two hands keeping off each other's work were checked by automatic tests, not seen in a running game.
+- A hand carries only between the chests by its own bed, and the load is not seen in its arms. Hired hands do not build yet. The notice does not name the hand.
+- Everything ran in background sessions on one Mac: real mouse and gamepad, Windows and two machines are pending.
+
+### Installation and compatibility
+
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup. A world saved by this version that holds zones, debts, hands on a share or a hand told to carry does not open in an earlier Alpha.
+- Protocol 120: players on Alpha 24 or earlier cannot join a host on this version. Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.24](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.24)
 
 **game-v0.2.0-alpha.24** · alpha · build 3782 · `7830aa177`

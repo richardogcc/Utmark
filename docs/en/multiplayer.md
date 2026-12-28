@@ -35,7 +35,7 @@ You need the **same version of the game** as the host and the same content. If t
 Your character is tied to your installation's identity. Use `/nick Name` to rename it.
 Choose **New character** only to start another. Keep your identity key private.
 
-Alpha.24 uses protocol 119 and generator 23. Review versions and content if the host uses mods.
+Alpha.25 uses protocol 120 and generator 23. Review versions and content if the host uses mods.
 A separate profile preserves your own selection. You can cancel and install trusted packages manually.
 
 ### Dedicated server and local network

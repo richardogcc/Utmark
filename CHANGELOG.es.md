@@ -4,6 +4,39 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.25](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.25)
+
+**game-v0.2.0-alpha.25** · alpha · compilación 3788 · `9f358ec47`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.25
+
+### Jornaleros: llevar cosas, la página «Tu gente» del libro y avisos cuando uno se para
+
+- Llevar. Una labor nueva para el jornalero, «Llevar»: lo que hay en un arcón para cualquier cosa pasa al arcón que hayas destinado a leña, comida o piedra, una carga por tarea. Nunca toca un arcón que te guardas ni una herramienta prestada. Por el camino ni se crea ni se pierde nada.
+- Tu gente. El libro tiene una página nueva: cuántos trabajan para ti, quién se ha parado y por qué, dónde trabaja cada uno (rumbo y distancia), qué le has pedido y cuánto han costado y traído entre todos. No enseña ganancia: lo guardado en un arcón no se cuenta como vendido. Para dar una orden sigues hablando con ellos.
+- Un solo aviso cuando uno se para. Si un jornalero se queda parado por algo que puedes resolver (sin herramienta, sin arcón, arcón lleno, nada que hacer, sin cama) recibes un aviso breve, no uno cada pocos minutos. El libro dice quién y por qué.
+- Nunca dos a lo mismo. Dos jornaleros ya no van al mismo árbol, roca, montón, fuego o arcón.
+- Motivos más claros. El jornalero que ve trabajo pero no encuentra paso, o que debe cuidar un fuego sin nada que quemar en sus arcones, ahora lo dice.
+
+### Qué probar
+
+- Destina un arcón a leña o a piedra, deja algo de eso en otro arcón junto a la cama del jornalero, dale un orden a «Llevar» en su panel y mira cómo mueve una carga.
+- Abre el libro y ve a «Tu gente» lejos de casa: lee quién está parado y cuánto han costado.
+- Quítale el hacha a un jornalero que tenga orden de talar: espera el aviso y lee el motivo en el libro.
+
+### Límites de esta prueba
+
+- La página «Tu gente» se ha visto en una partida en marcha con un jornalero. Llevar, el aviso, los motivos y que dos jornaleros no se pisen el trabajo se han comprobado con pruebas automáticas, no vistos en una partida en marcha.
+- El jornalero solo lleva entre los arcones de su propia cama y no se le ve la carga en brazos. Los jornaleros aún no construyen. El aviso no nombra al jornalero.
+- Todo se ha ejecutado en sesiones de fondo en un Mac: faltan ratón y mando reales, Windows y dos equipos.
+
+### Instalación y compatibilidad
+
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia. Un mundo guardado con esta versión que tenga zonas, deudas, jornaleros a cambio de una parte o con orden de llevar no se abre con una Alpha anterior.
+- Protocolo 120: quien siga en la Alpha 24 o anterior no puede unirse a un anfitrión con esta versión. Actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.24](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.24)
 
 **game-v0.2.0-alpha.24** · alpha · compilación 3782 · `7830aa177`
