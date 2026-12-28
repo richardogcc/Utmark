@@ -4,6 +4,45 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.23](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.23)
+
+**game-v0.2.0-alpha.23** · alpha · compilación 3773 · `d01771634`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.23
+
+### Contratar: las condiciones, las cuentas y un jornalero que mantiene los fuegos
+
+- Antes de contratar, el panel del caserío dice las condiciones con palabras llanas: la paga y lo que compra, el horario, las clases de trabajo, lo que la persona necesita en tu casa (una cama propia bajo techo cerca de la tuya y un arcón junto a ella) y cómo termina el acuerdo.
+- El jornalero lleva sus cuentas. Su panel dice las tareas hechas de cada clase, las noches de guardia, lo que ha traído a tus arcones, lo que ha tomado de ellos para sembrar o para quemar, el desgaste causado a la herramienta que le prestaste y las pagas que le has entregado.
+- Una quinta clase de trabajo, «Mantener vivos los fuegos»: pone troncos y palos del arcón que hay junto a su cama en cualquier fuego construido por ti cerca de su sitio al que le queden menos de dos horas. Está apagada hasta que le das un orden en el panel, porque gasta tu leña. Nada sale de la nada: cada tronco sale del arcón.
+- El jornalero sigue siendo la misma persona de antes: cobra por adelantado por tarea, duerme de noche, no sale con tormenta y puedes despedirle cuando quieras; te devuelve las tareas sin hacer y la herramienta.
+
+### Órdenes: una página de ajustes, un resumen y seguir a un compañero
+
+- Los ajustes tienen una página nueva, «Órdenes»: cuánto, cuánto tiempo y hasta dónde llega una orden, cuántos árboles, qué conservar en la bolsa, cuándo la detiene una herramienta gastada y si el peligro la termina.
+- Cuando una orden termina, su placa dice lo que ha dado, lo que ha gastado y cuánto ha desgastado la herramienta. Una orden con cantidad dice además cuánto le queda aproximadamente.
+- Seguir a otro jugador: cuando asiente cerca de ti, la rueda de órdenes (coma) ofrece «Seguir» mientras le miras. Tu personaje se mantiene unos pasos por detrás, espera cuando se detiene y corre si se queda atrás. Termina cuando niega con la cabeza, cuando se pierde de vista o cuando tocas una tecla de movimiento. No se puede seguir a nadie sin que asienta.
+
+### Qué probar
+
+- Abre Ajustes, «Órdenes», cambia el número de árboles, da «Talar árboles aquí» y lee la placa al terminar.
+- Con un amigo: que asienta (rueda de gestos) a tu lado, mírale, coma, «Seguir».
+- En casa, con una cama libre bajo techo y un arcón al lado: habla con un caserío donde te conozcan, lee las condiciones, contrata, presta un hacha y ordena los trabajos. Da un orden a «Mantener vivos los fuegos», deja troncos en ese arcón y deja que una hoguera se consuma. Abre después el panel del jornalero y lee las cuentas.
+
+### Límites de esta prueba
+
+- Las condiciones en el panel del caserío, la página de órdenes y el resumen de la orden se han visto en una partida en marcha. El panel del jornalero con las cuentas y la fila de los fuegos, y un jornalero alimentando un fuego, solo se han comprobado con pruebas automáticas, no en una partida en marcha.
+- Seguir se ha ejecutado con dos ventanas del juego en un Mac, no entre dos equipos.
+- El jornalero aún no es una de las personas con nombre del caserío, y todavía no puedes elegir quién viene, regatear la paga ni fijar su horario. Vendrán más clases de trabajo, necesidades y satisfacción.
+- Todo se ha ejecutado en sesiones de fondo en un Mac: faltan ratón y mando reales, Windows y dos equipos.
+
+### Instalación y compatibilidad
+
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.22](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.22)
 
 **game-v0.2.0-alpha.22** · alpha · compilación 3765 · `337c5731d`

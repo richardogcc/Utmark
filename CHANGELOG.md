@@ -4,6 +4,45 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.23](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.23)
+
+**game-v0.2.0-alpha.23** · alpha · build 3773 · `d01771634`
+
+28 December 2026 · Utmark 0.2.0-alpha.23
+
+### Hiring: the terms, the account and a hand that keeps the fires
+
+- Before you hire, the yard's panel tells the terms in plain words: the pay and what it buys, the hours, the kinds of work, what the person needs at your home (a bed of their own under a roof near yours, and a chest by it), and how the agreement ends.
+- A hired hand keeps an account. Its panel tells the jobs it has done of each kind, its nights on watch, what it brought to your chests, what it took from them to sow or to burn, the wear it put on the tool you lent and the wages you handed over.
+- A fifth kind of work, "Keep the fires fed": the hand puts logs and sticks from the chest by its bed on any fire you built near its place that has under two hours left. It is off until you rank it in the panel, because it spends your wood. Nothing is made from nothing: each log leaves the chest.
+- The hand is still the same person as before: paid in advance per job, asleep at night, indoors in a storm, and yours to dismiss at any time with the unspent jobs and the tool returned.
+
+### Orders: a settings page, a summary and following a companion
+
+- Settings have a new page, "Orders": how many, how long and how far an order goes, how many trees, what to keep in the bag, when a worn tool stops it and whether danger ends it.
+- When an order ends, its plate tells what it gave, what it used up and how much it wore the tool. A counted order also tells about how long is left.
+- Follow another player: when they nod near you, the order wheel (comma) offers "Follow" while you look at them. Your character keeps a few steps behind, waits when they stop and runs when left behind. It ends when they shake their head, when they go out of sight or when you touch a movement key. Nobody can be followed without their nod.
+
+### What to try
+
+- Open Settings, "Orders", change the number of trees, then give "Fell trees here" and read the plate when it ends.
+- With a friend: let them nod (gesture wheel) next to you, look at them, comma, "Follow".
+- At home with a spare bed under a roof and a chest beside it: talk to a yard where you are known, read the terms, hire, lend an axe and rank the work. Rank "Keep the fires fed", put logs in that chest and let a campfire burn low. Open the hand's panel later and read the account.
+
+### Limits of this test
+
+- The terms in the yard's panel, the orders page and the order summary were seen in a running game. The hand's own panel with the account and the fire row, and a hand feeding a fire, were checked by automated tests only and not seen in a running game.
+- Following was run with two game windows on one Mac, not across two machines.
+- A hand is not yet one of the yard's named people, and you cannot yet choose who comes, bargain the pay or set their hours. More kinds of work, needs and satisfaction come next.
+- Everything ran in background sessions on one Mac: real mouse and gamepad, Windows and two machines are pending.
+
+### Installation and compatibility
+
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.22](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.22)
 
 **game-v0.2.0-alpha.22** · alpha · build 3765 · `337c5731d`
