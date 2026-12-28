@@ -4,6 +4,43 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.16](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.16)
+
+**game-v0.2.0-alpha.16** · alpha · build 3730 · `25d0f6b89`
+
+28 December 2026 · Utmark 0.2.0-alpha.16
+
+### Fighting
+
+- A blow lands when you see it land. The knife is quick, the axe takes its swing, the maul is slow and heavy, and the spear is thrust in both hands. The animal reacts, bleeds and cries at that moment.
+- Bare fists are seen. Axes and mauls now swing at animals too.
+
+### Fishing
+
+- Anglers are seen from outside with the rod in both hands. They cast, wind and lean against a fish.
+- Empty a fish trap by reaching into the water. The fish comes out in your hand.
+
+### Hunting
+
+- Animals stand and lie along the slope. A carcass no longer hangs in the air when you dig under it.
+- Butchering needs you beside the animal, no longer eight metres away.
+
+### Garden
+
+- Sowing and harvesting turn the earth, with sound. Your hand comes up with the crop held by its leaves.
+
+### Limits of this build
+
+- Other players see the earth move and the fish leave the trap, but not your hand there. They see an animal react a little later than you do.
+- Gamepads only move through menus, so a bite does not vibrate.
+- Struck animals turn and stagger, without flinch animations of their own.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 15. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.15](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.15)
 
 **game-v0.2.0-alpha.15** · alpha · build 3727 · `3aba37f45`

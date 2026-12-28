@@ -4,6 +4,43 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.16](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.16)
+
+**game-v0.2.0-alpha.16** · alpha · compilación 3730 · `25d0f6b89`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.16
+
+### Combate
+
+- El golpe llega cuando lo ves llegar. El cuchillo es rápido, el hacha necesita su vuelo, el mazo es lento y pesado, y la lanza se clava con las dos manos. El animal reacciona, sangra y se queja en ese momento.
+- Los puños se ven. Hachas y mazos también se blanden contra los animales.
+
+### Pesca
+
+- Quien pesca se ve desde fuera con la caña en las dos manos. Lanza, recoge y se echa atrás contra el pez.
+- Vacía una nasa metiendo la mano en el agua. El pez sale en ella.
+
+### Caza
+
+- Los animales siguen la ladera, de pie y tendidos. Una presa muerta ya no se queda en el aire si cavas debajo.
+- Para despiezar hay que estar junto al animal, ya no a ocho metros.
+
+### Huerto
+
+- Sembrar y cosechar remueven la tierra, con sonido. La mano sube con la cosecha cogida por las hojas.
+
+### Límites de esta prueba
+
+- Los demás jugadores ven moverse la tierra y salir el pez de la nasa, pero no tu mano. Ven reaccionar al animal un poco más tarde que tú.
+- El mando solo mueve los menús, así que la picada no vibra.
+- Los animales golpeados giran y se tambalean, sin animaciones propias de dolor.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 15. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.15](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.15)
 
 **game-v0.2.0-alpha.15** · alpha · compilación 3727 · `3aba37f45`
