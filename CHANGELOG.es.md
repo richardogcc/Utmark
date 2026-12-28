@@ -4,6 +4,33 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.4.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.4.0)
+
+**launcher-v1.4.0** · stable · compilación 3798 · `e5f7c32e2`
+
+28 de diciembre de 2026 · Utmark Launcher 1.4.0
+
+### El Launcher te dice cómo está
+
+- Una línea al pie de todas las páginas muestra la versión del Launcher y su estado de actualización: actualizado, buscando actualizaciones, una versión más nueva disponible, actualizando con su avance, sin conexión o un error. Pasa el cursor para ver los detalles. Púlsala para abrir Acerca de.
+- «Actualizado» solo aparece cuando la lista oficial de versiones se ha consultado y entendido en esta sesión. Sin conexión, o si la comprobación falla, el Launcher lo dice y muestra la última versión que conocía.
+- Si una actualización falla, no cambia nada: conservas la versión que tenías y puedes reintentarlo desde Acerca de.
+
+### Acerca de
+
+- Abre Acerca de desde la línea del pie o desde Ajustes. Muestra la versión del Launcher, su compilación, fecha de publicación, plataforma y estado, cuándo comprobó por última vez y cuándo se actualizó.
+- El juego tiene su propio bloque: versión instalada, compilación, canal, protocolo de red, generador de mundos y formato de guardado. Si el juego no está instalado, lo indica.
+- Busca actualizaciones con un botón. Lee el historial de actualizaciones del Launcher con las notas de cada versión; las versiones de prueba anteriores aparecen señaladas como tales.
+- Copia la información del sistema para un informe de error. Solo contiene versiones y estados: ni nombre de usuario, ni carpetas, ni nombre del equipo, ni direcciones, ni datos de jugador.
+- Los enlaces al repositorio oficial, notas de versión, documentación, guía de instalación, repositorio de mods, créditos y licencia se abren en tu navegador solo cuando los pulsas.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o 1.3.0 para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Tras actualizarse, el Launcher te lo dice una vez, con un enlace a las novedades. Se conservan perfiles, partidas y rutas.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- Probado en Mac M4. La aplicación no está notarizada. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Esta actualización del Launcher no cambia el juego: sigue con el protocolo 120, el generador 23, el formato de guardado 18, la API de paquetes 1, Lua 5.4.9 y la API de scripts preliminar 1.0.0-rc.4.
+
 ## [Utmark 0.2.0-alpha.26](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.26)
 
 **game-v0.2.0-alpha.26** · alpha · compilación 3795 · `89be7496c`

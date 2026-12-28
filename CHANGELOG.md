@@ -4,6 +4,33 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.4.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.4.0)
+
+**launcher-v1.4.0** · stable · build 3798 · `e5f7c32e2`
+
+28 December 2026 · Utmark Launcher 1.4.0
+
+### The Launcher tells you how it stands
+
+- A line at the bottom of every page shows the Launcher's version and its update state: up to date, looking for updates, a newer version available, updating with its progress, offline or an error. Hover it for details. Press it to open About.
+- "Up to date" appears only after the official list of versions was fetched and understood in this session. Without a connection, or when a check fails, the Launcher says so and shows the last version it knew of.
+- If an update fails, nothing changes: you keep the version you had and can try again from About.
+
+### About
+
+- Open About from the bottom line or from Settings. It shows the Launcher's version, build, publication date, platform and state, when it last checked and when it last updated.
+- The game has its own block: installed version, build, channel, network protocol, world generator and save format. If the game is not installed, it says so.
+- Look for updates with one button. Read the Launcher's update history with the notes of each version; earlier test versions are labelled as such.
+- Copy system information for a bug report. It contains versions and states only: no user name, folders, computer name, addresses or player data.
+- Links to the official repository, release notes, documentation, installation guide, mods repository, credits and licence open in your browser only when you press them.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or 1.3.0 to update automatically. Earlier versions may ask you to press Update. After updating, the Launcher tells you once, with a link to what is new. Profiles, saves and paths stay in place.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- Tested on Mac M4. The app is unnotarised. Windows is cross-compiled without Authenticode and has not been run on Windows. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher update does not change the game: it stays on protocol 120, generator 23, save format 18, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.4.
+
 ## [Utmark 0.2.0-alpha.26](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.26)
 
 **game-v0.2.0-alpha.26** · alpha · build 3795 · `89be7496c`
