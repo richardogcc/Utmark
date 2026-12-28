@@ -4,6 +4,40 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.26](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.26)
+
+**game-v0.2.0-alpha.26** · alpha · compilación 3795 · `89be7496c`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.26
+
+### Jornaleros: las reglas del anfitrión, el Control Center y Lua
+
+- Las reglas del anfitrión. Quien lleva un mundo puede decir cuántos jornaleros tiene cada jugador (ninguno, uno o dos), si descansan mientras su patrón está fuera del mundo, y mandar descansar a todos hasta nueva orden. Los botones están en el panel de administración. El jornalero que descansa por una de estas reglas lo dice en su panel y en el libro.
+- Dejar la tarea. Un administrador puede hacer que los jornaleros dejen la tarea que tienen entre manos. No se cobra y vuelven a buscar trabajo solos.
+- Control Center. La lista de peones contratados dice ahora de quién es cada uno, qué hace o qué espera, la herramienta prestada, lo que ha hecho y guardado, lo que se le debe y las reglas del mundo, con un botón para que uno deje su tarea.
+- Lua 1.0.0-rc.4. Los paquetes pueden leer los jornaleros de un jugador y las reglas del anfitrión. No pueden darles órdenes, moverlos ni cambiar las reglas.
+- Medido. Una sola simulación sirve cerca y lejos: traen lo mismo estés a su lado o a 900 m, y un tick con los 32 jornaleros del mundo cuesta más o menos el doble que uno sin ninguno (41 frente a 20 millonésimas de segundo en un Apple M4).
+
+### Qué probar
+
+- Con un jornalero trabajando, abre el panel de administración y pulsa «Jornaleros: todos descansan». Abre el libro en «Tu gente» y lee por qué se ha parado; pulsa «todos vuelven al trabajo» y mira cómo sigue.
+- En un servidor dedicado, elige «descansan si su patrón no está», sal y vuelve: el jornalero debería haber terminado su tarea y esperado.
+- Elige «nadie puede contratar» e intenta contratar en un caserío: el rechazo dice que el anfitrión no lo permite.
+
+### Límites de esta prueba
+
+- El descanso mandado por el anfitrión se ha visto en una partida en marcha, en el libro. Las demás reglas, dejar la tarea, la tabla del Control Center y las funciones de Lua se han comprobado con pruebas automáticas y contra un servidor local, no vistas en una partida en marcha.
+- Las mediciones son sintéticas: copias de un jornalero en un mundo pequeño de pruebas. No demuestran que una partida real con muchos jugadores y jornaleros vaya bien.
+- Los jornaleros siguen sin construir, y el anfitrión aún no puede limitar las órdenes del propio jugador.
+- Todo se ha ejecutado en sesiones de fondo en un Mac: faltan ratón y mando reales, Windows y dos equipos.
+
+### Instalación y compatibilidad
+
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia. Un mundo guardado con esta versión que tenga zonas, deudas, jornaleros a cambio de una parte o con orden de llevar no se abre con una Alpha anterior; tampoco uno cuyo anfitrión haya cambiado las reglas de los jornaleros.
+- Protocolo 120, como en la Alpha 25: quien siga en la Alpha 24 o anterior no puede unirse a un anfitrión con esta versión. Actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.4, que sigue cargando los paquetes hechos para 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.25](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.25)
 
 **game-v0.2.0-alpha.25** · alpha · compilación 3788 · `9f358ec47`

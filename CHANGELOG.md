@@ -4,6 +4,40 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.26](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.26)
+
+**game-v0.2.0-alpha.26** · alpha · build 3795 · `89be7496c`
+
+28 December 2026 · Utmark 0.2.0-alpha.26
+
+### Hired hands: the host's rules, the control center and Lua
+
+- The host's rules. Whoever runs a world can now say how many hired hands each player may keep (none, one or two), whether they rest while their employer is out of the world, and have all of them rest until told otherwise. The buttons are in the admin panel. A hand that rests for one of these says so in its panel and in the book.
+- Leave the job. An admin can have the hired hands leave the job they are at. Nothing is charged for it and they look for work again by themselves.
+- Control center. The list of hired workers now tells whose each one is, what it is doing or waiting for, the tool it was lent, what it has done and stored, what it is owed and the world's rules, with a button to have one leave its job.
+- Lua 1.0.0-rc.4. Packs can read a player's hired hands and the host's rules. They cannot give them orders, move them or change the rules.
+- Measured. One simulation serves hands near and far: they bring the same whether you stand by or are 900 m away, and a tick with the world's 32 hands costs about twice a tick with none (41 against 20 millionths of a second on an Apple M4).
+
+### What to try
+
+- With a hired hand at work, open the admin panel and press "Hired hands: all rest". Open the book at "Your people" and read why it stopped; press "all back to work" and watch it go on.
+- On a dedicated server, set "rest while their employer is out", leave and come back: the hand should have finished its job and waited.
+- Set "nobody may hire" and try to hire at a yard: the refusal says the host does not allow it.
+
+### Limits of this test
+
+- The rest ordered by the host was seen in a running game, in the book. The other rules, leaving a job, the control center's table and the Lua functions were checked by automatic tests and against a local server, not seen in a running game.
+- The measurements are synthetic: copies of one hand in a small test world. They do not show that a real game with many players and hands runs well.
+- Hired hands still do not build, and a host cannot yet limit the player's own orders.
+- Everything ran in background sessions on one Mac: real mouse and controller, Windows and two machines are pending.
+
+### Installation and compatibility
+
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup. A world saved by this version that holds zones, debts, hands on a share or a hand told to carry does not open in an earlier Alpha; nor does one whose host changed the rules for hired hands.
+- Protocol 120, as in Alpha 25: players on Alpha 24 or earlier cannot join a host on this version. Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.4, which still loads packs made for 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.25](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.25)
 
 **game-v0.2.0-alpha.25** · alpha · build 3788 · `9f358ec47`
