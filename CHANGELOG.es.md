@@ -4,6 +4,43 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.19](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.19)
+
+**game-v0.2.0-alpha.19** · alpha · compilación 3749 · `0f084cb51`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.19
+
+### Sonido
+
+- Las casas devuelven un eco corto y apagado, el bosque uno leve y el campo abierto ninguno.
+- Pájaros y grillos van y vienen. Callan tras un trueno cercano, un árbol que cae o un lobo que caza.
+- Te oyes respirar fuerte después de correr, tiritar con frío y tomar aire al salir de debajo del agua.
+- El equipo roza cuando vas cargado, y los pasos sobre el hielo de un lago suenan a hielo.
+- Nuevos ajustes de sonido: tiempo atmosférico, animales, tu personaje, escucha nocturna y tu propia respiración.
+
+### Jugar en compañía y mods
+
+- Ves y oyes cavar a los demás jugadores: la pala entra en el suelo y salta tierra.
+- Las herramientas y armas de los mods se ven en las manos de todos con su propio modelo, y se usan como hacha, maza, pala o arma según lo que hagan.
+
+### Qué probar
+
+- Tala o golpea una roca dentro de la casa larga y después fuera. Quédate quieto en el bosque de día y tala un árbol.
+- Corre hasta quedarte sin aliento y párate. Si la respiración cansa, se quita en Ajustes, Sonido.
+- Con otra persona: una cava y la otra mira. Con el mod de ejemplo River Guild en ambos lados, fabricad su azuela y talad.
+
+### Límites de esta prueba
+
+- Los demás todavía no te ven comer, beber ni meter la mano en el agua.
+- El sonido se ha comprobado con medidas, no de oído: dinos si la respiración o los silencios no convencen.
+- Los dos jugadores se han probado como dos ventanas en un mismo Mac, no entre dos equipos.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.18](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.18)
 
 **game-v0.2.0-alpha.18** · alpha · compilación 3744 · `21e792153`

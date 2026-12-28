@@ -4,6 +4,43 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.19](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.19)
+
+**game-v0.2.0-alpha.19** · alpha · build 3749 · `0f084cb51`
+
+28 December 2026 · Utmark 0.2.0-alpha.19
+
+### Sound
+
+- Houses answer with a short, dull echo, woods with a faint one, and open ground with none.
+- Birds and crickets come and go. They fall silent after near thunder, a falling tree or a hunting wolf.
+- You hear yourself breathe hard after running, shiver in the cold and gasp when you come up from under water.
+- Gear rubs when you carry a lot, and steps on lake ice sound like ice.
+- New sound settings: weather, animals, your character, night listening, and your own breath on or off.
+
+### Playing together and mods
+
+- You see and hear other players dig: the shovel goes into the ground and earth flies.
+- Tools and weapons from mods are seen in everybody's hands with their own model, and are swung as an axe, a maul, a shovel or a weapon according to what they do.
+
+### What to try
+
+- Fell a tree or strike a rock inside the longhouse and then outside. Stand still in the woods by day and fell a tree.
+- Run until you are out of breath and stop. If the breathing tires you, turn it off in Settings, Sound.
+- With a friend: one digs, the other watches. With the River Guild example mod on both sides, craft its adze and chop.
+
+### Limits of this test
+
+- Others do not yet see you eat, drink or put a hand in the water.
+- The sound was checked with measurements, not by ear: tell us if the breath or the silences feel wrong.
+- Two players were tested as two windows on one Mac, not across two machines.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.18](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.18)
 
 **game-v0.2.0-alpha.18** · alpha · build 3744 · `21e792153`
