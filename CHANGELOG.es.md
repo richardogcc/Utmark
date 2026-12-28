@@ -4,6 +4,45 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.15](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.15)
+
+**game-v0.2.0-alpha.15** · alpha · compilación 3727 · `3aba37f45`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.15
+
+### Picar y cavar
+
+- La roca se parte cuando cae el último mazazo. Grietas, fragmentos y sonido llegan a la vez, y un polvo más ligero ya no la tapa.
+- La mena, las filtraciones y la esteatita suenan y sueltan lascas según lo que son. Al cavar saltan terrones o lascas, y la hierba de alrededor ya no parpadea.
+
+### Construcción y mobiliario
+
+- La mano se adelanta al colocar o quitar una pieza, abrir una puerta, alimentar el fuego o reparar. Las piezas se asientan con algo de polvo y suenan a madera o a piedra.
+- Los cimientos son de piedra irregular y siguen la ladera. Las paredes de zarzo cierran entre sí.
+- Los arcones levantan la tapa con sonido. Arcones y fuegos se usan de cerca, a menos de 3 m y a la vista. Los bancos de trabajo y las forjas ya no sirven a través de una pared.
+
+### Comida y agua
+
+- La comida se ve en un espetón sobre el fuego. Se dora, humea, chisporrotea y se quema si la olvidas.
+- Llena la cantimplora sumergiéndola y bebe en la orilla con la mano.
+
+### Fuego y refugio
+
+- La hoguera prende poco a poco, se consume y acaba en brasas. Al echar leña saltan chispas.
+- El humo sube en un penacho que se inclina con el viento y se recoge bajo el tejado. El aire caliente ya no deforma la vista cuando estás junto al fuego.
+
+### Límites de esta prueba
+
+- Los demás jugadores aún no ven tu mano en el agua. Los dos arcones de Hedeby no enseñan su contenido.
+- Las chimeneas y los hogares de la casa larga conservan el fuego anterior.
+- El humo bajo techo no busca la puerta ni una abertura.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador 22 de la Alpha 14. Conserva copias de seguridad antes de convertir mundos anteriores.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.14](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.14)
 
 **game-v0.2.0-alpha.14** · alpha · compilación 3717 · `e4b60abe5`

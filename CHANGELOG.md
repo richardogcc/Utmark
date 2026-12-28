@@ -4,6 +4,45 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.15](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.15)
+
+**game-v0.2.0-alpha.15** · alpha · build 3727 · `3aba37f45`
+
+28 December 2026 · Utmark 0.2.0-alpha.15
+
+### Mining and digging
+
+- A boulder breaks when the last blow of the maul lands. Cracks, fragments and sound come together, and a lighter dust no longer hides the rock.
+- Ore, seeps and soapstone sound and chip as what they are. Digging throws clods or chips, and the grass around the hole no longer blinks.
+
+### Building and furniture
+
+- Your hand reaches out to place or take down a piece, open a door, feed a fire or mend. Pieces settle with a little dust and sound like wood or stone.
+- Stone foundations are laid in uneven fieldstone and follow a slope. Wattle walls close against each other.
+- Chests lift their lid with sound. Chests and fires now work from beside them, within 3 m and in sight. Workbenches and forges no longer serve through a wall.
+
+### Food and water
+
+- Food shows on a stick over the fire. It browns, steams, hisses and chars if you forget it.
+- Fill a flask by holding it under the water, and drink from the shore with your hand.
+
+### Fire and shelter
+
+- A campfire catches little by little, burns down and ends in glowing coals. Feeding it throws sparks.
+- Smoke rises in one plume that leans with the wind and gathers under a roof. The hot air over a fire no longer warps the view when you stand beside it.
+
+### Limits of this build
+
+- Other players do not yet see your hand at the water. The two Hedeby chests do not show what they hold.
+- Chimneys and the longhouse's own hearths keep their earlier fire.
+- Smoke under a roof does not look for the door or a vent.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and generator 22 carry over from Alpha 14. Keep backups before converting older worlds.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.14](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.14)
 
 **game-v0.2.0-alpha.14** · alpha · build 3717 · `e4b60abe5`
