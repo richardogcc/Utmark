@@ -4,6 +4,45 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.22](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.22)
+
+**game-v0.2.0-alpha.22** · alpha · build 3765 · `337c5731d`
+
+28 December 2026 · Utmark 0.2.0-alpha.22
+
+### Orders to fell, to break rock and to tend the garden
+
+The order wheel (comma) grows with the tool in your hand and with what you look at. As before, you decide what, where and how much; when the order ends your character waits for you.
+
+- Fell this tree: with an axe in hand, looking at a tree. Your character walks up, fells it with the same blows and the same axe wear as by hand, waits until the tree lies still, limbs it, cuts the trunk into logs and takes up the wood.
+- Fell trees here: the same for two trees of that kind within fifteen metres. An order always has a number of trees, twelve at most: there is no "fell the whole forest".
+- Trees close to a building or to another person are left standing, and the wheel says why.
+- Break rocks here: with a maul or a pick, looking at a rock. It is broken and the stone is taken up.
+- Collect what is ready: looking at a garden plot, a hive, a snare, a fish trap or a barrel. Your character goes round every one of that kind near you and takes out what is ready. Nothing unripe is taken and nothing is sown.
+- Collect and refill: the same, and each piece is sown or baited again with what you hold or have at hand. Choosing this entry is your permission to use the seed.
+- The plate under the compass tells the tool's condition while felling and breaking rock. The orders end without the tool, when it is worn out, when the bag is full, and for every reason an order ended before.
+- The crafting panel tells the time of the whole batch when you ask for more than one ("4× · 6 s").
+- In Spanish the entry "Recoger esta clase" is now "Solo esta clase", so that it fits the wheel.
+
+### What to try
+
+- Axe in hand in front of a pine: comma, "Fell this tree". Watch the trunk being cut and the logs collected.
+- Maul in hand in front of a boulder: comma, "Break rocks here".
+- Build two garden plots, hold carrot seed, look at one: comma, "Collect and refill". When they are ripe, "Collect what is ready".
+
+### Limits of this test
+
+- Two trees, fifteen metres and twelve metres of distance to buildings are the starting numbers; the panel to change them comes with the full action menu.
+- Marking single trees or zones as protected, asking for a quantity of wood, a seed reserve, feeding animals and carrying between chests are not done yet.
+- Hives, snares, fish traps and barrels were not run live, only garden plots. Everything was run in background sessions on one Mac: a real mouse, a pad, Windows and two machines are not checked.
+
+### Installation and compatibility
+
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Protocol 118, pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.3.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.21](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.21)
 
 **game-v0.2.0-alpha.21** · alpha · build 3760 · `7ee0a2a6f`

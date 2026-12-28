@@ -14,7 +14,7 @@ Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús po
 | **W A S D** | Caminar |
 | **Mayús izquierda** | Correr (en Ajustes puede quedarse activado al pulsar) |
 | **U** | Autoavance: sigue andando hasta que la pulses otra vez, retomes el control o lo detenga una caída, agua profunda, un obstáculo, una pelea o un menú |
-| **,** | Órdenes: una rueda de tareas acotadas para tu personaje (pescar una cantidad o un tiempo, recoger una clase o todo lo de alrededor, asarlo todo); otra vez para pausar o cancelar |
+| **,** | Órdenes: una rueda de tareas acotadas para tu personaje (pescar una cantidad o un tiempo, recoger una clase o todo lo de alrededor, asarlo todo; con hacha talar árboles, con mazo picar roca; ante un huerto, colmena o trampa recoger lo listo o recoger y reponer); otra vez para pausar o cancelar |
 | **Espacio** | Saltar |
 | **Ctrl izquierda** | Agacharse |
 | **C** | Apartarse de un salto, hacia donde te mueves, o hacia atrás |

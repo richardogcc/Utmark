@@ -4,6 +4,45 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.22](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.22)
+
+**game-v0.2.0-alpha.22** · alpha · compilación 3765 · `337c5731d`
+
+28 de diciembre de 2026 · Utmark 0.2.0-alpha.22
+
+### Órdenes para talar, picar roca y atender el huerto
+
+La rueda de órdenes (coma) crece según la herramienta que lleves en la mano y lo que mires. Como antes, tú decides qué, dónde y cuánto; cuando la orden termina, tu personaje te espera.
+
+- Talar este árbol: con un hacha en la mano y mirando un árbol. Tu personaje se acerca, lo tala con los mismos golpes y el mismo desgaste del hacha que a mano, espera a que el árbol quede quieto, lo desrama, trocea el tronco y recoge la madera.
+- Talar árboles aquí: lo mismo con dos árboles de esa especie en quince metros. Una orden siempre lleva un número de árboles, doce como mucho: no existe «talar todo el bosque».
+- Los árboles cercanos a una construcción o a otra persona se dejan en pie, y la rueda dice por qué.
+- Picar rocas aquí: con un mazo o un pico y mirando una roca. La rompe y recoge la piedra.
+- Recoger lo listo: mirando un huerto, una colmena, un lazo, una nasa o un barril. Tu personaje recorre todos los de esa clase que tengas cerca y saca lo que está listo. No recoge nada inmaduro y no siembra nada.
+- Recoger y reponer: lo mismo, y además vuelve a sembrar o a cebar cada pieza con lo que llevas en la mano o tienes a mano. Elegir esta entrada es tu permiso para gastar la semilla.
+- La placa bajo la brújula dice el estado de la herramienta al talar y al picar. Las órdenes terminan si falta la herramienta, si se gasta, si la bolsa se llena y por todos los motivos de antes.
+- El panel de fabricación dice el tiempo del lote entero cuando pides más de una tanda («4× · 6 s»).
+- La entrada «Recoger esta clase» pasa a llamarse «Solo esta clase» para que quepa en la rueda.
+
+### Qué probar
+
+- Con el hacha en la mano delante de un pino: coma, «Talar este árbol». Mira cómo trocea el tronco y recoge los troncos.
+- Con el mazo en la mano delante de un peñasco: coma, «Picar rocas aquí».
+- Construye dos huertos, lleva semilla de zanahoria en la mano, mira uno: coma, «Recoger y reponer». Cuando maduren, «Recoger lo listo».
+
+### Límites de esta prueba
+
+- Dos árboles, quince metros y doce metros de distancia a las construcciones son los números de partida; el panel para cambiarlos llegará con el menú de acciones completo.
+- Faltan marcar árboles o zonas protegidas a mano, pedir una cantidad de madera, la reserva de semillas, alimentar animales y llevar cosas entre arcones.
+- Colmenas, lazos, nasas y barriles no se han ejecutado en vivo, solo los huertos. Todo se ha ejecutado en sesiones de fondo en un Mac: faltan ratón y mando reales, Windows y dos equipos.
+
+### Instalación y compatibilidad
+
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.3.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Para jugar en compañía, actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. Protocolo 118, API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.3.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.21](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.21)
 
 **game-v0.2.0-alpha.21** · alpha · compilación 3760 · `7ee0a2a6f`
