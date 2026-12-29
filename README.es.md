@@ -13,6 +13,7 @@
   <a href="docs/es/gallery.md">Galería</a> ·
   <a href="docs/es/getting-started.md">Primeros pasos</a> ·
   <a href="ROADMAP.es.md">Hoja de ruta</a> ·
+  <a href="https://utmark-wiki.vercel.app/es/">Wiki</a> ·
   <a href="https://github.com/richardogcc/Utmark/discussions">Comunidad</a>
 </p>
 
@@ -166,7 +167,7 @@ Pulsa **Esc** una vez para cerrar el cuaderno y volver al juego o a Pausa. **Ret
 |---|---|
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
-| Mods | Desde el Launcher, con un catálogo firmado: [guía](docs/es/mods.md) · [hacer uno](https://github.com/richardogcc/Utmark-Mods) |
+| Mods | Desde el Launcher, con un catálogo firmado: [guía](docs/es/mods.md) · [hacer uno](https://utmark-wiki.vercel.app/es/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
 | Versión pública | [0.2.0-alpha.29, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
@@ -226,6 +227,7 @@ y cómo hacer copias de ellas.
 - [Controles](docs/es/controls.md)
 - [Multijugador](docs/es/multiplayer.md)
 - [Mods](docs/es/mods.md)
+- [Utmark Wiki](https://utmark-wiki.vercel.app/es/): cómo funciona el juego por dentro, para quien hace mods
 - [Preguntas frecuentes](docs/es/faq.md)
 - [Solución de problemas](docs/es/troubleshooting.md)
 

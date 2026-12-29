@@ -13,6 +13,7 @@
   <a href="docs/en/gallery.md">Gallery</a> ·
   <a href="docs/en/getting-started.md">First steps</a> ·
   <a href="ROADMAP.md">Roadmap</a> ·
+  <a href="https://utmark-wiki.vercel.app/en/">Wiki</a> ·
   <a href="https://github.com/richardogcc/Utmark/discussions">Community</a>
 </p>
 
@@ -164,7 +165,7 @@ Press **Esc** once to close the guide and return to play or Pause. **Backspace**
 |---|---|
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
-| Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://github.com/richardogcc/Utmark-Mods) |
+| Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://utmark-wiki.vercel.app/en/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
 | Public version | [0.2.0-alpha.29, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
@@ -225,6 +226,7 @@ and how to make copies of them.
 - [Controls](docs/en/controls.md)
 - [Multiplayer](docs/en/multiplayer.md)
 - [Mods](docs/en/mods.md)
+- [Utmark Wiki](https://utmark-wiki.vercel.app/en/): how the game works inside, for those who make mods
 - [Frequently asked questions](docs/en/faq.md)
 - [Troubleshooting](docs/en/troubleshooting.md)
 

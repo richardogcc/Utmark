@@ -54,4 +54,12 @@ What you have installed keeps working. Explore shows the last catalogue you saw,
 
 ## Making one
 
-Guides, tutorials, examples and how to submit yours are in [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).
+[**Utmark Wiki**](https://utmark-wiki.vercel.app/en/) explains how to do it from scratch:
+
+- [Your first hour](https://utmark-wiki.vercel.app/en/getting-started/), from nothing to a mod in your game
+- [Tutorials](https://utmark-wiki.vercel.app/en/tutorials/) with files to download
+- [Everything the game has](https://utmark-wiki.vercel.app/en/reference/) and its [mechanics](https://utmark-wiki.vercel.app/en/mechanics/)
+- [Lua](https://utmark-wiki.vercel.app/en/lua/): functions, events and permissions
+- [Tools](https://utmark-wiki.vercel.app/en/tools/) that check your mod in the browser
+
+The examples, the SDK and how to submit yours are in [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).
