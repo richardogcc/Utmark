@@ -4,6 +4,37 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.32](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.32)
+
+**game-v0.2.0-alpha.32** · alpha · compilación 3877 · `3aa7cf027`
+
+29 de diciembre de 2026 · Utmark 0.2.0-alpha.32
+
+### Árboles nuevos
+
+- Los pinos, los abetos y los abedules son nuevos: copas más llenas, corteza, agujas y hojas nuevas, y un pino más alto. El abedul es un solo tronco recto.
+- La luz atraviesa el follaje con más suavidad, el interior de la copa es más oscuro y las hojas tienen un brillo leve.
+- Los árboles vistos de lejos se han vuelto a pintar para que casen con los cercanos.
+
+### Qué probar
+
+- Cruza un bosque mixto a mediodía y al atardecer. ¿Los árboles cercanos y los lejanos parecen el mismo bosque?
+- Tala un abedul y desrámalo. ¿El tronco conserva la corteza en cada corte?
+- Mira un abedul en otoño. ¿Pierde las hojas como antes?
+
+### Límites de esta prueba
+
+- Los árboles se comprobaron con pruebas dirigidas y una ejecución en segundo plano en un Mac, con una captura. El otoño, el invierno, la nieve en las copas y los árboles lejanos no se miraron uno por uno.
+- En esa captura los troncos de abedul muestran manchas negras duras. Cuéntanos cómo los ves.
+- No se compararon los tiempos de fotograma con la Alpha 31. Los árboles nuevos tienen más triángulos.
+- Siguen faltando Windows en su propio sistema y dos máquinas reales.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 122, el mismo que las Alphas 28 a 31: pueden jugar juntas con los mismos paquetes de simulación. La Alpha 27 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark 0.2.0-alpha.31](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.31)
 
 **game-v0.2.0-alpha.31** · alpha · compilación 3874 · `ae2145f68`

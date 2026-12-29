@@ -4,6 +4,37 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.32](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.32)
+
+**game-v0.2.0-alpha.32** · alpha · build 3877 · `3aa7cf027`
+
+29 December 2026 · Utmark 0.2.0-alpha.32
+
+### New trees
+
+- The pines, spruces and birches are new: fuller crowns, new bark, needles and leaves, and a taller pine. The birch is a single straight stem.
+- Light passes through the foliage more softly, the inside of a crown is darker and leaves have a faint sheen.
+- The trees seen from far were painted again to match the near ones.
+
+### What to try
+
+- Walk through a mixed forest at noon and at dusk. Do the near trees and the far ones look like the same forest?
+- Fell a birch and limb it. Does the log keep its bark at every cut?
+- Look at a birch in autumn. Do its leaves thin out as before?
+
+### Limits of this test
+
+- The trees were checked with focused tests and one background run on a Mac, with one capture. Autumn, winter, snow on the crowns and the far trees were not looked at one by one.
+- In that capture the birch trunks show hard black patches. Tell us how they look to you.
+- Frame times were not compared with Alpha 31. The new trees have more triangles.
+- Windows on its own system and two real machines are still missing.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 122, the same as Alphas 28 to 31: they can play together with the same simulation packs. Alpha 27 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark 0.2.0-alpha.31](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.31)
 
 **game-v0.2.0-alpha.31** · alpha · build 3874 · `ae2145f68`
