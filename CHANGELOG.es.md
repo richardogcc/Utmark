@@ -4,6 +4,31 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.7.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.7.0)
+
+**launcher-v1.7.0** · stable · compilación 3855 · `d11568c17`
+
+29 de diciembre de 2026 · Utmark Launcher 1.7.0
+
+### La wiki
+
+- [Utmark Wiki](https://utmark-wiki.vercel.app/es/) ya está abierta: guías desde cero, tutoriales, todos los registros del juego con sus valores reales y la API de Lua completa, en español y en inglés. El Launcher la abre ahora en tu navegador.
+- Mods tiene dos enlaces nuevos: Crear un mod, con los primeros pasos, y Utmark Wiki.
+- La ficha de un mod explica las versiones y la compatibilidad, y qué deja hacer cada permiso a un script.
+- El modo creador abre la guía y la referencia. La wiki también está en Acerca de.
+
+### Límites
+
+- La wiki necesita conexión. El Launcher y lo que tengas instalado siguen funcionando sin ella.
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
 ## [Utmark Launcher 1.6.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.1)
 
 **launcher-v1.6.1** · stable · compilación 3849 · `d403f5959`

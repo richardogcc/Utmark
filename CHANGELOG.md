@@ -4,6 +4,31 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.7.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.7.0)
+
+**launcher-v1.7.0** · stable · build 3855 · `d11568c17`
+
+29 December 2026 · Utmark Launcher 1.7.0
+
+### The wiki
+
+- [Utmark Wiki](https://utmark-wiki.vercel.app/en/) is open: guides from zero, tutorials, every record of the game with its real values and the whole Lua API, in English and Spanish. The Launcher now opens it, in your browser.
+- Mods has two new links: Make a mod, with the first steps, and Utmark Wiki.
+- The page of a mod explains versions and compatibility, and what each permission lets a script do.
+- Creator mode opens the guide and the reference. About has the wiki too.
+
+### Limits
+
+- The wiki needs a connection. The Launcher itself and what you have installed keep working without one.
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
 ## [Utmark Launcher 1.6.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.1)
 
 **launcher-v1.6.1** · stable · build 3849 · `d403f5959`
