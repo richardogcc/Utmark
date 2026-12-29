@@ -18,14 +18,14 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.4.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.4.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.5.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.5.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
 </p>
 
-**Utmark Launcher 1.4.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
+**Utmark Launcher 1.5.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
-**Launcher 1.4.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.26](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.26).
+**Launcher 1.5.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.26](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.26).
 Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 
@@ -177,8 +177,8 @@ Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) d
 **Utmark 0.2.0-alpha.26 · Alpha**
 
 1. Descarga **Utmark Launcher**:
-   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.4.0/Utmark-Launcher-Windows-x64.exe) ·
-   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.4.0/Utmark-Launcher-macOS-arm64.dmg).
+   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.5.0/Utmark-Launcher-Windows-x64.exe) ·
+   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.5.0/Utmark-Launcher-macOS-arm64.dmg).
 2. Ábrelo y pulsa **Ver las versiones alfa**, porque Utmark todavía no tiene una versión terminada.
 3. Pulsa **Instalar** y, cuando acabe, **Jugar**.
 
