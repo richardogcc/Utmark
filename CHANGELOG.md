@@ -4,6 +4,31 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.6.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.1)
+
+**launcher-v1.6.1** · stable · build 3849 · `d403f5959`
+
+29 December 2026 · Utmark Launcher 1.6.1
+
+### Mods
+
+- When you update a mod and allow its script, the worlds that stay with the version before keep the permission you had given it. With Launcher 1.6.0 they lost it, and its script did nothing there.
+- If that happened to you, open the page of the mod and go down to Versions. Each installed version now says whether its script is allowed and what it may do, and you can allow it or turn it off there.
+- If the catalogue marks a version as unsafe and you allow the script of another, the permission of the unsafe one is withdrawn.
+- The notice of an update no longer says that the script has changed when only the mod did.
+
+### Limits
+
+- Running the scripts of two versions of one mod, each in its own worlds, needs Utmark 0.2.0-alpha.29. Earlier games read only the last permission you gave.
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
 ## [Utmark 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29)
 
 **game-v0.2.0-alpha.29** · alpha · build 3848 · `85276b8b2`
