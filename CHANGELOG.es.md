@@ -4,6 +4,52 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.27](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.27)
+
+**game-v0.2.0-alpha.27** · alpha · compilación 3827 · `a5f243f85`
+
+29 de diciembre de 2026 · Utmark 0.2.0-alpha.27
+
+### Mods que pueden poner a alguien entre la niebla
+
+- Un mod puede traer ahora una figura propia y pedir al mundo que la muestre cerca de un jugador. El juego busca el sitio, en suelo apto y a la vista, y la mueve, la ilumina con la luz y la niebla del mundo, la hace sonar desde donde está y se la lleva. En un mundo compartido, todos los que autorizaron el mod ven la misma figura en el mismo lugar.
+- Relatos breves. Un mod puede contar una historia a un jugador en una tarjeta, en su idioma y siempre firmada con el mod del que viene, y dejar una página en el diario.
+- Lo que los mods muestran en pantalla, paneles, tablas, avances y preguntas, tiene ahora el aspecto del resto de Utmark y sigue tu tamaño de texto.
+- Muchos mods ya no frenan el mundo. Lo que los scripts pueden hacer en cada momento se cuenta y se reparte entre todos; un mod con un momento muy cargado pierde un aviso en vez de quedar apagado.
+- Una partida guardada puede incorporar, actualizar o dejar un mod que solo traiga figuras, historias, logros y efectos: Partidas, Mods de la partida. El cambio se hace en una copia, con copia de seguridad.
+- El panel de administración del anfitrión puede llamar a cualquiera de estas figuras desde la página Eventos, para probarlas.
+
+### Dos mods para probarlo
+
+- [Odín entre la niebla](https://github.com/richardogcc/Utmark-Mods/blob/main/mods/odin_mist/README.es.md): en una noche de niebla puede haber entre los árboles un hombre alto con un bastón y dos cuervos. Lo que te deje depende de si te atreves a acercarte.
+- [El corro callado](https://github.com/richardogcc/Utmark-Mods/blob/main/mods/elf_ring/README.es.md): en las noches claras, luces que dan vueltas sin que nadie las lleve. No te muevas.
+- Ninguno tiene código en el juego: los dos están hechos con lo que cualquiera puede descargar. Se instalan con [Utmark Launcher 1.5.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0).
+
+### Para quien hace mods
+
+- API de Lua 1.0.0-rc.5, con apariciones, historias, el aire de un lugar, tablas simples en el almacenamiento y el presupuesto del propio script. Los paquetes hechos para versiones anteriores siguen funcionando.
+- `utmark-mod create NOMBRE --with apparition` parte de una figura que ya funciona; `try` la muestra en un mundo desechable y sin ventana; `validate` lee los scripts y dice, con archivo y línea, qué está mal; `inspect` compara lo que pesa el mod con cada límite.
+- Once tutoriales, 32 ejemplos y todas las páginas de consulta en [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).
+- Un servidor dedicado encuentra los mods instalados y autorizados en su propia carpeta.
+
+### Qué probar
+
+- Instala Odín con el Launcher 1.5.0, lee lo que pide, autoriza su script y activa Demostración en sus ajustes. Entra en un mundo nuevo: viene en cuanto puede. Una vez quédate mirando; otro día, acércate.
+- Guarda, cierra y vuelve a abrir el mundo: el regalo no debe darse dos veces antes de que pasen sus días.
+- Con otra persona: ¿lo veis los dos en el mismo sitio?
+
+### Límites de esta prueba
+
+- Todo se ha ejecutado en sesiones de fondo en un Mac, con hasta dos invitados y un servidor dedicado en la misma máquina. Faltan ratón y mando reales, Windows, dos equipos y que alguien lo escuche: la dirección y el volumen de los sonidos solo se han medido.
+- La API de scripts sigue siendo candidata: puede cambiar antes de la 1.0.0.
+- Los mods con objetos, piezas o criaturas siguen necesitando un mundo nuevo y no se quitan de uno guardado.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0). Se mantienen el formato de guardado 18 y el generador de mundos 23 de la Alpha 17: tus mundos de esa versión no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia. Un mundo en el que haya aparecido la figura de un mod no se abre con una Alpha anterior.
+- Protocolo 121: quien siga en la Alpha 26 o anterior no puede unirse a un anfitrión con esta versión. Actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.5, que sigue cargando los paquetes hechos para 1.0.0-rc.4.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark Launcher 1.5.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0)
 
 **launcher-v1.5.0** · stable · compilación 3826 · `876b92839`

@@ -4,6 +4,52 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.27](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.27)
+
+**game-v0.2.0-alpha.27** · alpha · build 3827 · `a5f243f85`
+
+29 December 2026 · Utmark 0.2.0-alpha.27
+
+### Mods that can put someone in the mist
+
+- A mod can now bring a figure of its own and ask the world to show it near a player. The game finds the place, on fit ground and in plain sight, and moves it, lights it with the world's light and fog, sounds it from where it stands and takes it away. Everybody in a shared world who allowed the mod sees the same figure at the same place.
+- Short stories. A mod can tell a player a story on a card, in their language, always signed with the mod it comes from, and leave a page in the journal.
+- What mods show on the screen, panels, tables, progress and questions, now looks like the rest of Utmark and follows your text size.
+- Many mods no longer slow the world. What scripts may do in a moment is counted and shared among them; a mod with a busy moment misses an event instead of being switched off.
+- A saved world can take in, update or give up a mod that brings only figures, stories, achievements and effects: Games, Mods of this world. The change is made on a copy, with a backup.
+- The host's admin panel can call any of these figures from the Events page, to try them.
+
+### Two mods to try it
+
+- [Odin Among the Mist](https://github.com/richardogcc/Utmark-Mods/tree/main/mods/odin_mist): on a night of fog, a tall man with a staff and two ravens may be standing between the trees. What he leaves you depends on whether you dare to walk up to him.
+- [The Quiet Ring](https://github.com/richardogcc/Utmark-Mods/tree/main/mods/elf_ring): on clear nights, lights that go round with nobody holding them. Keep still.
+- Neither has any code in the game: both are made with what anyone can download. They are installed with [Utmark Launcher 1.5.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0).
+
+### For those who make mods
+
+- Lua API 1.0.0-rc.5, with apparitions, stories, the air at a place, plain tables in storage and the script's own budget. Packs made for earlier versions keep working.
+- `utmark-mod create NAME --with apparition` starts from a figure that works; `try` plays it in a disposable world without a window; `validate` reads the scripts and says, with file and line, what is wrong; `inspect` weighs the mod against every limit.
+- Eleven tutorials, 32 examples and all the reference pages in [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).
+- A dedicated server finds the mods installed and allowed in its own folder.
+
+### What to try
+
+- Install Odin with Launcher 1.5.0, read what it asks for, allow its script and turn on Demonstration in its settings. Enter a new world: he comes at the first chance. Stand and watch once; another day, walk up to him.
+- Save, close and open the world again: the gift must not be given twice before its days are over.
+- With somebody else: do you both see him at the same place?
+
+### Limits of this test
+
+- Everything ran in background sessions on one Mac, with up to two guests and a dedicated server on the same machine. Real mouse and controller, Windows, two real machines and listening by a person are pending: the direction and loudness of the sounds were only measured.
+- The scripting API is still a candidate: it may change before 1.0.0.
+- Mods with items, pieces or creatures still need a new world, and are not taken out of a saved one.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0). Save format 18 and world generator 23 carry over from Alpha 17, so worlds from that version need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup. A world in which a mod's figure has appeared does not open in an earlier Alpha.
+- Protocol 121: players on Alpha 26 or earlier cannot join a host on this version. Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.5, which still loads packs made for 1.0.0-rc.4.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark Launcher 1.5.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0)
 
 **launcher-v1.5.0** · stable · build 3826 · `876b92839`
