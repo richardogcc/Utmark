@@ -4,6 +4,32 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.5.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0)
+
+**launcher-v1.5.0** · stable · build 3826 · `876b92839`
+
+29 December 2026 · Utmark Launcher 1.5.0
+
+### Know a mod before you allow it
+
+- What its script may do, in plain words. Under Mods, each mod with a script lists what it asks for as sentences ("Keep its own data, with a size limit") instead of internal names, and says where it runs: with the world, on your computer only, or both.
+- What it brings and how heavy it is: 3D models, sounds, figures that can appear and stories, the size of the whole mod and how much memory it takes in play: light, moderate or heavy.
+- Whether your game is too old for it. It names the first Utmark it needs, and warns when yours is older.
+- What changes with an update. If a new version asks for more than the one you allow now, the new things are marked and the script stays off until you accept.
+- What the game refused it. If a script asked for too much in its last session, the mod's page says so.
+
+### Mods with figures, sounds and stories
+
+- This Launcher installs and checks mods made with Lua API 1.0.0-rc.5, such as [Odin Among the Mist](https://github.com/richardogcc/Utmark-Mods/tree/main/mods/odin_mist) and [The Quiet Ring](https://github.com/richardogcc/Utmark-Mods/tree/main/mods/elf_ring). To play them you need Utmark 0.2.0-alpha.27, in the Alpha channel.
+- To add a downloaded mod: Mods, Install by hand, From a file. Allowing its script is always a separate step, and it is never done for you.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- Tested on Mac M4. The app is unnotarised. Windows is cross-compiled without Authenticode and has not been run on Windows. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
 ## [Utmark Launcher 1.4.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.4.0)
 
 **launcher-v1.4.0** · stable · build 3798 · `e5f7c32e2`

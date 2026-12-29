@@ -4,6 +4,32 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.5.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0)
+
+**launcher-v1.5.0** · stable · compilación 3826 · `876b92839`
+
+29 de diciembre de 2026 · Utmark Launcher 1.5.0
+
+### Conoce un mod antes de autorizarlo
+
+- Lo que puede hacer su script, en palabras sencillas. En Mods, cada mod con script enumera lo que pide con frases («Guardar sus propios datos, con un límite de tamaño») en lugar de nombres internos, y dice dónde se ejecuta: con el mundo, solo en tu equipo o en ambos.
+- Lo que trae y cuánto pesa: modelos 3D, sonidos, figuras que pueden aparecer e historias, el tamaño del mod entero y la memoria que ocupa al jugar: ligero, moderado o pesado.
+- Si tu juego es demasiado antiguo para él. Dice cuál es el primer Utmark que necesita y avisa si el tuyo es anterior.
+- Lo que cambia con una actualización. Si una versión nueva pide más que la que autorizas ahora, lo nuevo aparece señalado y el script queda apagado hasta que aceptes.
+- Lo que el juego le negó. Si un script pidió demasiado en su última sesión, la página del mod lo dice.
+
+### Mods con figuras, sonidos e historias
+
+- Este Launcher instala y comprueba mods hechos con la API de Lua 1.0.0-rc.5, como [Odín entre la niebla](https://github.com/richardogcc/Utmark-Mods/blob/main/mods/odin_mist/README.es.md) y [El corro callado](https://github.com/richardogcc/Utmark-Mods/blob/main/mods/elf_ring/README.es.md). Para jugarlos hace falta Utmark 0.2.0-alpha.27, en el canal Alfa.
+- Para añadir un mod descargado: Mods, Instalación manual, Desde un archivo. Autorizar su script es siempre un paso aparte y nunca se hace por ti.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- Probado en Mac M4. La aplicación no está notarizada. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
 ## [Utmark Launcher 1.4.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.4.0)
 
 **launcher-v1.4.0** · stable · compilación 3798 · `e5f7c32e2`
