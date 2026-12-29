@@ -4,6 +4,39 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29)
+
+**game-v0.2.0-alpha.29** · alpha · build 3848 · `85276b8b2`
+
+29 December 2026 · Utmark 0.2.0-alpha.29
+
+### Joining a world with mods
+
+- When the host uses mods, the game shows which you need, where the script of each runs and what it may do. You choose there whether to allow it.
+- What you are missing is downloaded from Utmark's signed catalogue and goes into a profile made for that game. Your other profiles stay as they are.
+- If your copy of a mod has other files than the host's, or the catalogue has found one unsafe, the game says so and changes nothing of yours.
+
+### For mod makers
+
+- `mod.json` accepts 31 categories, eight more than before. The [schemas of the SDK](https://github.com/richardogcc/Utmark-Mods/tree/main/sdk/lua/schemas) list them.
+
+### What to test
+
+- With [Launcher 1.6.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0), open Mods, Explore and install *Odin Among the Mist* or *The Quiet Ring*. Allow its script and start a new world.
+- Have a friend without the mod join you. Is it clear what they are asked for, and why?
+- Refuse the script once. You should get back to the menu with nothing changed.
+
+### Limits of this test
+
+- Everything ran in background sessions on one Mac. Windows on its own system and two real machines are pending.
+- The thunder levels of Alpha 28 are unchanged and nobody has judged them by ear yet.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0). Save format 18 and world generator 23 carry over, so worlds from Alpha 17 or later need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Protocol 122, the same as Alpha 28: both can play together. Alpha 27 or earlier cannot join. Use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.5, unchanged: mods for Alpha 27 keep working.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark Launcher 1.6.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0)
 
 **launcher-v1.6.0** · stable · build 3848 · `85276b8b2`

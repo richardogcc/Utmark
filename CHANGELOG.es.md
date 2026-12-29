@@ -4,6 +4,39 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29)
+
+**game-v0.2.0-alpha.29** · alpha · compilación 3848 · `85276b8b2`
+
+29 de diciembre de 2026 · Utmark 0.2.0-alpha.29
+
+### Unirse a un mundo con mods
+
+- Cuando el anfitrión usa mods, el juego enseña cuáles necesitas, dónde se ejecuta el script de cada uno y qué podrá hacer. Ahí decides si lo permites.
+- Lo que te falta se descarga del catálogo firmado de Utmark y va a un perfil hecho para esa partida. Tus otros perfiles se quedan como están.
+- Si tu copia de un mod tiene otros archivos que la del anfitrión, o el catálogo ha encontrado una insegura, el juego lo dice y no cambia nada tuyo.
+
+### Para quien hace mods
+
+- `mod.json` admite 31 categorías, ocho más que antes. Los [esquemas del SDK](https://github.com/richardogcc/Utmark-Mods/tree/main/sdk/lua/schemas) las enumeran.
+
+### Qué probar
+
+- Con el [Launcher 1.6.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0), abre Mods, Explorar e instala *Odín entre la niebla* o *El corro callado*. Permite su script y empieza un mundo nuevo.
+- Que se una alguien que no tenga el mod. ¿Se entiende qué se le pide y por qué?
+- Rechaza el script una vez. Deberías volver al menú sin que haya cambiado nada.
+
+### Límites de esta prueba
+
+- Todo se ha ejecutado en sesiones de fondo en un Mac. Faltan Windows en su sistema y dos equipos reales.
+- Los niveles de los truenos de la Alpha 28 no cambian y nadie los ha juzgado todavía de oído.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0). Se mantienen el formato de guardado 18 y el generador de mundos 23: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Protocolo 122, el mismo que la Alpha 28: las dos pueden jugar juntas. La Alpha 27 o anterior no puede unirse. Usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.5, sin cambios: los mods de la Alpha 27 siguen funcionando.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark Launcher 1.6.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0)
 
 **launcher-v1.6.0** · stable · compilación 3848 · `85276b8b2`
