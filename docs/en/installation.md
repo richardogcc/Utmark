@@ -4,7 +4,7 @@
 
 > Utmark is installed with **Utmark Launcher**. The versions of the game are still **experimental**.
 
-**Official Launcher 1.7.0** · The game remains in [Alpha 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29).
+**Official Launcher 1.8.0** · The game remains in [Alpha 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -47,7 +47,7 @@ The long number you get has to match the one in the list.
 
 ## macOS
 
-1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
+1. Download [Utmark-Launcher-macOS-arm64.dmg](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-macOS-arm64.dmg) and open it.
 2. Drag Utmark Launcher onto Applications.
 3. Open it from Applications. The first time macOS will refuse, and you have to allow it as explained below.
 4. Go on with [Installing the game](#installing-the-game).
@@ -71,7 +71,7 @@ against it.
 
 ## Windows
 
-1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-Windows-x64.exe) and open it.
+1. Download [Utmark-Launcher-Windows-x64.exe](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-Windows-x64.exe) and open it.
 2. Choose the language and the folder. It asks for no administrator.
 3. Open Utmark Launcher and go on with [Installing the game](#installing-the-game).
 

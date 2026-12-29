@@ -4,6 +4,32 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.8.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.8.0)
+
+**launcher-v1.8.0** · stable · compilación 3862 · `d2a312273`
+
+29 de diciembre de 2026 · Utmark Launcher 1.8.0
+
+### La guía del jugador
+
+- [Utmark Wiki](https://utmark-wiki.vercel.app/es/) tiene ahora una [guía para jugadores](https://utmark-wiki.vercel.app/es/jugadores/): tus primeros días paso a paso, una enciclopedia, calculadoras, los controles y los problemas más frecuentes.
+- Inicio tiene un enlace a ella. Antes de instalar el juego, abre tus primeros días. Si el juego no arrancó bien, abre la página para resolver problemas.
+- Herramientas tiene un sitio para la ayuda: resolver un problema y cómo usar mods.
+- Acerca de enseña las dos áreas de la wiki, la de jugadores y la de creadores, encima del historial de actualizaciones.
+- En Mods, un enlace explica cómo usarlos y el otro cómo crear uno.
+
+### Límites
+
+- Todas las páginas se abren en tu navegador, solo cuando pulsas su enlace, y necesitan conexión. El Launcher y lo que tengas instalado siguen funcionando sin ella.
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
 ## [Utmark Launcher 1.7.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.7.0)
 
 **launcher-v1.7.0** · stable · compilación 3855 · `d11568c17`

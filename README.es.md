@@ -19,14 +19,14 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
 </p>
 
-**Utmark Launcher 1.7.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
+**Utmark Launcher 1.8.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
-**Launcher 1.7.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29).
+**Launcher 1.8.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29).
 Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 
@@ -167,7 +167,7 @@ Pulsa **Esc** una vez para cerrar el cuaderno y volver al juego o a Pausa. **Ret
 |---|---|
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
-| Mods | Desde el Launcher, con un catálogo firmado: [guía](docs/es/mods.md) · [hacer uno](https://utmark-wiki.vercel.app/es/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
+| Mods | Desde el Launcher, con un catálogo firmado: [guía](docs/es/mods.md) · [hacer uno](https://utmark-wiki.vercel.app/es/creadores/primeros-pasos/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
 | Versión pública | [0.2.0-alpha.29, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
@@ -178,8 +178,8 @@ Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) d
 **Utmark 0.2.0-alpha.29 · Alpha**
 
 1. Descarga **Utmark Launcher**:
-   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-Windows-x64.exe) ·
-   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-macOS-arm64.dmg).
+   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-Windows-x64.exe) ·
+   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-macOS-arm64.dmg).
 2. Ábrelo y pulsa **Ver las versiones alfa**, porque Utmark todavía no tiene una versión terminada.
 3. Pulsa **Instalar** y, cuando acabe, **Jugar**.
 
@@ -227,7 +227,8 @@ y cómo hacer copias de ellas.
 - [Controles](docs/es/controls.md)
 - [Multijugador](docs/es/multiplayer.md)
 - [Mods](docs/es/mods.md)
-- [Utmark Wiki](https://utmark-wiki.vercel.app/es/): cómo funciona el juego por dentro, para quien hace mods
+- [Guía del jugador](https://utmark-wiki.vercel.app/es/jugadores/) en Utmark Wiki: tus primeros días paso a paso, una enciclopedia, calculadoras y los problemas más frecuentes
+- [Portal de creadores](https://utmark-wiki.vercel.app/es/creadores/): cómo funciona el juego por dentro, para quien hace mods
 - [Preguntas frecuentes](docs/es/faq.md)
 - [Solución de problemas](docs/es/troubleshooting.md)
 

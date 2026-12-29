@@ -19,14 +19,14 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.en.svg" alt="Download for Windows" width="300"></a>
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.en.svg" alt="Download for macOS" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.en.svg" alt="Download for Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.en.svg" alt="Download for macOS" width="300"></a>
 </p>
 
-**Utmark Launcher 1.7.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
+**Utmark Launcher 1.8.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
-**Official Launcher 1.7.0** · The game remains in [Alpha 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29).
+**Official Launcher 1.8.0** · The game remains in [Alpha 0.2.0-alpha.29](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -165,7 +165,7 @@ Press **Esc** once to close the guide and return to play or Pause. **Backspace**
 |---|---|
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
-| Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://utmark-wiki.vercel.app/en/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
+| Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://utmark-wiki.vercel.app/en/creators/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
 | Public version | [0.2.0-alpha.29, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.29) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
@@ -176,8 +176,8 @@ tells where it is going.
 **Utmark 0.2.0-alpha.29 · Alpha**
 
 1. Get **Utmark Launcher**:
-   [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-Windows-x64.exe) ·
-   [for macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.7.0/Utmark-Launcher-macOS-arm64.dmg).
+   [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-Windows-x64.exe) ·
+   [for macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.8.0/Utmark-Launcher-macOS-arm64.dmg).
 2. Open it and press **See the alpha versions**, because Utmark has no finished version yet.
 3. Press **Install** and, when it is done, **Play**.
 
@@ -226,7 +226,8 @@ and how to make copies of them.
 - [Controls](docs/en/controls.md)
 - [Multiplayer](docs/en/multiplayer.md)
 - [Mods](docs/en/mods.md)
-- [Utmark Wiki](https://utmark-wiki.vercel.app/en/): how the game works inside, for those who make mods
+- [Player's guide](https://utmark-wiki.vercel.app/en/players/) on Utmark Wiki: your first days step by step, an encyclopedia, calculators and the usual problems
+- [Creators' portal](https://utmark-wiki.vercel.app/en/creators/): how the game works inside, for those who make mods
 - [Frequently asked questions](docs/en/faq.md)
 - [Troubleshooting](docs/en/troubleshooting.md)
 

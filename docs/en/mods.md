@@ -52,14 +52,16 @@ been through the catalogue: use files from people you trust.
 
 What you have installed keeps working. Explore shows the last catalogue you saw, with its date.
 
+The [player's guide](https://utmark-wiki.vercel.app/en/players/mods/) tells all of this with pictures.
+
 ## Making one
 
-[**Utmark Wiki**](https://utmark-wiki.vercel.app/en/) explains how to do it from scratch:
+The [**creators' portal**](https://utmark-wiki.vercel.app/en/creators/) of Utmark Wiki explains how to do it from scratch:
 
-- [Your first hour](https://utmark-wiki.vercel.app/en/getting-started/), from nothing to a mod in your game
-- [Tutorials](https://utmark-wiki.vercel.app/en/tutorials/) with files to download
-- [Everything the game has](https://utmark-wiki.vercel.app/en/reference/) and its [mechanics](https://utmark-wiki.vercel.app/en/mechanics/)
-- [Lua](https://utmark-wiki.vercel.app/en/lua/): functions, events and permissions
-- [Tools](https://utmark-wiki.vercel.app/en/tools/) that check your mod in the browser
+- [Your first hour](https://utmark-wiki.vercel.app/en/creators/getting-started/), from nothing to a mod in your game
+- [Tutorials](https://utmark-wiki.vercel.app/en/creators/tutorials/) with files to download
+- [Everything the game has](https://utmark-wiki.vercel.app/en/creators/reference/) and its [mechanics](https://utmark-wiki.vercel.app/en/creators/mechanics/)
+- [Lua](https://utmark-wiki.vercel.app/en/creators/lua/): functions, events and permissions
+- [Tools](https://utmark-wiki.vercel.app/en/creators/tools/) that check your mod in the browser
 
 The examples, the SDK and how to submit yours are in [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).

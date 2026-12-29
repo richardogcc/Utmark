@@ -4,6 +4,32 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.8.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.8.0)
+
+**launcher-v1.8.0** · stable · build 3862 · `d2a312273`
+
+29 December 2026 · Utmark Launcher 1.8.0
+
+### The player's guide
+
+- [Utmark Wiki](https://utmark-wiki.vercel.app/en/) now has a [guide for players](https://utmark-wiki.vercel.app/en/players/): your first days step by step, an encyclopedia, calculators, the controls and the usual problems.
+- Home has one link to it. Before you install the game, it opens your first days. If the game did not start well, it opens the page for solving problems.
+- Tools has a place for help: solving a problem and how to use mods.
+- About shows both areas of the wiki, for players and for creators, above the history of updates.
+- In Mods, one link explains how to use them and the other how to make one.
+
+### Limits
+
+- Every page opens in your browser, only when you press its link, and needs a connection. The Launcher itself and what you have installed keep working without one.
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
 ## [Utmark Launcher 1.7.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.7.0)
 
 **launcher-v1.7.0** · stable · build 3855 · `d11568c17`
