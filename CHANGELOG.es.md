@@ -4,6 +4,40 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.30](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.30)
+
+**game-v0.2.0-alpha.30** · alpha · compilación 3863 · `5824791b1`
+
+29 de diciembre de 2026 · Utmark 0.2.0-alpha.30
+
+### La ayuda, a mano
+
+- El menú principal y el de pausa tienen en la esquina un enlace pequeño a la [guía del jugador](https://utmark-wiki.vercel.app/es/jugadores/).
+- La pantalla de controles enlaza con más sobre los controles, Ajustes con la ayuda, y las listas de mods que necesita un mundo con cómo funcionan los mods.
+- Se abren en tu navegador, en el idioma del juego, y solo cuando los pulsas. La partida sigue como estaba.
+- Los textos de la pesca dicen siempre «corcho»: antes a veces decían «flotador».
+
+### Para quien hace mods
+
+- `utmark-mod compare` compara también mods sin script, y carpetas además de paquetes.
+- `utmark-mod docs` escribe en un fichero todos los registros, funciones y eventos del juego. De ahí sale el [portal de creadores](https://utmark-wiki.vercel.app/es/creadores/).
+
+### Qué probar
+
+- Juega tus primeros días con la guía abierta. ¿Falta explicar algún paso o hay algo que ya no sea así?
+- Llega a los enlaces solo con el teclado. ¿Estorban en los menús?
+
+### Límites de esta prueba
+
+- Todo se ha ejecutado en sesiones de fondo en un Mac. Faltan Windows en su sistema y dos equipos reales.
+- Los niveles de los truenos de la Alpha 28 no cambian y nadie los ha juzgado todavía de oído.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.8.0). Se mantienen el formato de guardado 18 y el generador de mundos 23: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Protocolo 122, el mismo que las Alphas 28 y 29: las tres pueden jugar juntas. La Alpha 27 o anterior no puede unirse. Usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.5, sin cambios: los mods de la Alpha 27 siguen funcionando.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark Launcher 1.8.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.8.0)
 
 **launcher-v1.8.0** · stable · compilación 3862 · `d2a312273`

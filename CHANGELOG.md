@@ -4,6 +4,39 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.30](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.30)
+
+**game-v0.2.0-alpha.30** · alpha · build 3863 · `5824791b1`
+
+29 December 2026 · Utmark 0.2.0-alpha.30
+
+### Help at hand
+
+- The main menu and the pause menu have a small link to the [player's guide](https://utmark-wiki.vercel.app/en/players/) in the corner.
+- The controls screen links to more about the controls, Settings to help, and the lists of mods a world needs to how mods work.
+- They open in your browser, in the language of the game, and only when you press them. The game goes on as it was.
+
+### For mod makers
+
+- `utmark-mod compare` also compares mods without a script, and folders as well as packages.
+- `utmark-mod docs` writes every record, function and event of the game to one file. The [creators' portal](https://utmark-wiki.vercel.app/en/creators/) is made from it.
+
+### What to test
+
+- Play your first days with the guide open. Is there a step it does not explain, or something that is no longer so?
+- Reach the links with the keyboard alone. Do they get in the way of the menus?
+
+### Limits of this test
+
+- Everything ran in background sessions on one Mac. Windows on its own system and two real machines are pending.
+- The thunder levels of Alpha 28 are unchanged and nobody has judged them by ear yet.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.8.0). Save format 18 and world generator 23 carry over, so worlds from Alpha 17 or later need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Protocol 122, the same as Alpha 28 and 29: all three can play together. Alpha 27 or earlier cannot join. Use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.5, unchanged: mods for Alpha 27 keep working.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark Launcher 1.8.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.8.0)
 
 **launcher-v1.8.0** · stable · build 3862 · `d2a312273`
