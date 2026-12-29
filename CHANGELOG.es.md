@@ -4,6 +4,45 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.28](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.28)
+
+**game-v0.2.0-alpha.28** · alpha · compilación 3835 · `4000c833d`
+
+29 de diciembre de 2026 · Utmark 0.2.0-alpha.28
+
+### Los truenos se oyen
+
+- Los rayos ya no caen en silencio. Uno cercano restalla por encima de la lluvia y el viento, uno a unos kilómetros retumba entre ellos y uno lejano es un murmullo que llega mucho después del destello. Antes todos sonaban, pero enterrados bajo la tormenta.
+- Los truenos tienen su propio volumen en Ajustes, Sonido, separado del de la lluvia y el viento. Empieza donde tenías el del tiempo.
+- Bajo techo el trueno pierde filo y conserva el peso, y cambia poco a poco al entrar y al salir.
+- La lluvia y el viento ceden un momento cuando truena cerca.
+- Los subtítulos distinguen un trueno muy cercano de uno lejano y dicen por dónde viene.
+
+### Tormentas
+
+- Los rayos caen sobre todo bajo el corazón de la tormenta, así que se nota cuando una te pasa por encima. No hay más rayos que antes.
+- El rayo sale de la nube. Antes empezaba en el aire, por debajo de ella.
+- El cielo, la lluvia, el viento y los rayos llevan la hora del mundo vaya el juego a los fotogramas que vaya. A 30 por segundo iban a la mitad de su ritmo.
+
+### Qué probar
+
+- Espera una tormenta, o pídela desde el panel de administración en un mundo tuyo de prueba. ¿Oyes el trueno con tus altavoces? ¿Y con auriculares?
+- Cuenta los segundos entre el destello y el trueno: unos tres por kilómetro.
+- Entra en una casa durante la tormenta y vuelve a salir.
+- Si te parece fuerte o flojo, dinos el volumen que has elegido y si usas altavoces o auriculares.
+
+### Límites de esta prueba
+
+- Los niveles se han ajustado midiendo la mezcla del juego. Nadie los ha juzgado todavía de oído.
+- Todo se ha ejecutado en sesiones de fondo en un Mac, con un invitado en la misma máquina. Faltan Windows en su sistema y dos equipos reales.
+- Las tormentas tienen destellos. En Ajustes puedes activar los efectos suaves, que los rebajan mucho.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0). Se mantienen el formato de guardado 18 y el generador de mundos 23: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Protocolo 122: quien siga en la Alpha 27 o anterior no puede unirse a un anfitrión con esta versión. Actualizad juntos anfitrión, invitados y servidor dedicado y usad los mismos packs de simulación. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.5, sin cambios: los mods de la Alpha 27 siguen funcionando.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark 0.2.0-alpha.27](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.27)
 
 **game-v0.2.0-alpha.27** · alpha · compilación 3827 · `a5f243f85`

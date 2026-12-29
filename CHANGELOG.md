@@ -4,6 +4,45 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.28](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.28)
+
+**game-v0.2.0-alpha.28** · alpha · build 3835 · `4000c833d`
+
+29 December 2026 · Utmark 0.2.0-alpha.28
+
+### Thunder can be heard
+
+- Lightning no longer strikes in silence. A near bolt cracks over the rain and the wind, one a few kilometres off rolls through them, and a distant one is a murmur long after its flash. Before, all of them sounded, but buried under the storm.
+- Thunder has its own volume in Settings, Sound, apart from rain and wind. It starts where you had the weather's.
+- Under a roof thunder loses its edge and keeps its weight, and changes little by little as you go in and out.
+- Rain and wind step back for a moment when it thunders close by.
+- Captions tell a very near thunder from a distant one, and say where it comes from.
+
+### Storms
+
+- Lightning strikes most under the core of the storm, so you notice when one passes over you. There are no more strikes than before.
+- A bolt comes out of the cloud. It used to begin in the air under it.
+- Sky, rain, wind and lightning keep the world's time at any frame rate. At 30 frames a second they ran at half their pace.
+
+### What to try
+
+- Wait for a storm, or ask for one from the admin panel in a test world of your own. Do you hear the thunder on your speakers? And on headphones?
+- Count the seconds between flash and thunder: about three for each kilometre.
+- Go into a house during the storm, and out again.
+- If it seems loud or faint to you, tell us the volume you chose and whether you use speakers or headphones.
+
+### Limits of this test
+
+- The levels were set by measuring the game's mix. Nobody has judged them by ear yet.
+- Everything ran in background sessions on one Mac, with one guest on the same machine. Windows on its own system and two real machines are pending.
+- Storms flash. Soft effects, in Settings, lower the flashes a good deal.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.5.0). Save format 18 and world generator 23 carry over, so worlds from Alpha 17 or later need no update. Worlds from Alpha 16 or earlier are updated from the Games menu, which keeps a backup.
+- Protocol 122: players on Alpha 27 or earlier cannot join a host on this version. Update the host, guests and dedicated server together and use matching simulation packs. Includes the server and utmark-mod. Pack API 1, Lua 5.4.9 and preview scripting API 1.0.0-rc.5, unchanged: mods for Alpha 27 keep working.
+- Apple silicon with macOS 26 or later. The app is unnotarised. Verify the download source and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Cross-compiled for Windows 10 and 11 x64 without Authenticode. Native Windows and a session across two real machines are pending.
+
 ## [Utmark 0.2.0-alpha.27](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.27)
 
 **game-v0.2.0-alpha.27** · alpha · build 3827 · `a5f243f85`
