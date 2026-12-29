@@ -4,6 +4,31 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.9.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0)
+
+**launcher-v1.9.0** · stable · compilación 3873 · `b9fc588d5`
+
+29 de diciembre de 2026 · Utmark Launcher 1.9.0
+
+### Qué cambia un mod
+
+- La ficha de un mod y la pregunta antes de instalar un archivo dicen con palabras qué añaden y qué cambian sus datos, y que quitarlo devuelve cada valor.
+- Dos mods activos que fijan el mismo valor de formas distintas llevan la marca «Conflicto», con los dos valores, cuál queda y qué hacer.
+- Un mod que hace variantes o cambia valores se marca «No es para esta versión» con un juego anterior a 0.2.0-alpha.31.
+- El permiso para cambiar los números del juego mientras se juega se explica como los demás.
+
+### Límites
+
+- Los conflictos se calculan con los archivos, sin cargar el juego, así que un cambio sobre algo que no está cargado cuenta igual. Un mod del catálogo solo lo dice una vez descargado.
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.30](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.30)
 
 **game-v0.2.0-alpha.30** · alpha · compilación 3863 · `5824791b1`
