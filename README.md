@@ -164,7 +164,7 @@ Press **Esc** once to close the guide and return to play or Pause. **Backspace**
 |---|---|
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
-| Changing the game's content through data packs | [Guides and examples](https://github.com/richardogcc/Utmark-Mods) |
+| Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://github.com/richardogcc/Utmark-Mods) |
 | Public version | [0.2.0-alpha.28, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.28) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
@@ -224,6 +224,7 @@ and how to make copies of them.
 - [First steps](docs/en/getting-started.md): your first world, your first night and what comes next
 - [Controls](docs/en/controls.md)
 - [Multiplayer](docs/en/multiplayer.md)
+- [Mods](docs/en/mods.md)
 - [Frequently asked questions](docs/en/faq.md)
 - [Troubleshooting](docs/en/troubleshooting.md)
 

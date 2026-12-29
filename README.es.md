@@ -166,7 +166,7 @@ Pulsa **Esc** una vez para cerrar el cuaderno y volver al juego o a Pausa. **Ret
 |---|---|
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
-| Cambiar el contenido del juego mediante paquetes de datos | [Guías y ejemplos](https://github.com/richardogcc/Utmark-Mods) |
+| Mods | Desde el Launcher, con un catálogo firmado: [guía](docs/es/mods.md) · [hacer uno](https://github.com/richardogcc/Utmark-Mods) |
 | Versión pública | [0.2.0-alpha.28, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.28) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
@@ -225,6 +225,7 @@ y cómo hacer copias de ellas.
 - [Primeros pasos](docs/es/getting-started.md): tu primer mundo, tu primera noche y lo que viene después
 - [Controles](docs/es/controls.md)
 - [Multijugador](docs/es/multiplayer.md)
+- [Mods](docs/es/mods.md)
 - [Preguntas frecuentes](docs/es/faq.md)
 - [Solución de problemas](docs/es/troubleshooting.md)
 

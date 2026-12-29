@@ -4,6 +4,48 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.6.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0)
+
+**launcher-v1.6.0** · stable · compilación 3848 · `85276b8b2`
+
+29 de diciembre de 2026 · Utmark Launcher 1.6.0
+
+### Los mods, desde el Launcher
+
+- Abre Mods, Explorar para ver el catálogo propio de Utmark. Ya no hace falta visitar una página ni mover archivos. Empieza con *Odín entre la niebla* y *El corro callado*, y los mods nuevos aparecerán ahí sin cambiar de Launcher.
+- Busca por nombre o por tema, filtra por categoría y por lo que sirve para tu juego, y ordena por nombre o por fecha.
+- Cada mod tiene su ficha: imágenes que puedes ampliar, qué hace, qué necesita, cuánto ocupa, sus versiones y qué cambió en cada una.
+- Al pulsar Instalar ves antes qué viene con él, cuánto ocupa, en qué perfil entra y qué podrá hacer su script. Ahí decides si lo permites.
+- Cada paquete se comprueba con el catálogo firmado antes de instalarse. Si algo no coincide, no cambia nada tuyo.
+
+### Actualizar y volver atrás
+
+- Actualizaciones de mods, una a una o todas las que encajan. Puedes dejar una para más tarde o saltártela. Las automáticas están apagadas hasta que las enciendas, y nunca incluyen permisos nuevos ni un mod que use uno de tus mundos.
+- Vuelve a una versión anterior sabiendo antes qué les pasa a tus mundos.
+- Si una versión resulta insegura, lo dicen Inicio y la ficha del mod.
+
+### Perfiles
+
+- Desactiva un perfil entero, o cópialo para probar algo sin tocar el que usas.
+- Un mod activo cuyo script no has permitido ahora lo dice.
+- Menos botones en cada página. Los que casi nunca hacen falta son enlaces.
+
+### Sin conexión
+
+- Sigues viendo el último catálogo, con su fecha. Lo que tienes instalado sigue funcionando.
+
+### Límites
+
+- Explorar necesita Internet para descargar. Los mods piden Utmark 0.2.0-alpha.27 o posterior, en el canal Alfa. Con la 0.2.0-alpha.29 el juego también pregunta por los scripts al unirte al mundo de otra persona.
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.28](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.28)
 
 **game-v0.2.0-alpha.28** · alpha · compilación 3835 · `4000c833d`

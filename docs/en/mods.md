@@ -1,0 +1,57 @@
+[Home](../../README.md) · [Español](../es/mods.md)
+
+# Mods
+
+A mod adds something to Utmark: a creature, a tool, a place, a story. From Launcher 1.6.0 you find, install and update
+them without leaving the Launcher. You need Utmark 0.2.0-alpha.27 or later, in the Alpha channel.
+
+## Installing one
+
+1. Open **Mods → Explore**. Search by name, or narrow the list by category and by what fits your game.
+
+   <img src="../../assets/screenshots/mods/explore-en.webp" width="100%" alt="The catalogue, with two mods">
+
+2. Press **See more** to read what it does, what it needs and what changed in each version. Select a picture to enlarge it.
+
+   <img src="../../assets/screenshots/mods/page-en.webp" width="100%" alt="The page of Odin Among the Mist">
+
+3. Press **Install**. Before anything is downloaded you see its size, the profile it goes into and what its script may do.
+
+   <img src="../../assets/screenshots/mods/ask-en.webp" width="100%" alt="The question before installing">
+
+4. Decide whether to allow its script. Without it the mod is installed but does not act. You can change this later on its page.
+5. Press **Play** and start a new world. Worlds you already have stay as they are.
+
+## Updating, turning off and removing
+
+- **Mods → Updates** lists what is new and what changes. Updating by itself is off until you turn it on. It never covers
+  new permissions or a mod that one of your worlds uses.
+- The page of an installed mod lets you turn it off, go back to an earlier version, check its files or uninstall it.
+- A world always opens with the mods it was saved with. The Launcher tells you when a change affects one.
+
+## Profiles
+
+A profile is a list of mods. New worlds start with the one in use. Make a test copy to try something without touching yours.
+
+<img src="../../assets/screenshots/mods/profile-en.webp" width="100%" alt="A profile with two mods">
+
+## With friends
+
+Everybody needs the same version of the mods that change the world. When you join, the game shows what is missing, what
+its scripts may do, and asks before it downloads anything. It goes into a profile made for that game. You can also share a
+profile: **Profiles → Export**, and **Import one** on the other computer.
+
+## Is it safe?
+
+The catalogue is signed by Utmark, and each package is compared with it before it is installed. A mod carries data, texts,
+pictures, models and sounds, and at most a script in Lua that runs apart, with the permissions you read and with limits.
+It cannot carry programs. If a version turns out to be unsafe, the Launcher tells you. Mods in **Install by hand** have not
+been through the catalogue: use files from people you trust.
+
+## Without a connection
+
+What you have installed keeps working. Explore shows the last catalogue you saw, with its date.
+
+## Making one
+
+Guides, tutorials, examples and how to submit yours are in [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).

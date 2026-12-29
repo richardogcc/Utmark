@@ -4,6 +4,48 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.6.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.6.0)
+
+**launcher-v1.6.0** · stable · build 3848 · `85276b8b2`
+
+29 December 2026 · Utmark Launcher 1.6.0
+
+### Mods, from the Launcher
+
+- Open Mods, Explore to see Utmark's own catalogue. You no longer have to visit a web page or handle files. It opens with *Odin Among the Mist* and *The Quiet Ring*, and new mods will appear there without a new Launcher.
+- Search by name or subject, filter by category and by what fits your game, and sort by name or date.
+- Each mod has its page: pictures you can enlarge, what it does, what it needs, its size, its versions and what changed in each.
+- Press Install and you see first what comes with it, how much it takes, which profile it goes into and what its script may do. You decide there whether to allow the script.
+- Every package is checked against the signed catalogue before it is installed. If something does not match, nothing of yours changes.
+
+### Updates and going back
+
+- Updates of mods, one by one or all that fit. Put one off or skip it. Automatic updates are off until you turn them on, and never cover new permissions or a mod one of your worlds uses.
+- Go back to an earlier version, knowing first what it does to your worlds.
+- If a version turns out to be unsafe, Home and the page of the mod say so.
+
+### Profiles
+
+- Turn a whole profile off, or copy it to test something without touching the one you use.
+- A mod that is on but whose script you have not allowed now says so.
+- Fewer buttons on each page. The ones you seldom need are links.
+
+### Without a connection
+
+- You still see the last catalogue, with its date. What you have installed keeps working.
+
+### Limits
+
+- Explore needs the Internet to download. The mods need Utmark 0.2.0-alpha.27 or later, in the Alpha channel. With 0.2.0-alpha.29 the game also asks about scripts when you join someone's world.
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
 ## [Utmark 0.2.0-alpha.28](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.28)
 
 **game-v0.2.0-alpha.28** · alpha · build 3835 · `4000c833d`

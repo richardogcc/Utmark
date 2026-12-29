@@ -90,7 +90,7 @@ its guides and its downloads.
 
 ### Can I make modifications?
 
-Yes. Use the [official Launcher](installation.md) and trusted .utmod files. Try the [examples](https://github.com/richardogcc/Utmark-Mods) with a separate profile and world. Lua scripts require approval for that package. Catalogue downloads remain closed.
+Yes. To play with some, open **Mods → Explore** in the Launcher: the [mod guide](mods.md) goes step by step. To make your own, start with the guides and examples of [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).
 
 ### Will my worlds still work in future versions?
 

@@ -1,0 +1,58 @@
+[Inicio](../../README.es.md) · [English](../en/mods.md)
+
+# Mods
+
+Un mod añade algo a Utmark: una criatura, una herramienta, un lugar, una historia. Desde el Launcher 1.6.0 los encuentras,
+instalas y actualizas sin salir del Launcher. Necesitas Utmark 0.2.0-alpha.27 o posterior, en el canal Alfa.
+
+## Instalar uno
+
+1. Abre **Mods → Explorar**. Busca por nombre, o reduce la lista por categoría y por lo que sirve para tu juego.
+
+   <img src="../../assets/screenshots/mods/explore-es.webp" width="100%" alt="El catálogo, con dos mods">
+
+2. Pulsa **Ver detalles** para leer qué hace, qué necesita y qué cambió en cada versión. Elige una imagen para ampliarla.
+
+   <img src="../../assets/screenshots/mods/page-es.webp" width="100%" alt="La ficha de Odín entre la niebla">
+
+3. Pulsa **Instalar**. Antes de descargar nada ves cuánto ocupa, en qué perfil entra y qué podrá hacer su script.
+
+   <img src="../../assets/screenshots/mods/ask-es.webp" width="100%" alt="La pregunta antes de instalar">
+
+4. Decide si permites su script. Sin él, el mod se instala pero no actúa. Puedes cambiarlo después en su ficha.
+5. Pulsa **Jugar** y empieza un mundo nuevo. Los que ya tienes se quedan como están.
+
+## Actualizar, desactivar y quitar
+
+- **Mods → Actualizaciones** enseña lo nuevo y qué cambia. Que se actualicen solos está apagado hasta que lo enciendas, y
+  nunca incluye permisos nuevos ni un mod que use uno de tus mundos.
+- En la ficha de un mod instalado puedes desactivarlo, volver a una versión anterior, verificar sus archivos o desinstalarlo.
+- Un mundo se abre siempre con los mods con los que se guardó. El Launcher avisa cuando un cambio afecta a alguno.
+
+## Perfiles
+
+Un perfil es una lista de mods. Los mundos nuevos empiezan con el que esté en uso. Crea una copia de pruebas para probar algo
+sin tocar el tuyo.
+
+<img src="../../assets/screenshots/mods/profile-es.webp" width="100%" alt="Un perfil con dos mods">
+
+## Con amigos
+
+Todos necesitan la misma versión de los mods que cambian el mundo. Al unirte, el juego enseña qué falta y qué podrán hacer sus
+scripts, y pregunta antes de descargar nada. Va a un perfil hecho para esa partida. También puedes compartir un perfil:
+**Perfiles → Exportar**, e **Importar uno** en el otro ordenador.
+
+## ¿Es seguro?
+
+Utmark firma el catálogo, y cada paquete se compara con él antes de instalarse. Un mod lleva datos, textos, imágenes, modelos y
+sonidos y, como mucho, un script en Lua que se ejecuta aparte, con los permisos que has leído y con límites. No puede llevar
+programas. Si una versión resulta insegura, el Launcher te lo dice. Los mods de **Instalación manual** no han pasado por el
+catálogo: usa archivos de gente de confianza.
+
+## Sin conexión
+
+Lo que tienes instalado sigue funcionando. Explorar enseña el último catálogo que viste, con su fecha.
+
+## Hacer uno
+
+Las guías, los tutoriales, los ejemplos y cómo proponer el tuyo están en [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).

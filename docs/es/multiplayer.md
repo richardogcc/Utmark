@@ -35,8 +35,8 @@ Necesitas la **misma versión del juego** que el anfitrión y el mismo contenido
 El personaje está vinculado a la identidad de tu instalación. Usa `/nick Nombre` para cambiar el nombre.
 Elige **Nuevo personaje** solo si quieres empezar otro. Conserva tu clave de identidad en privado.
 
-La alpha.28 usa el protocolo 122 y el generador 23. Revisa versiones y contenido si el anfitrión usa mods.
-Un perfil separado deja intacta tu selección personal. Puedes cancelar e instalar manualmente los paquetes de confianza.
+La alpha.28 usa el protocolo 122 y el generador 23. Si el anfitrión usa mods, el juego enseña cuáles necesitas y qué podrán hacer sus scripts,
+y pregunta antes de descargar nada. Van a un perfil aparte, así que tu selección se queda como estaba. Más en la [guía de mods](mods.md).
 
 ### Servidor dedicado y red local
 

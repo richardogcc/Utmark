@@ -90,7 +90,7 @@ y sus descargas.
 
 ### ¿Puedo hacer modificaciones?
 
-Sí. Usa el [Launcher oficial](installation.md) y archivos .utmod de confianza. Prueba los [ejemplos](https://github.com/richardogcc/Utmark-Mods) en un perfil y mundo aparte. Los scripts Lua necesitan aprobación para ese paquete. El catálogo de descargas sigue cerrado.
+Sí. Para jugar con alguno, abre **Mods → Explorar** en el Launcher: la [guía de mods](mods.md) lo explica paso a paso. Para hacer el tuyo, empieza por las guías y los ejemplos de [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods).
 
 ### ¿Mis mundos servirán en versiones futuras?
 
