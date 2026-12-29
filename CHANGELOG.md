@@ -4,6 +4,37 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.31](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.31)
+
+**game-v0.2.0-alpha.31** · alpha · build 3874 · `ae2145f68`
+
+29 December 2026 · Utmark 0.2.0-alpha.31
+
+### For mod makers: all the content, from Lua
+
+- `utmark.content` reads everything the session has loaded, from the game and from every mod in use: a record of any kind, a kind a page at a time, a search by its fields, what a record names and what names it. It needs no permission. For example, `core:food.raw_meat` is read with its link to `core:raw_meat`. More in [reading the content](https://utmark-wiki.vercel.app/en/creators/lua/content/).
+- A mod can make a variant of a record (`"derive"`) and change single values of the game or of another mod (`"patches"`) without copying the record. Two mods that set the same value in ways that do not add up are told as a conflict, with both values and the one kept. Taking the mod out gives the values back. More in [changing the content](https://utmark-wiki.vercel.app/en/creators/lua/changes/).
+- With the new permission `balance`, a script adjusts while the game is played what a meal feeds, how fast a tool wears, how much a plant and a catch give, how long an effect lasts, how long a recipe takes and how soon a picked plant comes back, and can forbid a food or an effect (`utmark.modify`). Several mods on the same number add up the same way in any order. More in [adjusting while playing](https://utmark-wiki.vercel.app/en/creators/lua/adjusting/).
+- `utmark-mod content` shows the coverage, the records, the differences, the conflicts and why a value is what it is. The SDK has eight new examples.
+- The wiki says [what the API covers](https://utmark-wiki.vercel.app/en/creators/lua/coverage/) kind by kind and field by field, and has a [content explorer](https://utmark-wiki.vercel.app/en/creators/tools/content/) and a [patch maker](https://utmark-wiki.vercel.app/en/creators/tools/patch/).
+
+### What to try
+
+- Install a mod that changes values and another that changes the same ones. Is the conflict notice clear?
+- Write a script that reads a record and use it in a new world.
+
+### Limits of this test
+
+- A script does not create new records while playing: records are declared in the mod's data. `find` walks every record of the kind.
+- Fishing and recipe time with `balance` were compiled and have no test of their own. Client scripts that read content were not tested.
+- Everything ran in background sessions on a Mac. Windows on its own system and two real machines are still missing.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 122, the same as Alphas 28 to 30: they can play together with the same simulation packs. A mod with variants, changes or `utmark.content` needs this Alpha on every machine. Alpha 27 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6: mods made for rc.5 keep working.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark Launcher 1.9.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0)
 
 **launcher-v1.9.0** · stable · build 3873 · `b9fc588d5`

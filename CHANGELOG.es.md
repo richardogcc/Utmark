@@ -4,6 +4,37 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.31](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.31)
+
+**game-v0.2.0-alpha.31** · alpha · compilación 3874 · `ae2145f68`
+
+29 de diciembre de 2026 · Utmark 0.2.0-alpha.31
+
+### Para quien hace mods: todo el contenido, desde Lua
+
+- `utmark.content` lee todo lo que la partida tiene cargado, del juego y de cada mod en uso: una ficha de cualquier tipo, un tipo página a página, una búsqueda por sus campos, lo que una ficha nombra y lo que la nombra. No pide permiso. Por ejemplo, `core:food.raw_meat` se lee con su relación con `core:raw_meat`. Más en [leer el contenido](https://utmark-wiki.vercel.app/es/creadores/lua/contenido/).
+- Un mod puede hacer una variante de una ficha (`"derive"`) y cambiar valores sueltos del juego o de otro mod (`"patches"`) sin copiar la ficha. Dos mods que fijan el mismo valor de formas que no se suman se avisan como conflicto, con los dos valores y el que queda. Quitar el mod devuelve los valores. Más en [cambiar el contenido](https://utmark-wiki.vercel.app/es/creadores/lua/cambios/).
+- Con el permiso nuevo `balance`, un script ajusta mientras se juega lo que alimenta una comida, cuánto se gasta una herramienta, cuánto dan una planta y una captura, cuánto dura un efecto, cuánto tarda una receta y cuándo vuelve una planta recogida, y puede prohibir una comida o un efecto (`utmark.modify`). Varios mods sobre el mismo número suman igual en cualquier orden. Más en [ajustar mientras se juega](https://utmark-wiki.vercel.app/es/creadores/lua/ajustar/).
+- `utmark-mod content` enseña la cobertura, las fichas, las diferencias, los conflictos y el porqué de un valor. Hay ocho ejemplos nuevos en el SDK.
+- La wiki dice [qué cubre la API](https://utmark-wiki.vercel.app/es/creadores/lua/cobertura/) tipo a tipo y campo a campo, y tiene un [explorador de contenido](https://utmark-wiki.vercel.app/es/creadores/herramientas/content/) y un [generador de parches](https://utmark-wiki.vercel.app/es/creadores/herramientas/patch/).
+
+### Qué probar
+
+- Instala un mod que cambie valores y otro que cambie los mismos. ¿Se entiende el aviso de conflicto?
+- Escribe un script que lea una ficha y úsalo en una partida nueva.
+
+### Límites de esta prueba
+
+- Un script no crea fichas nuevas en marcha: las fichas se declaran en los datos del mod. `find` recorre todas las fichas del tipo.
+- La pesca y el tiempo de las recetas con `balance` se han compilado y no tienen prueba propia. Los scripts de cliente que leen contenido no se han probado.
+- Todo se ha ejecutado en sesiones de fondo en un Mac. Faltan Windows en su sistema y dos equipos reales.
+
+### Instalación y compatibilidad
+
+- Selecciona Alfa en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0). Se mantienen el formato de guardado 18 y el generador de mundos 23: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los que vengan de la Alpha 16 o anterior se actualizan desde el menú Partidas, que guarda una copia.
+- Protocolo 122, el mismo que las Alphas 28 a 30: pueden jugar juntas con los mismos packs de simulación. Un mod con variantes, cambios o `utmark.content` necesita esta Alpha en todos los equipos. La Alpha 27 o anterior no puede unirse. Se incluyen servidor y utmark-mod. API de paquetes 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6: los mods hechos para la rc.5 siguen funcionando.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y la partida entre equipos reales.
+
 ## [Utmark Launcher 1.9.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.9.0)
 
 **launcher-v1.9.0** · stable · compilación 3873 · `b9fc588d5`
