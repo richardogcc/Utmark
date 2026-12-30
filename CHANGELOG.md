@@ -4,6 +4,68 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.11.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.11.0)
+
+**launcher-v1.11.0** · stable · build 3899 · `7a1aa3dd1`
+
+30 December 2026 · Utmark Launcher 1.11.0
+
+### Interface themes
+
+- A theme that also dresses the menus and the calendar is marked "Not for this version" with a game older than 0.2.0-alpha.34, which could not draw it. Update the game first, then the theme.
+- Worlds saved with Utmark 0.2.0-alpha.34 no longer count as needing an interface theme: you can remove it or update it freely.
+- Mods can bring one file for each screen they dress.
+
+### Limits
+
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
+## [Utmark 0.2.0-alpha.34](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.34)
+
+**game-v0.2.0-alpha.34** · alpha · build 3899 · `7a1aa3dd1`
+
+30 December 2026 · Utmark 0.2.0-alpha.34
+
+### Themes reach the menus
+
+- An interface theme now dresses the main menu, pause, settings, bag, building, journal, trade, map, the board and the other full screens, in its colours, letters and panels. You can change them yourself in the editor, one by one or all at once.
+- Words stay readable: the game corrects a colour that would be lost on its background.
+- What asks for trust or permission, or deletes something, always looks like the game's own.
+
+### The calendar, in six ways
+
+- The wheel, rows of days, by seasons, a line of the year, a small sheet and a carved staff like the wooden calendars of the North. Choose it in Settings, Interface, "Calendar". The year, its festivals and their days are the same in all of them.
+- The arrow keys go through the seasons and festivals.
+- *Nordic Calendar* comes out as a mod: the staff in birch, with nine signs cut by hand. It works beside any other theme. The five official themes have a version 1.1.0 with their own menus and calendar.
+
+### Fixed
+
+- A world no longer stays closed because an interface theme it was played with was removed or updated. If you removed it before getting this version, the world still asks for it: install it again, open and save the world once, and it is free of it.
+
+### What to try
+
+- Open the bag, the map and the calendar with a theme. Is there anything you could not read?
+- Try the calendar in each of its six ways. Which one do you keep?
+
+### Limits of this test
+
+- Themes change colours, letters, panels, place and size of the screens. What each screen holds and the order of its parts stay the game's.
+- Checked with tests and with pictures on one Mac, in English and Spanish, down to a window of 1024 × 640. Not with a gamepad.
+- Windows on its own system and two real machines are still missing.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.11.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 122, the same as Alphas 28 to 33: they can play together with the same simulation packs. Alpha 27 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark 0.2.0-alpha.33](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.33)
 
 **game-v0.2.0-alpha.33** · alpha · build 3895 · `c914a616e`

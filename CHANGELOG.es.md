@@ -4,6 +4,68 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.11.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.11.0)
+
+**launcher-v1.11.0** · stable · compilación 3899 · `7a1aa3dd1`
+
+30 de diciembre de 2026 · Utmark Launcher 1.11.0
+
+### Temas de interfaz
+
+- Un tema que viste también los menús y el calendario se marca «No es para esta versión» con un juego anterior a 0.2.0-alpha.34, que no podría dibujarlo. Actualiza primero el juego y después el tema.
+- Los mundos guardados con Utmark 0.2.0-alpha.34 ya no cuentan como que necesitan un tema de interfaz: puedes quitarlo o actualizarlo sin miedo.
+- Los mods pueden traer un archivo por cada pantalla que visten.
+
+### Límites
+
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
+## [Utmark 0.2.0-alpha.34](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.34)
+
+**game-v0.2.0-alpha.34** · alpha · compilación 3899 · `7a1aa3dd1`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.34
+
+### Los temas llegan a los menús
+
+- Un tema de interfaz viste ahora el menú principal, la pausa, los ajustes, la bolsa, la construcción, el diario, el comercio, el mapa, el tablero y las demás pantallas completas, con sus colores, letras y paneles. Puedes cambiarlas tú en el editor, una a una o todas a la vez.
+- Las palabras siguen leyéndose: el juego corrige un color que se perdería sobre su fondo.
+- Lo que pide confianza o permiso, o borra algo, conserva siempre el aspecto del juego.
+
+### El calendario, de seis maneras
+
+- La rueda, filas de días, por estaciones, una línea del año, una hoja pequeña y una vara tallada como los calendarios de madera del norte. Elígelo en Ajustes, Interfaz, «Calendario». El año, sus fiestas y sus días son los mismos en todas.
+- Las flechas recorren las estaciones y las fiestas.
+- *Calendario nórdico* sale como mod: la vara en abedul, con nueve signos grabados. Funciona junto a cualquier otro tema. Los cinco temas oficiales tienen una versión 1.1.0 con sus propios menús y calendario.
+
+### Corregido
+
+- Un mundo ya no se queda cerrado porque se haya quitado o actualizado un tema de interfaz con el que se jugó. Si lo quitaste antes de tener esta versión, el mundo aún lo pide: instálalo otra vez, abre y guarda el mundo una vez, y dejará de necesitarlo.
+
+### Qué probar
+
+- Abre la bolsa, el mapa y el calendario con un tema. ¿Hay algo que no pudieras leer?
+- Prueba el calendario de sus seis maneras. ¿Con cuál te quedas?
+
+### Límites de esta prueba
+
+- Los temas cambian los colores, las letras, los paneles, el sitio y el tamaño de las pantallas. Lo que hay en cada una y el orden de sus partes siguen siendo los del juego.
+- Comprobado con pruebas y con capturas en un Mac, en inglés y en castellano, hasta una ventana de 1024 × 640. No con mando.
+- Siguen faltando Windows en su propio sistema y dos máquinas reales.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.11.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 122, el mismo que las Alphas 28 a 33: pueden jugar juntas con los mismos paquetes de simulación. La Alpha 27 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark 0.2.0-alpha.33](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.33)
 
 **game-v0.2.0-alpha.33** · alpha · compilación 3895 · `c914a616e`
