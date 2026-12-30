@@ -54,7 +54,7 @@ English and Spanish, complete in both.
 
 ### Can I play with a gamepad?
 
-Only in the menus for now. To play you need a keyboard and mouse.
+In the menus and the wheels for now. To walk, build and fight you need a keyboard and mouse.
 
 ### Is it hard?
 

@@ -53,7 +53,7 @@ Español e inglés, completos los dos.
 
 ### ¿Puedo jugar con mando?
 
-Por ahora solo en los menús. Para jugar necesitas teclado y ratón.
+Por ahora, en los menús y en las ruedas. Para caminar, construir y luchar necesitas teclado y ratón.
 
 ### ¿Es difícil?
 

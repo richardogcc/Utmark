@@ -5,7 +5,7 @@
 These are the default keys. You can change them in **Settings → Key bindings**. If a key was already in use, the
 two actions swap. **F1** shows the list inside the game.
 
-Utmark is played with keyboard and mouse. Gamepads only work in the menus for now.
+Utmark is played with keyboard and mouse. Gamepads only work in the menus and the wheels for now.
 
 ## Moving and looking
 
@@ -83,6 +83,7 @@ Saved bindings take priority. Check Settings → Controls if J still opens Progr
 |---|---|
 | **Enter** | Chat |
 | **P** held | Who is playing |
+| **`**, left of 1 | Wheel of wheels: gestures, orders, bag, building, actions and your own |
 | **K** | Gestures: sit, wave, point, nod, shake your head, stretch, dance, play the lyre or the horn |
 
 ## Pictures and menus

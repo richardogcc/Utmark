@@ -32,6 +32,8 @@ Launcher y elígelo en el juego: **Ajustes → Interfaz → Tema de la interfaz*
 **Personalizar interfaz**, en la misma página, te deja mover, agrandar, colorear u ocultar cada parte, con tema o sin él.
 **Ctrl + Mayús + U** muestra la interfaz original en cualquier momento.
 
+**Editar las ruedas**, también ahí, hace ruedas radiales con las acciones que más usas. Los mods pueden traer ruedas desde Utmark 0.2.0-alpha.35.
+
 <img src="../../assets/screenshots/interface/editor-es.webp" width="100%" alt="El editor de la interfaz con el tema Interfaz rúnica">
 
 Más: [tu interfaz](https://utmark-wiki.vercel.app/es/jugadores/interfaz/).

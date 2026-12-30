@@ -4,6 +4,68 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.12.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.12.0)
+
+**launcher-v1.12.0** · stable · build 3906 · `f085390ad`
+
+30 December 2026 · Utmark Launcher 1.12.0
+
+### Mods with wheels
+
+- The page of a mod that brings radial wheels says what they do and that you can change them in the game.
+- Such a mod is marked "Not for this version" with a game older than 0.2.0-alpha.35, which would not read them. Update the game first, then the mod.
+
+### Limits
+
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
+## [Utmark 0.2.0-alpha.35](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.35)
+
+**game-v0.2.0-alpha.35** · alpha · build 3906 · `f085390ad`
+
+30 December 2026 · Utmark 0.2.0-alpha.35
+
+### Wheels for everything
+
+- The gesture wheel is no longer alone. There are wheels for your bag, for building and for everyday actions, and a wheel of wheels that opens the others with the key left of 1.
+- They have pages, wheels inside wheels and numbers to choose with. Use them with the mouse, the keyboard or a gamepad, whose cross opens gestures, orders, the bag and the wheel of wheels.
+- What you cannot do now is shown dark and says why. Escape closes the wheel at once.
+
+### Make your own
+
+- In Settings, Interface, "Edit the wheels": make a wheel, drag what you like onto it, put it in order, give it pages, signs, a name, a size and a key. Have it open on a press or while you hold the key.
+- Mark favourites, try it without anything happening, undo, or put the game's wheels back as they were.
+- Copy it as text or save it to a file to give to someone.
+
+### For mod makers
+
+- A mod can bring wheels or add pages to the game's. They only name actions the game already offers. `utmark-mod create ID --with wheels` writes one to begin from.
+
+### What to try
+
+- Make a wheel of what you use most and play with it for a while. What did you miss?
+- If you have a gamepad, open the wheels with the cross. Do you pick what you meant to?
+
+### Limits of this test
+
+- If the game already uses a key, the game keeps it, and the editor tells you.
+- Checked with tests and captures on one Mac, in English and Spanish. Nobody has played it yet with a gamepad or with a mouse in hand.
+- Actions of their own from scripted mods do not enter the wheels yet.
+- Windows on its own system and two real machines are still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.12.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 122, the same as Alphas 28 to 34: they can play together with the same simulation packs. Alpha 27 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark Launcher 1.11.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.11.0)
 
 **launcher-v1.11.0** · stable · build 3899 · `7a1aa3dd1`

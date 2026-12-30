@@ -32,6 +32,8 @@ Launcher, then choose it in the game: **Settings → Interface → Interface the
 **Customise the interface**, on the same page, lets you move, resize, recolour or hide each part, with or without a theme.
 **Ctrl + Shift + U** shows the game's own interface at any time.
 
+**Edit the wheels**, there too, makes radial wheels with the actions you use most. Mods can bring wheels from Utmark 0.2.0-alpha.35.
+
 <img src="../../assets/screenshots/interface/editor-en.webp" width="100%" alt="The interface editor with the Runic Interface theme">
 
 More: [your interface](https://utmark-wiki.vercel.app/en/players/interface/).

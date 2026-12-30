@@ -5,7 +5,7 @@
 Estas son las teclas de origen. Puedes cambiarlas en **Ajustes → Asignar teclas**. Si una tecla ya estaba en uso, las
 dos acciones se intercambian. **F1** muestra la lista dentro del juego.
 
-Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús por ahora.
+Utmark se juega con teclado y ratón. Los mandos solo funcionan en los menús y en las ruedas por ahora.
 
 ## Moverse y mirar
 
@@ -83,6 +83,7 @@ Las asignaciones guardadas tienen prioridad. Revisa Ajustes → Controles si J a
 |---|---|
 | **Intro** | Chat |
 | **P** mantenida | Quién está jugando |
+| **`**, a la izquierda del 1 | Rueda de ruedas: gestos, órdenes, bolsa, construir, acciones y las tuyas |
 | **K** | Gestos: sentarse, saludar, señalar, asentir, negar con la cabeza, estirarse, bailar, tocar la lira o el cuerno |
 
 ## Imágenes y menús

@@ -19,14 +19,14 @@
 
 <!-- launcher: written by a script -->
 <p align="center">
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.11.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
-  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.11.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.12.0/Utmark-Launcher-Windows-x64.exe"><img src="assets/buttons/download-windows.es.svg" alt="Descargar para Windows" width="300"></a>
+  <a href="https://github.com/richardogcc/Utmark/releases/download/launcher-v1.12.0/Utmark-Launcher-macOS-arm64.dmg"><img src="assets/buttons/download-macos.es.svg" alt="Descargar para macOS" width="300"></a>
 </p>
 
-**Utmark Launcher 1.11.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
+**Utmark Launcher 1.12.0** instala el juego, te cuenta las novedades y lo mantiene al día. Windows 10 u 11 de 64 bits · macOS 26 o posterior, Apple silicon.
 <!-- /launcher -->
 
-**Launcher 1.11.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.34](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.34).
+**Launcher 1.12.0 oficial** · El juego sigue en [Alfa 0.2.0-alpha.35](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.35).
 Si ya tienes el Launcher, ábrelo y pulsa **Actualizar** si aparece. Desde la 1.2.0 se actualiza al abrirlo. Para ver el juego, elige **Alfa** en Ajustes.
 Conserva una copia de tu mundo de la alpha.2 antes de pasarlo al formato 18.
 
@@ -168,18 +168,18 @@ Pulsa **Esc** una vez para cerrar el cuaderno y volver al juego o a Pausa. **Ret
 | El mundo, las estaciones, la supervivencia, la construcción, los asentamientos, la aventura y los barcos | Se puede jugar |
 | Jugar con amigos | Experimental, en macOS y Windows |
 | Mods | Desde el Launcher, con un catálogo firmado: [guía](docs/es/mods.md) · [hacer uno](https://utmark-wiki.vercel.app/es/creadores/primeros-pasos/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
-| Versión pública | [0.2.0-alpha.34, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.34) |
+| Versión pública | [0.2.0-alpha.35, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.35) |
 
 Cuenta con asperezas y con cambios. El [historial de cambios](CHANGELOG.es.md) dice lo que hay y la
 [hoja de ruta](ROADMAP.es.md) dice hacia dónde va.
 
 ## Descargas
 
-**Utmark 0.2.0-alpha.34 · Alpha**
+**Utmark 0.2.0-alpha.35 · Alpha**
 
 1. Descarga **Utmark Launcher**:
-   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.11.0/Utmark-Launcher-Windows-x64.exe) ·
-   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.11.0/Utmark-Launcher-macOS-arm64.dmg).
+   [para Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.12.0/Utmark-Launcher-Windows-x64.exe) ·
+   [para macOS](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.12.0/Utmark-Launcher-macOS-arm64.dmg).
 2. Ábrelo y pulsa **Ver las versiones alfa**, porque Utmark todavía no tiene una versión terminada.
 3. Pulsa **Instalar** y, cuando acabe, **Jugar**.
 
@@ -216,7 +216,7 @@ muy pocos ordenadores, y preferimos decirlo a inventar una tabla.
 | Ordenador | Mac con Apple silicon y compatible con Metal 4 | Tarjeta gráfica y controlador con Vulkan 1.3 |
 | Probado en | Apple M4 con 24 GB de memoria | Windows 11, AMD Ryzen 7 5700X y NVIDIA GeForce RTX 3060 Ti, con una versión de desarrollo anterior |
 
-Se juega con teclado y ratón. Por ahora, los mandos solo funcionan en los menús.
+Se juega con teclado y ratón. Por ahora, los mandos solo funcionan en los menús y en las ruedas.
 
 ## Instalar y empezar
 

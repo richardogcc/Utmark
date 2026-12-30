@@ -4,6 +4,68 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.12.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.12.0)
+
+**launcher-v1.12.0** · stable · compilación 3906 · `f085390ad`
+
+30 de diciembre de 2026 · Utmark Launcher 1.12.0
+
+### Mods con ruedas
+
+- La ficha de un mod que trae ruedas radiales dice qué hacen y que puedes cambiarlas en el juego.
+- Un mod así se marca «No es para esta versión» con un juego anterior a 0.2.0-alpha.35, que no las leería. Actualiza primero el juego y después el mod.
+
+### Límites
+
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
+## [Utmark 0.2.0-alpha.35](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.35)
+
+**game-v0.2.0-alpha.35** · alpha · compilación 3906 · `f085390ad`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.35
+
+### Ruedas para todo
+
+- La rueda de gestos ya no está sola. Hay ruedas para tu bolsa, para construir y para las acciones de cada día, y una rueda de ruedas que abre las demás con la tecla a la izquierda del 1.
+- Tienen páginas, ruedas dentro de ruedas y números para elegir. Se usan con ratón, teclado o mando: en el mando, la cruz abre gestos, órdenes, bolsa y la rueda de ruedas.
+- Lo que no puedes hacer ahora se ve oscuro y dice por qué. Escape cierra la rueda al momento.
+
+### Hazte las tuyas
+
+- En Ajustes, Interfaz, «Editar las ruedas»: crea una rueda, arrastra a ella lo que quieras, ordénala, ponle páginas, signos, nombre, tamaño y tecla. Que se abra al pulsar o mientras mantienes la tecla.
+- Marca favoritos, pruébala sin que pase nada, deshaz, o devuelve las del juego a como eran.
+- Cópiala como texto o guárdala en un archivo para dársela a alguien.
+
+### Para quien hace mods
+
+- Un mod puede traer ruedas o añadir páginas a las del juego. Solo nombran acciones que el juego ya ofrece. `utmark-mod create ID --with wheels` escribe una para empezar.
+
+### Qué probar
+
+- Hazte una rueda con lo que más usas y juega un rato con ella. ¿Qué echaste en falta?
+- Si tienes mando, abre las ruedas con la cruz. ¿Eliges lo que querías?
+
+### Límites de esta prueba
+
+- Si una tecla ya la usa el juego, manda el juego, y el editor te lo dice.
+- Comprobado con pruebas y con capturas en un Mac, en inglés y en castellano. Nadie lo ha jugado aún con mando ni con el ratón en la mano.
+- Las acciones propias de los mods con scripts todavía no entran en las ruedas.
+- Siguen faltando Windows en su propio sistema y dos máquinas reales.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.12.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 122, el mismo que las Alphas 28 a 34: pueden jugar juntas con los mismos paquetes de simulación. La Alpha 27 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark Launcher 1.11.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.11.0)
 
 **launcher-v1.11.0** · stable · compilación 3899 · `7a1aa3dd1`
