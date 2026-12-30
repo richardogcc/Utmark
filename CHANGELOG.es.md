@@ -4,6 +4,70 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.13.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0)
+
+**launcher-v1.13.0** · stable · compilación 3916 · `1cf660062`
+
+30 de diciembre de 2026 · Utmark Launcher 1.13.0
+
+### Mods con gestos
+
+- Instala mods que traen animaciones, como Gestos vikingos, y su ficha dice qué hacen.
+- Un mod así se marca «No es para esta versión» con un juego anterior a 0.2.0-alpha.36, que no podría cargarlo. Actualiza primero el juego y después el mod.
+
+### Límites
+
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
+## [Utmark 0.2.0-alpha.36](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.36)
+
+**game-v0.2.0-alpha.36** · alpha · compilación 3916 · `1cf660062`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.36
+
+### Gestos de mods
+
+- Los mods ya pueden traer gestos con animaciones propias. Aparecen solos en la rueda de gestos (K). El primero, [Gestos vikingos](https://github.com/richardogcc/Utmark-Mods/blob/main/mods/viking_gestures/README.es.md), trae doce: reverencia, puño al pecho, despedida, brindis, celebración, aplauso, una danza del hogar, desafío, rendición, arrodillarse, rezar y meditar.
+- Quien juegue contigo sin el mod ve un gesto del juego que se le parece. Nadie tiene que instalar nada.
+- Un gesto solo se ve. No cambia velocidad, daño, resistencia ni tiempos del juego, y se rechaza la animación que sacaría el cuerpo de su sitio.
+
+### El visor de gestos
+
+- En Ajustes, Interfaz, «Visor de gestos»: tu propio personaje, con lo que llevas puesto, haciendo cualquier gesto. Gíralo, acércalo, páralo, míralo despacio o repítelo.
+- Dice de dónde viene un gesto, cuánto dura y qué necesita. Desde ahí marcas favoritos y lo pones en cualquier rueda.
+
+### Corregido
+
+- En la versión anterior los botones del editor de ruedas no respondían al ratón: solo funcionaban arrastrar y Escape. Ahora responden.
+
+### Para quien hace mods
+
+- Los gestos son registros en `data/` y una animación en `animations/`. El modelo del personaje se abre en Blender con sus huesos, y `utmark-mod validate` dice qué hueso, en qué segundo y por cuánto no encaja.
+
+### Qué probar
+
+- Instala Gestos vikingos, míralos en el visor y usa unos cuantos con alguien. ¿Quedan naturales al lado de los del juego?
+- Abre el editor de ruedas y úsalo con el ratón. ¿Responde cada botón?
+
+### Límites de esta prueba
+
+- Las animaciones tienen que estar hechas sobre el esqueleto del personaje. Las de otro se rechazan, no se adaptan.
+- El visor no enseña el objeto en la mano ni reproduce el sonido.
+- Comprobado con pruebas y con capturas en un Mac, en inglés y en castellano. Faltan dos jugadores viendo cada uno los gestos del otro, un mando y Windows en su propio sistema.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 123, nuevo en esta versión: todos los de una partida necesitan la Alpha 36. La Alpha 35 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark Launcher 1.12.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.12.0)
 
 **launcher-v1.12.0** · stable · compilación 3906 · `f085390ad`

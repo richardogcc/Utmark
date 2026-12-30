@@ -4,6 +4,70 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.13.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0)
+
+**launcher-v1.13.0** · stable · build 3916 · `1cf660062`
+
+30 December 2026 · Utmark Launcher 1.13.0
+
+### Mods with gestures
+
+- Installs mods that bring animations, such as Viking Gestures, and says on their page what they do.
+- Such a mod is marked "Not for this version" with a game older than 0.2.0-alpha.36, which could not load it. Update the game first, then the mod.
+
+### Limits
+
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
+## [Utmark 0.2.0-alpha.36](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.36)
+
+**game-v0.2.0-alpha.36** · alpha · build 3916 · `1cf660062`
+
+30 December 2026 · Utmark 0.2.0-alpha.36
+
+### Gestures from mods
+
+- Mods can now bring gestures with animations of their own. They appear by themselves on the wheel of gestures (K). The first, [Viking Gestures](https://github.com/richardogcc/Utmark-Mods/blob/main/mods/viking_gestures/README.md), has twelve: bow, fist to the chest, farewell, raising the horn, cheering, applause, a fireside jig, a challenge, surrender, kneeling, praying and meditating.
+- Whoever plays with you without the mod sees one of the game's gestures that is like it. Nobody has to install anything.
+- A gesture is only seen. It changes no speed, damage, stamina or time of the game, and an animation that would pull the body out of place is refused.
+
+### The gesture viewer
+
+- In Settings, Interface, "Gesture viewer": your own character, in what you wear, making any gesture. Turn it, bring it nearer, pause it, slow it down or repeat it.
+- It says where a gesture comes from, how long it lasts and what it needs. Mark favourites and put it on any wheel from there.
+
+### Fixed
+
+- In the previous version the buttons of the wheels' editor did not answer to the mouse: only dragging and Escape worked. They do now.
+
+### For mod makers
+
+- Gestures are records in `data/` and an animation in `animations/`. The player's model opens in Blender with its bones, and `utmark-mod validate` says which bone, at which second and by how much, does not fit.
+
+### What to try
+
+- Install Viking Gestures, look at them in the viewer and use a few with somebody. Do they look natural beside the game's own?
+- Open the wheels' editor and use it with the mouse. Does every button answer?
+
+### Limits of this test
+
+- Animations have to be made on the player's skeleton. Those of another one are refused, not adapted.
+- The viewer shows neither the object in the hand nor the sound.
+- Checked with tests and captures on one Mac, in English and Spanish. Two players seeing each other's gestures, a gamepad, and Windows on its own system are still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 123, new in this version: everyone in a game needs Alpha 36. Alpha 35 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark Launcher 1.12.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.12.0)
 
 **launcher-v1.12.0** · stable · build 3906 · `f085390ad`

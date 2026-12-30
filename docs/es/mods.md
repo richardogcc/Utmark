@@ -34,6 +34,9 @@ Launcher y elígelo en el juego: **Ajustes → Interfaz → Tema de la interfaz*
 
 **Editar las ruedas**, también ahí, hace ruedas radiales con las acciones que más usas. Los mods pueden traer ruedas desde Utmark 0.2.0-alpha.35.
 
+**Visor de gestos** enseña a tu personaje haciendo cualquier gesto. Los mods pueden traer gestos desde Utmark 0.2.0-alpha.36, con el Launcher 1.13.0:
+**Gestos vikingos** añade doce. Quien juegue contigo sin el mod ve uno del juego que se le parece.
+
 <img src="../../assets/screenshots/interface/editor-es.webp" width="100%" alt="El editor de la interfaz con el tema Interfaz rúnica">
 
 Más: [tu interfaz](https://utmark-wiki.vercel.app/es/jugadores/interfaz/).

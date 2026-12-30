@@ -34,6 +34,9 @@ Launcher, then choose it in the game: **Settings → Interface → Interface the
 
 **Edit the wheels**, there too, makes radial wheels with the actions you use most. Mods can bring wheels from Utmark 0.2.0-alpha.35.
 
+**Gesture viewer** shows your own character making any gesture. Mods can bring gestures from Utmark 0.2.0-alpha.36, with Launcher 1.13.0:
+**Viking Gestures** adds twelve. Whoever plays with you without the mod sees one of the game's that is like it.
+
 <img src="../../assets/screenshots/interface/editor-en.webp" width="100%" alt="The interface editor with the Runic Interface theme">
 
 More: [your interface](https://utmark-wiki.vercel.app/en/players/interface/).
