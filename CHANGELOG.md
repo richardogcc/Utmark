@@ -4,6 +4,40 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.40](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.40)
+
+**game-v0.2.0-alpha.40** · alpha · build 3949 · `5547a394e`
+
+30 December 2026 · Utmark 0.2.0-alpha.40
+
+### Gestures
+
+- The gesture viewer shows what a gesture holds in the hand, such as the horn, the bread or the lyre, and plays its sound.
+
+### For those who make mods
+
+- `utmark-mod create --template` begins an interface theme, a HUD gauge, a calendar, a radial wheel or a pack of gestures that already works.
+- `utmark-mod ui`, `gestures` and `radial` list the parts, values and gestures the game offers and check each part by itself. `schema` also writes the schemas of themes and wheels.
+- `validate` and `inspect` say what a mod holds: theme, HUD, screens, calendar, icons, wheels, gestures, animations, sounds, things of the world or a script.
+- A script on the player's machine can read the theme, the HUD and the open screen, ask for a gesture as the player's wheel does, offer a gesture for two and keep radial wheels of its own. Each is behind a permission the player sees and allows. Script API 1.0.0-rc.7.
+
+### What to try
+
+- Open the gesture viewer and look at the horn, the bread and the lyre. Is the thing in the hand, and does the sound come at the right moment?
+- With Launcher 1.14.0, choose an interface theme on its page in the Launcher and start the game. Does the game wear it?
+
+### Limits of this test
+
+- Checked on one Mac with focused tests and short runs of the game. A gesture for two asked by a script, a wheel of a script inside the wheel editor, the gamepad and two machines were not checked.
+- A game started from the Launcher after choosing a theme there was not checked by hand: the file the game reads was.
+- Worlds made by Alpha 39, with the game alone, with each official mod and with all of them, were opened, saved and opened again. No player's own world was opened for this. Windows on its own system is still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 124, as in Alphas 37, 38 and 39: they can play together with this one. Alpha 36 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.7.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark Launcher 1.14.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0)
 
 **launcher-v1.14.0** · stable · build 3949 · `5547a394e`

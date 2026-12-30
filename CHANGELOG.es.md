@@ -4,6 +4,40 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.40](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.40)
+
+**game-v0.2.0-alpha.40** · alpha · compilación 3949 · `5547a394e`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.40
+
+### Gestos
+
+- El visor de gestos muestra lo que un gesto lleva en la mano, como el cuerno, el pan o la lira, y reproduce su sonido.
+
+### Para quien hace mods
+
+- `utmark-mod create --template` empieza un tema de interfaz, un indicador del HUD, un calendario, una rueda radial o un pack de gestos que ya funciona.
+- `utmark-mod ui`, `gestures` y `radial` enumeran las piezas, los valores y los gestos que ofrece el juego y comprueban cada parte por separado. `schema` escribe también los esquemas de temas y ruedas.
+- `validate` e `inspect` dicen qué contiene un mod: tema, HUD, pantallas, calendario, iconos, ruedas, gestos, animaciones, sonidos, cosas del mundo o un script.
+- Un script en la máquina del jugador puede leer el tema, el HUD y la pantalla abierta, pedir un gesto como lo hace la rueda del jugador, proponer un gesto para dos y tener ruedas radiales propias. Cada cosa va tras un permiso que el jugador ve y concede. API de scripts 1.0.0-rc.7.
+
+### Qué probar
+
+- Abre el visor de gestos y mira el cuerno, el pan y la lira. ¿Está el objeto en la mano y suena en el momento justo?
+- Con el Launcher 1.14.0, elige un tema de interfaz en su ficha del Launcher e inicia el juego. ¿Lo lleva puesto el juego?
+
+### Límites de esta prueba
+
+- Comprobado en un Mac con pruebas dirigidas y ejecuciones cortas del juego. No se han comprobado un gesto para dos pedido por un script, la rueda de un script dentro del editor de ruedas, el mando ni dos máquinas.
+- No se ha comprobado a mano un juego iniciado desde el Launcher tras elegir allí un tema: sí el archivo que lee el juego.
+- Se abrieron, guardaron y volvieron a abrir mundos creados por la Alpha 39, con el juego solo, con cada mod oficial y con todos. No se abrió el mundo propio de ningún jugador para esto. Windows en su propio sistema sigue pendiente.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 124, como en las Alphas 37, 38 y 39: pueden jugar juntas con esta. La Alpha 36 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark Launcher 1.14.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0)
 
 **launcher-v1.14.0** · stable · compilación 3949 · `5547a394e`
