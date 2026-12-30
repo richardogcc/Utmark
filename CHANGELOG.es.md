@@ -4,6 +4,55 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.37](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.37)
+
+**game-v0.2.0-alpha.37** · alpha · compilación 3925 · `77e807f6f`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.37
+
+### Aldeas que se ven
+
+- Los árboles de una aldea guardan ahora distancia con casas, talleres, pozos, hogueras, huertos, puertas y caminos. Cuánta depende del tamaño del edificio y del árbol: de su copa y de lo bajas que empiezan sus ramas.
+- Los abetos, cuyas ramas llegan al suelo, quedan fuera del centro habitado. Cerca de las casas quedan abedules y pinos de copa alta, y puede quedar un árbol en pie en el patio.
+- El bosque de fuera sigue igual de espeso. Lejos de una aldea no cambia nada.
+- Tus mundos lo reciben solos la primera vez que los abres. No hace falta un mundo nuevo, nada de lo construido se mueve y no queda madera tirada.
+- Una aldea que crece despeja el terreno de su edificio nuevo, y un árbol talado no vuelve a crecer atravesando una casa o un camino.
+
+### Tala
+
+- Un tocón es solo madera. Un abeto talado dejaba un anillo de ramas verdes alrededor del tocón.
+- Las hojas que suelta un árbol al caer tienen el tamaño de hojas de verdad. De cerca eran tablas verdes planas.
+
+### Árboles
+
+- Los troncos de abedul ya no se ven negros y planos de cerca, a la sombra o al anochecer. La corteza oscura de su pie enseña sus grietas, y el lado en sombra de cualquier tronco recibe luz del suelo soleado.
+
+### Gestos para dos
+
+- Dos jugadores pueden hacer un gesto juntos: estrecharse los antebrazos y brindar con el cuerno. Uno invita desde la rueda de gestos (K) y el otro acepta con `]` o rechaza con `[`. A nadie se le puede obligar, a nadie se le mueve, y un ajuste desactiva las invitaciones.
+
+### Para quien hace mods
+
+- Una especie de árbol puede decir cómo se porta en una aldea: `canopy_radius_mm`, `canopy_start_mm`, `building_clearance_mm`, `path_clearance_mm`, `village_core` y `village_keep_milli`. Todos son opcionales, y a una especie sin ellos se la trata por su altura.
+
+### Qué probar
+
+- Abre un mundo que ya tenías y pasea por su aldea. ¿Están despejados las puertas, los caminos y el patio, sin que quede pelada?
+- Tala un abeto y un abedul y mira el tocón de cerca y de lejos.
+- Mira los abedules al atardecer.
+
+### Límites de esta prueba
+
+- Comprobado con pruebas y capturas en tres aldeas de una isla y en un mundo guardado con la versión anterior, en un Mac. Otras islas pueden pedir otras distancias: dinos dónde sigue estorbando un árbol.
+- Los árboles plantados por jugadores no existen todavía en el juego, así que no se puede quitar nada tuyo.
+- Los gestos para dos se comprobaron con dos ventanas del juego en un Mac, no entre dos máquinas reales. Faltan Windows en su propio sistema y el mando.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 124, nuevo en esta versión: todos los de una partida necesitan la Alpha 37. La Alpha 36 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark Launcher 1.13.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0)
 
 **launcher-v1.13.0** · stable · compilación 3916 · `1cf660062`

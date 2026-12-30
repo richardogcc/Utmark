@@ -4,6 +4,55 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.37](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.37)
+
+**game-v0.2.0-alpha.37** · alpha · build 3925 · `77e807f6f`
+
+30 December 2026 · Utmark 0.2.0-alpha.37
+
+### Villages you can see
+
+- The trees of a village now keep their distance from houses, workshops, wells, fires, plots, doors and paths. How far depends on the building's size and on the tree: its crown and how low its branches begin.
+- Spruces, whose boughs reach the ground, stay out of the lived-in middle. Birches and pines with a high crown are the ones that remain near the houses, and one tree may be left standing in the yard.
+- The forest outside is as thick as before. Nothing changes away from a village.
+- Your worlds get this by themselves the first time you open them. No new world is needed, nothing that is built moves, and no wood is left lying.
+- A village that grows clears the ground of its new building, and a felled tree does not grow back through a house or a path.
+
+### Felling
+
+- A stump is wood only. A felled spruce used to leave a ring of green boughs round its stump.
+- The leaves a falling tree sheds are the size of real leaves. Close to the eye they were flat green boards.
+
+### Trees
+
+- Birch trunks are no longer flat black from near, in shade or at dusk. The dark bark at their foot shows its cracks, and the shaded side of any trunk gets light from the sunlit ground.
+
+### Gestures for two
+
+- Two players can make a gesture together: clasping forearms and a toast with the horn. One invites from the wheel of gestures (K), the other accepts with `]` or refuses with `[`. Nobody can be forced, nobody is moved, and a setting turns invitations off.
+
+### For mod makers
+
+- A tree species can say how it behaves in a village: `canopy_radius_mm`, `canopy_start_mm`, `building_clearance_mm`, `path_clearance_mm`, `village_core` and `village_keep_milli`. All are optional, and a species without them is treated by its height.
+
+### What to try
+
+- Open a world you already had and walk through its village. Are doors, paths and the yard clear, without it looking bare?
+- Fell a spruce and a birch and look at the stump from near and far.
+- Look at birches in the evening.
+
+### Limits of this test
+
+- Checked with tests and captures in three villages of one island and one saved world of the previous version, on one Mac. Other islands may need other distances: tell us where a tree is still in the way.
+- Trees that players plant do not exist in the game yet, so nothing of yours can be removed.
+- Gestures for two were checked with two game windows on one Mac, not between two real machines. Windows on its own system and a gamepad are still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 124, new in this version: everyone in a game needs Alpha 37. Alpha 36 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark Launcher 1.13.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0)
 
 **launcher-v1.13.0** · stable · build 3916 · `1cf660062`
