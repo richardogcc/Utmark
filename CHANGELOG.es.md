@@ -4,6 +4,39 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.38](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.38)
+
+**game-v0.2.0-alpha.38** · alpha · compilación 3929 · `d60de5db1`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.38
+
+### Los mundos con mods vuelven a abrirse
+
+- La Alpha 37 se negaba a abrir cualquier mundo guardado con algún mod, también con uno que solo cambia el aspecto. El mensaje era «world data pack load order or content fingerprints differ». Esta versión lo corrige.
+- No se perdió nada. El juego dejó esos mundos exactamente como estaban guardados. Ahora se abren tal cual, con sus mods, desde el menú Mundos. No hace falta crear un mundo nuevo, reinstalar el juego ni quitar ningún mod.
+- La causa: la Alpha 37 dio propiedades nuevas a los árboles del propio juego, y un mundo con mods tomaba ese cambio del juego por un cambio en uno de sus mods.
+- Un mundo sigue sin abrirse cuando falta un mod que cambia el juego, está en otra versión o contiene otros datos que cuando guardaste. El mensaje ahora nombra ese mod y dice qué puedes hacer: instalar la versión que pide el mundo o abrirlo con la versión del juego que lo guardó.
+
+### Si lo intentaste con la Alpha 37
+
+- Cada intento dejó junto al guardado una copia, llamada `world.utdb.content-` y la fecha. Son copias completas de tu mundo tal como estaba. Conserva una si quieres y borra las demás cuando tu mundo abra bien: ocupan espacio.
+
+### Qué probar
+
+- Abre el mundo que la Alpha 37 rechazaba. ¿Está todo donde lo dejaste: personaje, bolsa, construcciones, cofres, animales, el diario?
+- Guarda, sal y vuelve a abrirlo.
+
+### Límites de esta prueba
+
+- Comprobado con mundos creados para ello por las Alphas 34, 35, 36 y 37 publicadas: con el juego solo, con cada uno de los nueve mods oficiales y con todos, abiertos, guardados y abiertos otra vez, en un Mac. Un mundo creado por la Alpha 36 con cinco mods conservó sin cambios todo lo guardado salvo los árboles que una aldea despeja desde la Alpha 37.
+- No se abrió el mundo propio de ningún jugador para esto. Windows en su propio sistema sigue pendiente.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 124, como en la Alpha 37. La Alpha 36 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark 0.2.0-alpha.37](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.37)
 
 **game-v0.2.0-alpha.37** · alpha · compilación 3925 · `77e807f6f`

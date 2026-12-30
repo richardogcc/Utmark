@@ -4,6 +4,39 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.38](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.38)
+
+**game-v0.2.0-alpha.38** · alpha · build 3929 · `d60de5db1`
+
+30 December 2026 · Utmark 0.2.0-alpha.38
+
+### Worlds with mods open again
+
+- Alpha 37 refused to open any world that had been saved with a mod, also a mod that only changes how things look. The message was "world data pack load order or content fingerprints differ". This version fixes it.
+- Nothing was lost. The game left those worlds exactly as they were saved. They open now as they are, with their mods, from the Worlds menu. You do not need a new world, to reinstall the game or to take any mod away.
+- The cause: Alpha 37 gave the game's own trees new properties, and a world with mods took that change of the game for a change in one of its mods.
+- A world still refuses to open when a mod that changes the game is missing, is another version or holds other data than when you saved. The message now names that mod and says what you can do: install the version the world asks for, or open it with the game version that saved it.
+
+### If you tried with Alpha 37
+
+- Each attempt left a copy of the save beside it, named `world.utdb.content-` and the date. They are complete copies of your world as it was. Keep one if you like and delete the others when your world opens well: they take space.
+
+### What to try
+
+- Open the world that Alpha 37 refused. Is everything where you left it: character, bag, buildings, chests, animals, the journal?
+- Save, leave and open it again.
+
+### Limits of this test
+
+- Checked with worlds made for the purpose by the published Alphas 34, 35, 36 and 37: with the game alone, with each of the nine official mods and with all of them, opened, saved and opened again, on one Mac. A world made by Alpha 36 with five mods kept every saved part unchanged except the trees a village clears since Alpha 37.
+- No player's own world was opened for this. Windows on its own system is still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 124, as in Alpha 37. Alpha 36 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark 0.2.0-alpha.37](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.37)
 
 **game-v0.2.0-alpha.37** · alpha · build 3925 · `77e807f6f`
