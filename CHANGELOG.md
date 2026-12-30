@@ -4,6 +4,38 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.14.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0)
+
+**launcher-v1.14.0** · stable · build 3949 · `5547a394e`
+
+30 December 2026 · Utmark Launcher 1.14.0
+
+### Find mods by what they bring
+
+- The filters of the mods page have a new row, "It brings": interface, themes, HUD, menus and screens, calendars, icons, gestures, animations, radial wheels and sounds. A second row says who sees a mod: only you, others too, or everybody needs it.
+- The page of a mod says what it brings and who sees it before you install it.
+- These need the mods catalogue published with this Launcher. With an older catalogue the Launcher works as before.
+
+### Choose the game's theme
+
+- The page of an installed interface theme has "Use as the game's theme" and "Go back to the game's own look". The game takes it the next time it starts.
+- "Restore the interface's defaults" puts the game's interface back as it came, after asking. Your interface as it was is kept in a file beside it.
+
+### Mods with scripts
+
+- The Launcher explains five new things a script can ask to do with game 0.2.0-alpha.40: see your interface, see and use your radial wheels, see your gestures, make your character gesture, and offer a gesture for two.
+
+### Limits
+
+- Tested on one Mac with an M4 chip. Windows is cross-compiled without Authenticode and has not been run on Windows.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed: that is updated apart, from its own channel.
+
 ## [Utmark 0.2.0-alpha.39](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.39)
 
 **game-v0.2.0-alpha.39** · alpha · build 3936 · `0a2577a79`

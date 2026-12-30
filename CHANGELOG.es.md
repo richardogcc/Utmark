@@ -4,6 +4,38 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.14.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0)
+
+**launcher-v1.14.0** · stable · compilación 3949 · `5547a394e`
+
+30 de diciembre de 2026 · Utmark Launcher 1.14.0
+
+### Busca mods por lo que traen
+
+- Los filtros de la página de mods tienen una fila nueva, «Trae»: interfaz, temas, HUD, menús y pantallas, calendarios, iconos, gestos, animaciones, ruedas radiales y sonidos. Otra fila dice quién ve un mod: solo tú, también los demás, o lo necesitan todos.
+- La ficha de un mod dice qué trae y quién lo ve antes de instalarlo.
+- Para esto hace falta el catálogo de mods publicado con este Launcher. Con un catálogo anterior el Launcher funciona como antes.
+
+### Elige el tema del juego
+
+- La ficha de un tema de interfaz instalado tiene «Usar como tema del juego» y «Volver al aspecto propio del juego». El juego lo toma la próxima vez que se inicia.
+- «Restaurar la interfaz por defecto» deja la interfaz del juego como venía, después de preguntar. Tu interfaz tal como estaba se guarda en un archivo al lado.
+
+### Mods con scripts
+
+- El Launcher explica cinco cosas nuevas que un script puede pedir con el juego 0.2.0-alpha.40: ver tu interfaz, ver y usar tus ruedas radiales, ver tus gestos, hacer que tu personaje gesticule y proponer un gesto para dos.
+
+### Límites
+
+- Probado en un Mac con chip M4. Windows se ha compilado de forma cruzada, sin Authenticode, y no se ha ejecutado en Windows.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado: se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.39](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.39)
 
 **game-v0.2.0-alpha.39** · alpha · compilación 3936 · `0a2577a79`
