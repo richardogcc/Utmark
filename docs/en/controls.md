@@ -91,5 +91,6 @@ Saved bindings take priority. Check Settings → Controls if J still opens Progr
 |---|---|
 | **F** | Photo mode, with a free camera |
 | **F12** | Take a picture |
+| **Ctrl + Shift + U** | Show the game's own interface, and yours again |
 | **F1** | Help |
 | **Esc** | Free the mouse, close or pause |

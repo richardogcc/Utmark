@@ -22,6 +22,19 @@ them without leaving the Launcher. You need Utmark 0.2.0-alpha.27 or later, in t
 4. Decide whether to allow its script. Without it the mod is installed but does not act. You can change this later on its page.
 5. Press **Play** and start a new world. Worlds you already have stay as they are.
 
+## Interface themes
+
+A theme changes how the interface looks while you play, only on your screen and without a new world. Turn it on in the
+Launcher, then choose it in the game: **Settings → Interface → Interface theme**. There are five official ones. They need
+Launcher 1.10.0 and Utmark 0.2.0-alpha.33.
+
+**Customise the interface**, on the same page, lets you move, resize, recolour or hide each part, with or without a theme.
+**Ctrl + Shift + U** shows the game's own interface at any time.
+
+<img src="../../assets/screenshots/interface/editor-en.webp" width="100%" alt="The interface editor with the Runic Interface theme">
+
+More: [your interface](https://utmark-wiki.vercel.app/en/players/interface/).
+
 ## Updating, turning off and removing
 
 - **Mods → Updates** lists what is new and what changes. Updating by itself is off until you turn it on. It never covers

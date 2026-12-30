@@ -22,6 +22,19 @@ instalas y actualizas sin salir del Launcher. Necesitas Utmark 0.2.0-alpha.27 o 
 4. Decide si permites su script. Sin él, el mod se instala pero no actúa. Puedes cambiarlo después en su ficha.
 5. Pulsa **Jugar** y empieza un mundo nuevo. Los que ya tienes se quedan como están.
 
+## Temas de interfaz
+
+Un tema cambia el aspecto de la interfaz mientras juegas, solo en tu pantalla y sin empezar un mundo nuevo. Actívalo en el
+Launcher y elígelo en el juego: **Ajustes → Interfaz → Tema de la interfaz**. Hay cinco oficiales. Necesitan el
+Launcher 1.10.0 y Utmark 0.2.0-alpha.33.
+
+**Personalizar interfaz**, en la misma página, te deja mover, agrandar, colorear u ocultar cada parte, con tema o sin él.
+**Ctrl + Mayús + U** muestra la interfaz original en cualquier momento.
+
+<img src="../../assets/screenshots/interface/editor-es.webp" width="100%" alt="El editor de la interfaz con el tema Interfaz rúnica">
+
+Más: [tu interfaz](https://utmark-wiki.vercel.app/es/jugadores/interfaz/).
+
 ## Actualizar, desactivar y quitar
 
 - **Mods → Actualizaciones** enseña lo nuevo y qué cambia. Que se actualicen solos está apagado hasta que lo enciendas, y

@@ -91,5 +91,6 @@ Las asignaciones guardadas tienen prioridad. Revisa Ajustes → Controles si J a
 |---|---|
 | **F** | Modo foto, con cámara libre |
 | **F12** | Hacer una foto |
+| **Ctrl + Mayús + U** | Mostrar la interfaz original, y otra vez la tuya |
 | **F1** | Ayuda |
 | **Esc** | Liberar el ratón, cerrar o pausar |

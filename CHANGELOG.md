@@ -4,6 +4,49 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.33](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.33)
+
+**game-v0.2.0-alpha.33** · alpha · build 3895 · `c914a616e`
+
+30 December 2026 · Utmark 0.2.0-alpha.33
+
+### Your interface, your way
+
+- "Customise the interface", in the pause menu and in Settings, Interface, opens an editor. Drag any part of the HUD, resize it by its corners, and change its shape, colours, letters, background and sign.
+- Any part can show only when it matters: when it is low, in a fight, while building. There is a grid, snapping, alignment, groups, locks, copying a look, and undo for everything.
+- The preview puts your interface in 20 made-up situations, such as badly hurt, freezing or at sea, and in other screens, sizes and languages. Your character and your world are not touched.
+- Profiles for exploring, fighting, building, cinematic play and accessibility, and your own, each with a key if you like. They can be exported, copied as text and shared.
+
+### Themes from mods
+
+- A mod can restyle the whole HUD: gauges as rings, arcs, bars, segments, runes or numbers, the hotbar, the places and the colours. Choose one in Settings, Interface, "Interface theme". It changes at once and only on your screen.
+- Five official themes come out as mods with this version: Runic Interface, Minimal, Immersive, Compact and Clear Sight. They need Launcher 1.10.0.
+- Themes are data that the game checks. They carry no code.
+
+### If something goes wrong
+
+- Ctrl + Shift + U shows the game's own interface at any time. "Restore the original interface" brings it back for good and keeps a copy of yours.
+- After a bad end the game starts with its own look. `--safe-ui` starts without themes and `--reset-ui` puts your choices aside, with a copy.
+
+### What to try
+
+- Move your health and the hotbar, close the game and open it again. Is everything where you left it?
+- Play an hour with a theme. Is there anything you could not read or could not find?
+- Try the editor on a small window and with large text.
+
+### Limits of this test
+
+- The HUD is customised. The bag, the map, the calendar and the other full screens still keep the game's look, and the gesture wheel is the same as before.
+- The editor was checked with tests, with scripted actions and with pictures on one Mac, in English and Spanish. It was not used by hand for long. The gamepad does not drive it.
+- On that Mac, standing still in one place, two themes and the game's own look took the same time for each frame within what can be measured. Other machines were not measured.
+- Windows on its own system and two real machines are still missing.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.10.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 122, the same as Alphas 28 to 32: they can play together with the same simulation packs. Alpha 27 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark Launcher 1.10.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.10.0)
 
 **launcher-v1.10.0** · stable · build 3894 · `9586a69f9`

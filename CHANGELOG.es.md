@@ -4,6 +4,49 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.33](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.33)
+
+**game-v0.2.0-alpha.33** · alpha · compilación 3895 · `c914a616e`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.33
+
+### Tu interfaz, a tu manera
+
+- «Personalizar interfaz», en el menú de pausa y en Ajustes, Interfaz, abre un editor. Arrastra cualquier parte de la interfaz, cambia su tamaño desde las esquinas y elige su forma, colores, letras, fondo e icono.
+- Cada parte puede aparecer solo cuando importa: si está baja, en combate, al construir. Hay cuadrícula, ajuste, alineación, grupos, bloqueos, copia de estilo y deshacer para todo.
+- La vista previa pone tu interfaz en 20 situaciones inventadas, como malherido, helado o en el mar, y en otras pantallas, tamaños e idiomas. No toca ni tu personaje ni tu mundo.
+- Perfiles de exploración, combate, construcción, cine y accesibilidad, además de los tuyos, cada uno con su tecla si quieres. Se pueden exportar, copiar como texto y compartir.
+
+### Temas que llegan como mods
+
+- Un mod puede cambiar toda la interfaz de juego: medidores en anillos, arcos, barras, trozos, runas o números, la barra rápida, los sitios y los colores. Elige uno en Ajustes, Interfaz, «Tema de la interfaz». Cambia al momento y solo en tu pantalla.
+- Con esta versión salen cinco temas oficiales como mods: Interfaz rúnica, Minimalista, Inmersiva, Compacta y Vista clara. Necesitan el Launcher 1.10.0.
+- Los temas son datos que el juego comprueba. No llevan código.
+
+### Si algo sale mal
+
+- Ctrl + Mayús + U muestra la interfaz original en cualquier momento. «Restaurar la interfaz original» la devuelve del todo y guarda una copia de la tuya.
+- Si el juego se cerró mal, arranca con su propio aspecto. `--safe-ui` arranca sin temas y `--reset-ui` aparta lo que elegiste, con una copia.
+
+### Qué probar
+
+- Mueve la salud y la barra rápida, cierra el juego y vuelve a abrirlo. ¿Está todo donde lo dejaste?
+- Juega una hora con un tema. ¿Hay algo que no pudieras leer o encontrar?
+- Prueba el editor en una ventana pequeña y con texto grande.
+
+### Límites de esta prueba
+
+- Se personaliza la interfaz de juego. La bolsa, el mapa, el calendario y las demás pantallas completas siguen con el aspecto del juego, y la rueda de gestos es la de antes.
+- El editor se comprobó con pruebas, con acciones de guion y con capturas en un Mac, en inglés y en castellano. No se ha usado a mano mucho tiempo. El mando no lo maneja.
+- En ese Mac, quieto en un mismo sitio, dos temas y la interfaz del juego tardaron lo mismo en cada fotograma, dentro de lo que se puede medir. No se ha medido en otras máquinas.
+- Siguen faltando Windows en su propio sistema y dos máquinas reales.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.10.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 122, el mismo que las Alphas 28 a 32: pueden jugar juntas con los mismos paquetes de simulación. La Alpha 27 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark Launcher 1.10.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.10.0)
 
 **launcher-v1.10.0** · stable · compilación 3894 · `9586a69f9`
