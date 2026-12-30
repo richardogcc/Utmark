@@ -4,6 +4,37 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.39](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.39)
+
+**game-v0.2.0-alpha.39** · alpha · compilación 3936 · `0a2577a79`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.39
+
+### Hierba y plantas pequeñas nuevas
+
+- Los prados, el suelo bajo ellos y las plantas pequeñas de bosques y brezales se han hecho de nuevo para el juego.
+- La hierba crece más tupida, en matas de varias alturas, con espigas y más flores entre ella. Debajo hay un césped musgoso en lugar de tierra desnuda.
+- Los helechos del bosque tienen frondas divididas. Los enebros tienen tallos leñosos, agujas y bayas azules. Las ortigas bajo los abedules cuestan menos de dibujar.
+- El brezo y el arándano crecen como cojines redondeados con más ramitas y color.
+- Tus mundos se abren como estaban: las mismas plantas siguen en los mismos sitios, solo cambia su aspecto.
+
+### Qué probar
+
+- Recorre un prado, un bosque de helechos, una ladera de enebros y un brezal, de día, al anochecer, con lluvia y en invierno. ¿Alguna planta parece pegada, flota sobre el suelo o parpadea?
+- ¿Va el juego tan fluido como antes entre hierba espesa y bajo los abedules?
+
+### Límites de esta prueba
+
+- Visto en capturas en un Mac: prado, helechos, enebro, brezal desde arriba, lluvia al anochecer e invierno. No se han mirado el brezo en flor, el arándano, una ortiga sola, las plantas junto a casas y caminos, la nieve asentada ni las plantas en movimiento.
+- El tiempo de dibujo se midió en seis lugares en ese Mac: cinco fueron algo más rápidos que en la Alpha 38 y un brezal fue más lento. Aún no se conoce la causa de ese caso.
+- Se abrieron, guardaron y volvieron a abrir mundos creados por la Alpha 38, con el juego solo, con cada uno de los nueve mods oficiales y con todos. No se abrió el mundo propio de ningún jugador para esto. Windows en su propio sistema sigue pendiente.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- Protocolo 124, como en las Alphas 37 y 38: pueden jugar juntas con esta. La Alpha 36 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.6.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark 0.2.0-alpha.38](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.38)
 
 **game-v0.2.0-alpha.38** · alpha · compilación 3929 · `d60de5db1`

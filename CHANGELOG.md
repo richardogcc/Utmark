@@ -4,6 +4,37 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.39](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.39)
+
+**game-v0.2.0-alpha.39** · alpha · build 3936 · `0a2577a79`
+
+30 December 2026 · Utmark 0.2.0-alpha.39
+
+### New grass and small plants
+
+- The meadows, the ground under them and the small plants of the woods and heaths have been made again for the game.
+- Grass grows fuller, in tussocks of several heights, with seed ears and more flowers among it. Under it lies a mossy turf instead of bare earth.
+- Wood ferns have divided fronds. Junipers have woody stems, needles and blue berries. Nettles under the birches are lighter to draw.
+- Heather and bilberry grow as rounded cushions with more twigs and colour.
+- Your worlds open as they were: the same plants stand in the same places, only how they look changes.
+
+### What to try
+
+- Walk a meadow, a fern wood, a juniper bank and a heath, by day, at dusk, in rain and in winter. Does any plant look pasted on, float above the ground or flicker?
+- Is the game as smooth as before in thick grass and under birches?
+
+### Limits of this test
+
+- Looked at in captures on one Mac: meadow, ferns, juniper, heath from above, rain at dusk and winter. Heather in bloom, bilberry, a nettle by itself, the plants round houses and paths, settled snow and the plants in motion were not looked at.
+- Drawing time was measured in six places on that Mac: five were a little faster than Alpha 38 and one heath was slower. The cause of that one is not known yet.
+- Worlds made by Alpha 38, with the game alone, with each of the nine official mods and with all of them, were opened, saved and opened again. No player's own world was opened for this. Windows on its own system is still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.13.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 124, as in Alphas 37 and 38: they can play together with this one. Alpha 36 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.6.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark 0.2.0-alpha.38](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.38)
 
 **game-v0.2.0-alpha.38** · alpha · build 3929 · `d60de5db1`
