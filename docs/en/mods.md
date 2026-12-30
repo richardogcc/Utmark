@@ -24,9 +24,10 @@ them without leaving the Launcher. You need Utmark 0.2.0-alpha.27 or later, in t
 
 ## Interface themes
 
-A theme changes how the interface looks while you play, only on your screen and without a new world. Turn it on in the
-Launcher, then choose it in the game: **Settings → Interface → Interface theme**. There are five official ones. They need
-Launcher 1.10.0 and Utmark 0.2.0-alpha.33.
+A theme changes how the interface looks while you play, and its menus and full screens, only on your screen and without a new world. Turn it on in the
+Launcher, then choose it in the game: **Settings → Interface → Interface theme**. There are five official ones, and
+**Nordic Calendar**, which draws the year in three other ways. Their present versions need Launcher 1.11.0 and Utmark
+0.2.0-alpha.34.
 
 **Customise the interface**, on the same page, lets you move, resize, recolour or hide each part, with or without a theme.
 **Ctrl + Shift + U** shows the game's own interface at any time.

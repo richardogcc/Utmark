@@ -25,8 +25,9 @@ instalas y actualizas sin salir del Launcher. Necesitas Utmark 0.2.0-alpha.27 o 
 ## Temas de interfaz
 
 Un tema cambia el aspecto de la interfaz mientras juegas, solo en tu pantalla y sin empezar un mundo nuevo. Actívalo en el
-Launcher y elígelo en el juego: **Ajustes → Interfaz → Tema de la interfaz**. Hay cinco oficiales. Necesitan el
-Launcher 1.10.0 y Utmark 0.2.0-alpha.33.
+Launcher y elígelo en el juego: **Ajustes → Interfaz → Tema de la interfaz**. Hay cinco oficiales, además de
+**Nordic Calendar**, que dibuja el año de otras tres maneras. Sus versiones actuales necesitan el Launcher 1.11.0 y Utmark
+0.2.0-alpha.34.
 
 **Personalizar interfaz**, en la misma página, te deja mover, agrandar, colorear u ocultar cada parte, con tema o sin él.
 **Ctrl + Mayús + U** muestra la interfaz original en cualquier momento.
