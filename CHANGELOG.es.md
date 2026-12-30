@@ -4,6 +4,41 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.41](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.41)
+
+**game-v0.2.0-alpha.41** · alpha · compilación 3962 · `a5ce821d9`
+
+30 de diciembre de 2026 · Utmark 0.2.0-alpha.41
+
+### Bayas y flores silvestres
+
+- Ahora crecen en el monte once plantas de bayas, cada una con su forma: arándano, arándano rojo, camarina negra, frambueso, zarza, mora de los pantanos, grosellero rojo, grosellero negro, fresa silvestre, rosal silvestre y serbal.
+- Florecen, muestran el fruto verde y después maduro. Al recogerlo, el fruto desaparece de la planta, que sigue en su sitio y vuelve a dar unos días después. Los enebros dan además bayas de enebro.
+- Cada fruto es comida con su nombre y una entrada en el diario la primera vez que lo recoges.
+- Treinta flores silvestres crecen en praderas, bosques, suelos húmedos, orillas y alturas: margaritas, ranúnculos, campanillas, amapolas, epilobios, dedaleras, tréboles, algodoneros, saxífragas y más. Apunta a una para leer su nombre. Florecen en su estación, cambian en otoño y se secan en invierno.
+- Tus mundos se abren como estaban. Las plantas nuevas aparecen entre lo que ya había; nada de lo que tenías se mueve.
+
+### Qué probar
+
+- Busca plantas de bayas en brezales, bosques y suelos húmedos. ¿Las distingues antes de leer el nombre? ¿Desaparece el fruto al recogerlo y vuelve al cabo de unos días?
+- Recorre una pradera en primavera, verano y otoño. ¿Las flores parecen parte de la hierba o pegadas encima? ¿Alguna planta flota, se hunde o salta al acercarte?
+- ¿El juego va tan fluido como antes?
+
+### Límites de esta prueba
+
+- Los frutos nuevos aún no tienen dibujo: el inventario muestra una letra en su lugar.
+- El enebro da bayas pero no las muestra en la mata.
+- Las recetas todavía no aceptan las bayas nuevas; se comen tal cual.
+- En una pradera corriente las flores son todavía pocas entre la hierba. Lo siguiente es trabajar dónde le gusta crecer a cada planta.
+- Visto en capturas en un Mac en las cuatro estaciones, y una baya recogida con el juego en marcha. No se ha mirado con dos jugadores a la vez, ni cómo cambian las plantas al caminar hacia ellas. La velocidad de dibujo se midió en una sola pradera (94 imágenes por segundo a 1920x1080), sin una medida anterior en el mismo punto con la que comparar.
+- Se abrieron, guardaron y volvieron a abrir mundos hechos con la Alpha 40, con el juego solo, con cada mod oficial y con todos. No se abrió el mundo de ningún jugador. Windows en su propio sistema sigue pendiente.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). El formato de guardado 18 y el generador de mundos 23 se mantienen: tus mundos de la Alpha 17 o posterior no necesitan actualización. Los de la Alpha 16 o anterior se actualizan desde el menú Mundos, que guarda una copia.
+- El protocolo 124 se mantiene, pero las plantas del juego han cambiado: para jugar juntos todos necesitan la Alpha 41. La Alpha 40 o anterior no puede entrar. Incluye servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba de dónde viene la descarga y lee la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Windows nativo y el juego entre máquinas reales están pendientes.
+
 ## [Utmark 0.2.0-alpha.40](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.40)
 
 **game-v0.2.0-alpha.40** · alpha · compilación 3949 · `5547a394e`

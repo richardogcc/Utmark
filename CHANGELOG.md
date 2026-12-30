@@ -4,6 +4,41 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.41](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.41)
+
+**game-v0.2.0-alpha.41** · alpha · build 3962 · `a5ce821d9`
+
+30 December 2026 · Utmark 0.2.0-alpha.41
+
+### Berries and wild flowers
+
+- Eleven berry plants now grow in the wild, each with a shape of its own: bilberry, lingonberry, crowberry, raspberry, bramble, cloudberry, red currant, black currant, wild strawberry, wild rose and rowan.
+- They flower, show green fruit and then ripe fruit. Pick it and the fruit is gone from the plant, which stays where it is and bears again some days later. Junipers also give juniper berries.
+- Each fruit is food with its own name and an entry in the journal the first time you pick it.
+- Thirty wild flowers stand in meadows, woods, wet ground, shores and heights: daisies, buttercups, harebells, poppies, fireweed, foxgloves, clovers, cottongrass, saxifrage and more. Aim at one to read its name. They flower in their season, turn in autumn and die back in winter.
+- Your worlds open as they were. The new plants appear between what was already there; nothing you had moves.
+
+### What to try
+
+- Look for berry plants on heaths, in woods and on wet ground. Can you tell them apart before reading the name? Does the fruit go when you pick it and come back after some days?
+- Walk a meadow in spring, summer and autumn. Do the flowers look part of the grass or pasted on? Does any plant float, sink or pop as you come near?
+- Is the game as smooth as before?
+
+### Limits of this test
+
+- The new fruits have no pictures yet: the inventory shows a letter in their place.
+- The juniper gives berries but does not show them on the bush.
+- Recipes do not take the new berries yet; they are eaten as they are.
+- In an ordinary meadow the flowers are still few among the grass. Where each plant likes to grow will be worked on next.
+- Seen in captures on one Mac in the four seasons, and one berry picked in a running game. Two players at once, and how plants change as you walk towards them, were not looked at. Drawing speed was measured in one meadow only (94 frames a second at 1920x1080), with nothing earlier at the same spot to compare with.
+- Worlds made by Alpha 40, with the game alone, with each official mod and with all of them, were opened, saved and opened again. No player's own world was opened for this. Windows on its own system is still to be checked.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Save format 18 and world generator 23 stay: your worlds from Alpha 17 or later need no update. Those from Alpha 16 or earlier are updated from the Worlds menu, which keeps a copy.
+- Protocol 124 stays, but the plants of the game have changed: to play together everyone needs Alpha 41. Alpha 40 or earlier cannot join. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.7.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check where the download comes from and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines are pending.
+
 ## [Utmark 0.2.0-alpha.40](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.40)
 
 **game-v0.2.0-alpha.40** · alpha · build 3949 · `5547a394e`
