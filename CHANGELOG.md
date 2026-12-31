@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.50](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.50)
+
+**game-v0.2.0-alpha.50** · alpha · build 4107 · `1adb79c43`
+
+31 December 2026 · Utmark 0.2.0-alpha.50
+
+### A flower in two shapes
+
+- Look for painted violet bells in a mod made with the new flower starter. Some stems carry two blooms, others three. The flowers change with the season. You need a mod that supplies the models to see them.
+- Approve models locally only for packages you trust. Without approval the game draws the procedural flower. You can still gather it. In co-op, each player chooses whether to display the models.
+
+### For creators
+
+- Start in an empty folder with `utmark-mod create wild_bells --template model-flower --game "$GAME"`. Set `GAME` to the content directory first. Run `utmark-mod flora validate wild_bells --game "$GAME"` to check triangle counts at three distances and the size of the meshes and colour image.
+- Export the two-bloom summer shape without opening a world using `utmark-mod flora preview wild_bells:sky_bell core:season.sumar 1 --mod wild_bells --game "$GAME" --out young.glb`. Use the Alpha 50 tools and client for these models. Set the licence and game requirements before sharing a mod.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Protocol 124 stays the same. Use the same game and mods on all machines and the server in co-op. The server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.9.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark Launcher 1.16.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0)
 
 **launcher-v1.16.0** · stable · build 4079 · `a8b3d1112`

@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.50](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.50)
+
+**game-v0.2.0-alpha.50** · alpha · compilación 4107 · `1adb79c43`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.50
+
+### Una flor con dos formas
+
+- Busca campanillas violetas en los mods creados con la nueva plantilla de flores. Unas plantas tienen dos flores y otras tres. La floración cambia con la estación. Para ver estos modelos necesitas un mod que los incluya.
+- Autoriza los modelos en tu equipo solo si confías en el paquete. Sin esa autorización verás la flor procedural y podrás seguir recogiéndola. En cooperativo, cada jugador decide si quiere ver los modelos.
+
+### Para creadores
+
+- En una carpeta vacía, asigna a `GAME` la ruta del directorio de contenido y ejecuta `utmark-mod create wild_bells --template model-flower --game "$GAME"`. Con `utmark-mod flora validate wild_bells --game "$GAME"` puedes comprobar los triángulos a tres distancias y el tamaño de las mallas y la imagen de color.
+- Exporta la variante de verano con dos flores sin abrir un mundo mediante `utmark-mod flora preview wild_bells:sky_bell core:season.sumar 1 --mod wild_bells --game "$GAME" --out young.glb`. Para estos modelos usa las herramientas y el cliente de la Alpha 50. Indica la licencia y los requisitos de versión antes de compartir un mod.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Para jugar en cooperativo, usa la misma versión y los mismos mods en el servidor y en todos los equipos. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.9.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark Launcher 1.16.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0)
 
 **launcher-v1.16.0** · stable · compilación 4079 · `a8b3d1112`
