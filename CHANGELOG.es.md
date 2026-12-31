@@ -4,6 +4,35 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.44](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.44)
+
+**game-v0.2.0-alpha.44** · alpha · compilación 4027 · `0081ba592`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.44
+
+### Cuando escampa
+
+- Busca bajo los helechos tras una mañana lluviosa. Algunos boletos y rebozuelos dan una segunda seta tras un periodo de lluvia en la zona. La nieve no cuenta. Los trabajadores que recolectan también se benefician.
+- Las piñas esparcidas por el suelo ya no ocultan la opción de recoger una seta que crece entre ellas.
+- Las hojas de un mismo arbusto cambian de color a ritmos distintos. En otoño caen más hojas de abedul donde el bosque es más denso.
+- El peso de la lluvia inclina las flores y la humedad oscurece las hojas. Al vadear un lago, las hojas de los nenúfares se apartan a tu paso.
+
+### Qué probar
+
+- Visita la misma orilla al principio del otoño y al día siguiente. Compara las hojas de cada tallo.
+- En la pradera, busca pétalos cerca de los polinizadores y semillas en el aire cuando el otoño sea seco.
+
+### Límites de esta prueba
+
+- Un chaparrón breve puede ser insuficiente. La seta extra depende del ejemplar y de la lluvia de las dos últimas horas de juego. Volver a la misma planta no cambia su probabilidad.
+- Llegar rápidamente a una orilla nueva todavía puede causar una pausa breve. Las partículas pequeñas apenas se distinguen a distancia.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Como cambia el contenido de las plantas, todos los participantes y el servidor necesitan la Alpha 44. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.43](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.43)
 
 **game-v0.2.0-alpha.43** · alpha · compilación 4016 · `e22d1bb71`

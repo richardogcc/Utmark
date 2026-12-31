@@ -35,7 +35,7 @@ Necesitas la **misma versión del juego** que el anfitrión y el mismo contenido
 El personaje está vinculado a la identidad de tu instalación. Usa `/nick Nombre` para cambiar el nombre.
 Elige **Nuevo personaje** solo si quieres empezar otro. Conserva tu clave de identidad en privado.
 
-La alpha.43 usa el protocolo 124 y el generador 23. El contenido de las plantas ha cambiado. Todos los jugadores y el servidor necesitan esta misma versión. Si el anfitrión usa mods, el juego enseña cuáles necesitas y qué podrán hacer sus scripts,
+La alpha.44 usa el protocolo 124 y el generador 23. El contenido de las plantas ha cambiado. Todos los jugadores y el servidor necesitan esta misma versión. Si el anfitrión usa mods, el juego enseña cuáles necesitas y qué podrán hacer sus scripts,
 y pregunta antes de descargar nada. Van a un perfil aparte, así que tu selección se queda como estaba. Más en la [guía de mods](mods.md).
 
 ### Servidor dedicado y red local
