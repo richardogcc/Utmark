@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.16.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1)
+
+**launcher-v1.16.1** · stable · build 4149 · `46c8c2e0c`
+
+31 December 2026 · Utmark Launcher 1.16.1
+
+### Checking marine mods before installation
+
+- When a mod adds or changes marine bodies, habitats or species, the installation prompt tells you it needs Alpha 51 or later.
+- In co-op, check that everyone has the same mod and game version before joining the world.
+
+### Limits
+
+- Tested on one M4 Mac. The Windows build is cross-compiled without Authenticode and awaits native testing.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed. The game updates separately through its own channel.
+
 ## [Utmark 0.2.0-alpha.50](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.50)
 
 **game-v0.2.0-alpha.50** · alpha · build 4107 · `1adb79c43`

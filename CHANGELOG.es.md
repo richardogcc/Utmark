@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.16.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1)
+
+**launcher-v1.16.1** · stable · compilación 4149 · `46c8c2e0c`
+
+31 de diciembre de 2026 · Utmark Launcher 1.16.1
+
+### Versión necesaria para los mods de fauna marina
+
+- Si un mod añade o modifica cuerpos, hábitats o especies marinas, al instalarlo verás que necesita la Alpha 51 o posterior.
+- Si juegas en cooperativo, comprueba que todos tenéis el mismo mod y la misma versión del juego antes de entrar al mundo.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.50](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.50)
 
 **game-v0.2.0-alpha.50** · alpha · compilación 4107 · `1adb79c43`
