@@ -4,6 +4,24 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.51](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.51)
+
+**game-v0.2.0-alpha.51** · alpha · build 4149 · `46c8c2e0c`
+
+31 December 2026 · Utmark 0.2.0-alpha.51
+
+### A breath on the open sea
+
+- Watch for a short puff above the waves, then look along the same course. You may see several fins, a calf beside its mother or an orca rising head first to look around. In clear water you can sometimes follow the white markings as the animal dives.
+- Keep rowing. A curious orca may swim alongside for a few seconds. Others pass beneath the keel or ignore you. Listen under water for calls and answers.
+- Try deep water with room to swim. Families use particular areas and can be absent, even on a long trip. This first release covers local patrols. Long migrations and coordinated hunts are still in development.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Co-op now uses protocol 126. Update the server and clients together and use the same mods on every machine. The server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.9.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark Launcher 1.16.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1)
 
 **launcher-v1.16.1** · stable · build 4149 · `46c8c2e0c`

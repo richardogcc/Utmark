@@ -26,7 +26,7 @@
 **Utmark Launcher 1.16.1** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
-**Official Launcher 1.16.1** · The game remains in [Alpha 0.2.0-alpha.50](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.50).
+**Official Launcher 1.16.1** · The game remains in [Alpha 0.2.0-alpha.51](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.51).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -125,6 +125,11 @@ Row a small færing along the shore or raise the sail of a karve and cross to an
 and line, set traps, or cut a hole in the ice when the lake freezes over. In winter you can cover ground on
 skis, on bone skates or pulling a sledge.
 
+A brief puff of mist can give away a family of orcas. Watch the water
+ahead of the first fin. A calf may surface alongside its mother.
+
+<img src="assets/screenshots/fishing/orca-breach.webp" alt="An orca breaking the surface in the open sea" width="100%">
+
 There are also places best approached with care. The barrows hold the dead and what was buried with them, and
 not all of them rest. You have spear, axe, sword, bow and shield, runes to carve, and four gods who may take
 notice of what you offer them. Eleven sagas give you direction if you want it.
@@ -166,14 +171,14 @@ Press **Esc** once to close the guide and return to play or Pause. **Backspace**
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
 | Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://utmark-wiki.vercel.app/en/creators/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
-| Public version | [0.2.0-alpha.50, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.50) |
+| Public version | [0.2.0-alpha.51, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.51) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.2.0-alpha.50 · Alpha**
+**Utmark 0.2.0-alpha.51 · Alpha**
 
 1. Get **Utmark Launcher**:
    [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.16.1/Utmark-Launcher-Windows-x64.exe) ·

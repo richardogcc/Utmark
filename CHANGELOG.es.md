@@ -4,6 +4,24 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.51](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.51)
+
+**game-v0.2.0-alpha.51** · alpha · compilación 4149 · `46c8c2e0c`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.51
+
+### Un soplo en alta mar
+
+- Busca un soplo breve entre las olas y sigue el rumbo de las aletas. Puede que veas una cría junto a su madre o una orca que asoma la cabeza para observar la superficie. En aguas claras, las manchas blancas se distinguen unos instantes durante la inmersión.
+- Sigue remando. Una orca curiosa puede acompañarte unos segundos. Otras pasan bajo la quilla o siguen su camino. Bajo el agua puedes oír cómo se llaman y se responden.
+- Prueba en aguas profundas con espacio para nadar. Las familias frecuentan determinadas zonas y es posible que no veas ninguna, incluso en una travesía larga. Esta primera entrega incluye recorridos locales. Las migraciones largas y la caza coordinada siguen en desarrollo.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El cooperativo usa ahora el protocolo 126. Actualiza a la vez el servidor y los clientes y usa los mismos mods en todos los equipos. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.9.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark Launcher 1.16.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1)
 
 **launcher-v1.16.1** · stable · compilación 4149 · `46c8c2e0c`
