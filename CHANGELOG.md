@@ -4,6 +4,34 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.46](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.46)
+
+**game-v0.2.0-alpha.46** · alpha · build 4046 · `82709a4cd`
+
+31 December 2026 · Utmark 0.2.0-alpha.46
+
+### From the wild to the garden
+
+- Look for seeds when gathering wild flax and runners when picking ripe wild strawberries. Plant them in a garden bed and keep the planting stock from each harvest for the next one.
+- Pick cultivated strawberries within 12 metres of a hive during the growing season for one extra berry. Several hives give the same bonus as one.
+- Hens and chicks short of grain at dawn can peck ripe wild strawberries or lingonberries. The plant grows fruit again.
+- Settlement gardens now grow flax for cloth and strawberries for food. Sell strawberries, dried berries, yarrow and blue pigment. Look for coastal strawberry requests in summer and inland yarrow requests in summer and autumn.
+
+### What to try
+
+- Take strawberries to a settlement short of food. Compare how many berries they ask for a piece of silver before and after the sale.
+- Mods can set diets with `browse` and crop rotation with `yard_crop`. A fix keeps the base pack loaded when a patch introduces an invalid reference on the edited record.
+
+### Limits of this test
+
+- Up to four hungry animals take turns looking for fruit each dawn. Keep grain near the pen. The expanded herbarium is still to come. Fast travel can cause a short pause.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Protocol 124 stays the same. The plant content has changed, so all players and the server need Alpha 46. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.7.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.45](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.45)
 
 **game-v0.2.0-alpha.45** · alpha · build 4037 · `5a55a47dd`

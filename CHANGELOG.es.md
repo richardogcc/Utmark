@@ -4,6 +4,34 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.46](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.46)
+
+**game-v0.2.0-alpha.46** · alpha · compilación 4046 · `82709a4cd`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.46
+
+### Del monte al huerto
+
+- Al recoger lino silvestre puedes encontrar semillas. Las fresas silvestres maduras pueden darte estolones. Planta ambos en un bancal y guarda lo que te devuelva cada cosecha para volver a sembrar.
+- Cosecha fresas cerca de una colmena durante la época de crecimiento. En un radio de 12 metros obtendrás una fresa más. Varias colmenas dan la misma bonificación que una.
+- Si les falta grano al amanecer, las gallinas y los pollitos pueden picotear fresas o arándanos rojos silvestres maduros. La planta volverá a dar fruto.
+- Los asentamientos cultivan lino para sus reservas de tejidos y fresas para la despensa. Compran fresas, bayas secas, milenrama y pigmento azul. Busca encargos de fresas en la costa en verano y de milenrama en el interior en verano y otoño.
+
+### Qué probar
+
+- Lleva fresas a un poblado con escasez de comida. Compara cuánto te piden por una pieza de plata antes y después de venderlas.
+- Los mods pueden configurar la dieta con `browse` y la rotación de cultivos con `yard_crop`. Se ha corregido un fallo que podía descartar el paquete base si un mod introducía una referencia inválida.
+
+### Límites de esta prueba
+
+- Hasta cuatro animales hambrientos por amanecer se turnan para buscar frutos. Sigue dejando grano cerca del corral. El herbario ampliado sigue pendiente. Los desplazamientos rápidos pueden provocar una pausa breve.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Como cambia el contenido de las plantas, todos los participantes y el servidor necesitan la Alpha 46. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.45](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.45)
 
 **game-v0.2.0-alpha.45** · alpha · compilación 4037 · `5a55a47dd`
