@@ -26,7 +26,7 @@
 **Utmark Launcher 1.14.0** installs the game, tells you what is new and keeps it up to date. Windows 10 or 11, 64-bit · macOS 26 or later, Apple silicon.
 <!-- /launcher -->
 
-**Official Launcher 1.14.0** · The game remains in [Alpha 0.2.0-alpha.42](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.42).
+**Official Launcher 1.14.0** · The game remains in [Alpha 0.2.0-alpha.43](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.43).
 Already installed? Open the Launcher and press **Update** if prompted. From 1.2.0 it updates automatically on startup. Choose **Alpha** in Settings to see the game.
 Keep a copy of your alpha.2 world before upgrading it to format 18.
 
@@ -166,14 +166,14 @@ Press **Esc** once to close the guide and return to play or Pause. **Backspace**
 | The world, seasons, survival, building, settlements, adventure and boats | Playable |
 | Playing with friends | Experimental, on macOS and Windows |
 | Mods | From the Launcher, with a signed catalogue: [guide](docs/en/mods.md) · [make one](https://utmark-wiki.vercel.app/en/creators/getting-started/) · [Utmark-Mods](https://github.com/richardogcc/Utmark-Mods) |
-| Public version | [0.2.0-alpha.42, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.42) |
+| Public version | [0.2.0-alpha.43, Alpha](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.43) |
 
 Expect rough edges, and changes. The [changelog](CHANGELOG.md) tells what there is and the [roadmap](ROADMAP.md)
 tells where it is going.
 
 ## Downloads
 
-**Utmark 0.2.0-alpha.42 · Alpha**
+**Utmark 0.2.0-alpha.43 · Alpha**
 
 1. Get **Utmark Launcher**:
    [for Windows](https://github.com/richardogcc/Utmark/releases/download/launcher-v1.14.0/Utmark-Launcher-Windows-x64.exe) ·

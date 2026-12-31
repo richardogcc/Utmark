@@ -4,6 +4,34 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.43](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.43)
+
+**game-v0.2.0-alpha.43** · alpha · compilación 4016 · `e22d1bb71`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.43
+
+### En las orillas
+
+- En verano, busca las flores blancas de los nenúfares donde el lago tiene poco fondo. Las hojas se vuelven ocres en otoño. El hielo y el agua en movimiento dejan la superficie libre.
+- Entre los carrizos y las espadañas verás libélulas. En la pradera, las abejas y los abejorros visitan las flores. Al anochecer salen las polillas.
+- Acércate a las conchas y a las algas varadas para ver pequeños cangrejos. Escucha el roce de las hojas y los tallos al caminar.
+
+### Qué probar
+
+- Vuelve a un lago en otra estación. Acércate al musgo junto a la grava y observa los brotes. Pasea entre los juncos y detente unos segundos.
+- Observa un claro de flores antes y después de una tormenta. En la playa, acércate despacio a un cangrejo y fíjate en cómo se aparta.
+
+### Límites de esta prueba
+
+- Los visitantes de las flores y los cangrejos son ambientales. Cada jugador puede verlos en sitios distintos. Los nenúfares no se recogen y no aparecen en charcas recién excavadas.
+- Al llegar rápidamente a otra orilla puede haber una pausa breve mientras se carga el terreno. Las comprobaciones visuales se han hecho en Mac.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Como cambia el contenido de las plantas, todos los participantes y el servidor necesitan la Alpha 43. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.42](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.42)
 
 **game-v0.2.0-alpha.42** · alpha · compilación 3998 · `f03f23ecd`

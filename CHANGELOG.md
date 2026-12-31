@@ -4,6 +4,34 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.43](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.43)
+
+**game-v0.2.0-alpha.43** · alpha · build 4016 · `e22d1bb71`
+
+31 December 2026 · Utmark 0.2.0-alpha.43
+
+### Along the banks
+
+- Look for white water lilies in the shallows in summer. Their leaves turn ochre in autumn. Ice and moving water keep the surface clear.
+- Watch for dragonflies among the reeds and cattails. Bees and bumblebees visit meadow flowers. At dusk, look for moths.
+- Walk up to the shells and washed-up seaweed to spot small crabs. Listen for leaves and stems brushing against you as you walk.
+
+### What to try
+
+- Visit the same lake in a different season. Look closely at the shoots of moss among the gravel. Walk through the reeds and stand still for a few seconds.
+- Watch a patch of flowers before and after a storm. On the beach, walk slowly towards a crab to see it move aside.
+
+### Limits of this test
+
+- Flower visitors and shore crabs are part of the scenery. Each player can see them in different places. Water lilies cannot be gathered and will not grow in newly dug ponds.
+- Arriving quickly at another shore may cause a brief hitch as the terrain loads. Visual checks were on Mac.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Protocol 124 stays the same. The plant content has changed, so all players and the server need Alpha 43. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.7.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.42](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.42)
 
 **game-v0.2.0-alpha.42** · alpha · build 3998 · `f03f23ecd`
