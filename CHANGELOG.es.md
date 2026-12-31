@@ -27,6 +27,28 @@ Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 - La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
 - Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
 
+## [Utmark 0.2.0-alpha.48](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.48)
+
+**game-v0.2.0-alpha.48** · alpha · compilación 4070 · `81c4592e9`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.48
+
+### Del prado al herbario
+
+- En las zonas de paso de los asentamientos verás menos matas altas alrededor de las plantas. Puedes seguir recogiendo las que encuentres.
+- En una partida individual con mods, pulsa **/** y escribe `/mod` para consultar las órdenes disponibles. Cada mod decide cuáles ofrece. Si tiene permiso para recolectar, puede recoger una de sus propias plantas a tu petición y a dos metros como máximo.
+
+### Para creadores
+
+- Prueba las cinco plantillas de flora con utmark-mod. Consulta hábitats y cosechas, comprueba cuándo hay flores y compara tres niveles de detalle en una vista previa GLB.
+- La API Lua 1.0.0-rc.8 permite consultar la guía de campo y los descubrimientos del herbario. La recogida pasa por las reglas del servidor. Una vista previa no reproduce el viento ni la iluminación del juego.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.15.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Para jugar en cooperativo, usa la misma versión y los mismos mods en el servidor y en todos los equipos. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.8.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.47](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.47)
 
 **game-v0.2.0-alpha.47** · alpha · compilación 4052 · `952a675a7`
