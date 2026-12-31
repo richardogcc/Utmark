@@ -4,6 +4,24 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.52](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.52)
+
+**game-v0.2.0-alpha.52** · alpha · build 4157 · `35f930b37`
+
+31 December 2026 · Utmark 0.2.0-alpha.52
+
+### Recognising an orca
+
+- Look at the curve of the dorsal fin and the pale patch behind it. If you see the same animal again, those markings will be familiar. Water runs down its sides as it leaps. Below the waves, the tail follows the curve of each turn.
+- Two orcas can draw close and swim at different depths before parting. If a family heads out to sea, keep watching along its course. Where the water gives them room, they can turn offshore and return.
+- A crewmate boarding during the voyage can share the sighting. Migrations between regions and coordinated hunts are still in development.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Co-op still uses protocol 126. Update the server and clients together and use the same mods on every machine. The server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.9.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.51](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.51)
 
 **game-v0.2.0-alpha.51** · alpha · build 4149 · `46c8c2e0c`
