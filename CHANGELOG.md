@@ -4,6 +4,35 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.45](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.45)
+
+**game-v0.2.0-alpha.45** · alpha · build 4037 · `5a55a47dd`
+
+31 December 2026 · Utmark 0.2.0-alpha.45
+
+### From meadow to table
+
+- Pick flowers when they bloom. Leaves remain on the plant and the flowers grow back. Take a sickle to wild flax for more fibre.
+- Grind blue flowers with resin to make pigment. Braid a crown or tie a bouquet, then drop it facing a trestle table. Pick it up again whenever you like. Use yarrow to make dressings.
+- Dry berries, make wild strawberry jam, preserve rowan berries and cook barley with mushrooms. Look for rose hip tea and more ways to make porridge and mead.
+- Hired gatherers prefer goods that suit your dedicated chests. They leave fly agarics and ember caps to you. Mods can set species preferences with `hand_priority`.
+
+### What to try
+
+- Pick daisies in summer and return to the patch. Cut plants keep their leaves. Digging up a picked plant no longer gives a second crop.
+- Watch the fruit trays on the drying rack and compare the colour in the pot as you try different recipes.
+
+### Limits of this test
+
+- The crown is a table ornament. You cannot equip it. Floral arrangements do not count as extra dishes at a meal.
+- Cultivation of these plants and the expanded herbarium are still to come. Fast travel to a new shore can still cause a short pause.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Protocol 124 stays the same. The plant content has changed, so all players and the server need Alpha 45. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.7.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.44](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.44)
 
 **game-v0.2.0-alpha.44** · alpha · build 4027 · `0081ba592`

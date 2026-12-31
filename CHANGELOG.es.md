@@ -4,6 +4,35 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.45](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.45)
+
+**game-v0.2.0-alpha.45** · alpha · compilación 4037 · `5a55a47dd`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.45
+
+### Del prado a la mesa
+
+- Recoge flores en su época. La planta conserva las hojas y vuelve a florecer. Con una hoz obtendrás más fibra del lino silvestre.
+- Muele flores azules con resina para hacer pigmento. Trenza una corona o ata un ramo y suéltalo delante de una mesa de caballetes. Puedes recogerlo de nuevo. La milenrama sirve para fabricar vendas.
+- Busca recetas para secar bayas, preparar mermelada de fresa silvestre, conservar serbas y cocer cebada con setas. También hay infusión de escaramujo y nuevas variantes de gachas e hidromiel.
+- Los jornaleros prefieren los productos que admiten tus arcones especializados. Dejan la amanita roja y la seta de ascua para el jugador. Los mods pueden asignar prioridades por especie con `hand_priority`.
+
+### Qué probar
+
+- Recoge margaritas en verano y vuelve al mismo lugar. Las matas cortadas mantienen sus hojas. Excavar después de recogerlas ya no duplica la cosecha.
+- Observa las bandejas de fruta en el secadero y el color del contenido del caldero al cambiar de receta.
+
+### Límites de esta prueba
+
+- La corona es un adorno de mesa. No se puede equipar. Las flores sirven de decoración y no suman platos al comer en compañía.
+- El cultivo de estas especies y la ampliación del herbario siguen pendientes. Los desplazamientos rápidos hasta una orilla nueva todavía pueden causar una pausa breve.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Como cambia el contenido de las plantas, todos los participantes y el servidor necesitan la Alpha 45. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.44](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.44)
 
 **game-v0.2.0-alpha.44** · alpha · compilación 4027 · `0081ba592`
