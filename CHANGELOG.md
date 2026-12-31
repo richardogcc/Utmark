@@ -49,6 +49,28 @@ What changes in Utmark, told for those who play it. The newest first.
 - The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
 - This Launcher does not change the game you have installed. The game updates separately through its own channel.
 
+## [Utmark 0.2.0-alpha.49](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.49)
+
+**game-v0.2.0-alpha.49** · alpha · build 4079 · `a8b3d1112`
+
+31 December 2026 · Utmark 0.2.0-alpha.49
+
+### Where to look
+
+- Open the herbarium after collecting thrift. Its entry now points to the coastal plains and outer islands. General ground cover no longer makes the high fells a favourite for almost every plant.
+- In the [player guide](https://utmark-wiki.vercel.app/en/players/plants/), combine season, bloom, harvest, habitat and region. Follow a mushroom to the trees it grows near. Local conditions can vary.
+
+### For creators
+
+- Use `utmark-mod flora habitats` for the journal's clues. Inspect a colony to spot missing hosts, conflicting site rules and high demand on a cell's plant budget.
+- With script API 1.0.0-rc.9 a server mod can listen for `flora.regrown` when one of its own plants grows back naturally. The notice identifies the species and keeps the location private.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Protocol 124 stays the same. Use the same game and mods on all machines and the server in co-op. The server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.9.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.48](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.48)
 
 **game-v0.2.0-alpha.48** · alpha · build 4070 · `81c4592e9`

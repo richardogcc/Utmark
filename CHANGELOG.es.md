@@ -49,6 +49,28 @@ Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 - La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
 - Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
 
+## [Utmark 0.2.0-alpha.49](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.49)
+
+**game-v0.2.0-alpha.49** · alpha · compilación 4079 · `a8b3d1112`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.49
+
+### Dónde buscar
+
+- Abre el herbario tras recoger una clavelina de mar. Su ficha sugiere las llanuras costeras y las islas exteriores. Los páramos altos ya no aparecen como destino preferido para casi todas las plantas.
+- En la [guía del jugador](https://utmark-wiki.vercel.app/es/jugadores/plantas/) puedes combinar estación, floración, cosecha, hábitat y región. Desde la ficha de una seta puedes consultar los árboles cerca de los que crece. Las condiciones varían según el terreno.
+
+### Para creadores
+
+- Consulta las pistas del herbario con `utmark-mod flora habitats`. Al inspeccionar una colonia puedes detectar si faltan plantas anfitrionas, si las reglas se contradicen o si podría agotar el espacio de la celda.
+- Con la API de scripts 1.0.0-rc.9, un mod de servidor puede escuchar `flora.regrown` cuando vuelve a crecer una planta propia de forma natural. El aviso indica la especie y mantiene en privado su ubicación.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Para jugar en cooperativo, usa la misma versión y los mismos mods en el servidor y en todos los equipos. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.9.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.48](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.48)
 
 **game-v0.2.0-alpha.48** · alpha · compilación 4070 · `81c4592e9`
