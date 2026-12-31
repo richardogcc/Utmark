@@ -4,6 +4,29 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.15.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.15.0)
+
+**launcher-v1.15.0** · stable · compilación 4070 · `81c4592e9`
+
+31 de diciembre de 2026 · Utmark Launcher 1.15.0
+
+### Antes de activar un mod
+
+- Si un mod combina plantas y scripts, la ficha y el aviso de instalación muestran la versión del juego que admite ambas partes.
+- El nuevo permiso de recolección permite al mod consultar y recoger sus propias plantas cercanas cuando se lo pidas. El juego debe ser compatible con la API de scripts 1.0.0-rc.8.
+- Las autorizaciones siguen ligadas al contenido exacto del script. Puedes consultar los permisos antes de decidir.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.47](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.47)
 
 **game-v0.2.0-alpha.47** · alpha · compilación 4052 · `952a675a7`
