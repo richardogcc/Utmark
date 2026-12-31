@@ -4,6 +4,32 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.47](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.47)
+
+**game-v0.2.0-alpha.47** · alpha · compilación 4052 · `952a675a7`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.47
+
+### El herbario
+
+- Mira de cerca una planta a tu alcance. La primera observación queda anotada en el diario en silencio. Recoge una muestra o tala el árbol para registrar la cosecha y pulsa **Estudiar ejemplar**. Las plantas ornamentales se pueden estudiar al verlas.
+- Compara la forma y el color de las hojas, consulta la floración y la cosecha y descubre usos en la cocina y el huerto. Once flores que puedes cortar y la ortiga tienen ahora su propia ficha de recolección.
+
+### Qué probar
+
+- Busca fresas silvestres en verano. Escribe *Fragaria vesca* en el diario, marca la ficha como favorita y comprueba qué animales se alimentan de ellas. Pulsa una estación o una región para ver otras plantas.
+- Quien cree mods puede asociar una ficha oculta de `journal_plants` a una especie y darle nombre científico. Consulta la guía del SDK.
+
+### Límites de esta prueba
+
+- El registro de recolección viaja con el personaje. Las observaciones, el estudio y los favoritos quedan en este equipo para cada mundo y personaje. Si ya recogiste alguna de las doce especies nuevas del diario, necesitas otra muestra. Los nenúfares flotantes y la decoración del fondo marino no se pueden seleccionar.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Como cambia el contenido de las plantas, todos los participantes y el servidor necesitan la Alpha 47. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.46](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.46)
 
 **game-v0.2.0-alpha.46** · alpha · compilación 4046 · `82709a4cd`
