@@ -4,6 +4,37 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.42](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.42)
+
+**game-v0.2.0-alpha.42** · alpha · build 3998 · `f03f23ecd`
+
+31 December 2026 · Utmark 0.2.0-alpha.42
+
+### On the forest floor
+
+- Look under conifers for cones and twigs and under birches for fallen leaves. Small mushrooms grow together by dead wood. Some birch trunks carry tiers of shelf fungi.
+- In Utmark, chanterelles and boletes go into mushroom broth. Ember caps restore health and fly agarics make you queasy. Read the journal after gathering them. These effects are fictional game mechanics. Never use Utmark to identify real mushrooms.
+- The thirty wild flowers now grow in patches too. Look for thistles, tall grass and dry grass in clearings. Shells, pebbles, wrack and weathered wood collect on beaches. Look for lichen, dwarf willow and moss campion high on the slopes.
+- Hired hands sent to gather now search plant colonies too. Clumps leave village paths and garden plots clear.
+
+### What to try
+
+- Visit the same wood in summer, autumn and winter. Compare the shade with a clearing. Pick a mushroom, save and come back to the spot.
+- Walk along a shore and then climb towards the snow. Does any group of plants change suddenly or hang in the air?
+
+### Limits of this test
+
+- Recent rain changes the appearance of some mushroom clusters. Habitat determines colony sites and the season affects when mushrooms appear.
+- Some steep slopes have visible joins between materials. Dense woods can run more slowly than a meadow.
+- Visual checks were on Mac. Network tests ran on one machine.
+- On Mac, 13 test worlds from Alpha 41 opened, saved and reopened with the game alone, each official mod and all of them together.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Protocol 124 stays the same. The plant content has changed, so all players and the server need Alpha 42. Server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.7.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.41](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.41)
 
 **game-v0.2.0-alpha.41** · alpha · build 3962 · `a5ce821d9`

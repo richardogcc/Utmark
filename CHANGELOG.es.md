@@ -4,6 +4,37 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.42](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.42)
+
+**game-v0.2.0-alpha.42** · alpha · compilación 3998 · `f03f23ecd`
+
+31 de diciembre de 2026 · Utmark 0.2.0-alpha.42
+
+### A ras del bosque
+
+- Busca piñas y ramitas bajo las coníferas y hojas caídas bajo los abedules. En la madera muerta crecen grupos de setas. En algunos abedules verás hongos de repisa a los lados del tronco.
+- En Utmark, los rebozuelos y los boletos sirven para el caldo de setas. La seta de ascua recupera salud y la amanita roja provoca malestar. Mira el diario al recogerlas. Son efectos ficticios del juego. Nunca utilices Utmark para identificar setas reales.
+- Las treinta flores silvestres también crecen en grupos. Entre los claros encontrarás cardos y hierbas altas y secas. En las playas se acumulan conchas, guijarros, algas y madera. Busca líquenes, sauces enanos y silene acaule en las alturas.
+- Los jornaleros que mandes a recolectar también buscan en las colonias de plantas. Los macizos dejan libres los caminos de los poblados y los huertos.
+
+### Qué probar
+
+- Vuelve al mismo bosque en verano, otoño e invierno. Fíjate en lo que crece a la sombra y en un claro. Prueba a recoger una seta, guardar y volver al lugar.
+- Acércate a una orilla y luego sube hacia la nieve. ¿Hay grupos de plantas que cambien de golpe o queden en el aire?
+
+### Límites de esta prueba
+
+- La lluvia reciente cambia el aspecto de algunos grupos de setas. El emplazamiento de la colonia depende del hábitat y su presencia sigue las estaciones.
+- En algunas pendientes se distingue la unión entre materiales. Los bosques densos pueden ir más despacio que una pradera.
+- Las comprobaciones visuales se han hecho en Mac. Las pruebas de red se han hecho en una sola máquina.
+- En el Mac se han abierto, guardado y vuelto a abrir 13 mundos de prueba de la Alpha 41, con el juego solo, con cada mod oficial y con todos juntos.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.14.0). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El protocolo sigue en 124. Como cambia el contenido de las plantas, todos los participantes y el servidor necesitan la Alpha 42. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.7.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.41](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.41)
 
 **game-v0.2.0-alpha.41** · alpha · compilación 3962 · `a5ce821d9`
