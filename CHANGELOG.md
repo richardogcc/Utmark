@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.16.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.0)
+
+**launcher-v1.16.0** · stable · build 4079 · `a8b3d1112`
+
+31 December 2026 · Utmark Launcher 1.16.0
+
+### Mods that follow regrowth
+
+- The Launcher recognises script API 1.0.0-rc.9 and shows the minimum game version for a mod using it. You need Alpha 49 or later to run these scripts.
+- Review permissions when installing a mod. You can leave its script off and decide later on the mod page.
+
+### Limits
+
+- Tested on one M4 Mac. The Windows build is cross-compiled without Authenticode and awaits native testing.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed. The game updates separately through its own channel.
+
 ## [Utmark Launcher 1.15.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.15.0)
 
 **launcher-v1.15.0** · stable · build 4070 · `81c4592e9`
