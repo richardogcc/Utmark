@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.56](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.56)
+
+**game-v0.2.0-alpha.56** · alpha · build 4336 · `0f2535f2e`
+
+1 January 2027 · Utmark 0.2.0-alpha.56
+
+### Field notes
+
+- In the herbarium, choose a season to find known plants in flower or ready to gather. Study a bolete and follow its entry to a pine you have already discovered.
+- When a flower grows over a fallen branch, aim at the flower to pick it or look down to take the branch.
+- Get close to a foxglove to see its bells. Look for curled mushroom rims and branching veins on water lilies.
+- In ruins, look for differences between stretches of stonework. In a village, grass grows back along the newcomers' house if both leave for lack of food.
+
+### Mods and co-op
+
+- Use `utmark-mod flora survey 1 93 81 --json` to compare a 16 m plot with and without a mod. The survey uses the seed and original terrain. It never opens a save.
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.55](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.55)
 
 **game-v0.2.0-alpha.55** · alpha · build 4324 · `7e76e43c5`

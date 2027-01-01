@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.56](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.56)
+
+**game-v0.2.0-alpha.56** · alpha · compilación 4336 · `0f2535f2e`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.56
+
+### Cuaderno de campo
+
+- En el herbario, elige una estación para buscar las plantas conocidas que florecen o se recolectan entonces. Estudia un boleto y sigue la pista hasta un pino que ya hayas descubierto.
+- Si una rama caída está debajo de una flor, apunta a la flor para recogerla o baja la vista para llevarte la rama.
+- Acércate a una dedalera para ver sus campanas. Busca los bordes ondulados de las setas y los nervios de los nenúfares.
+- En las ruinas, fíjate en cómo cambia la piedra de un muro a otro. En las aldeas vuelve la hierba junto a la casa de los recién llegados si ambos se marchan por falta de comida.
+
+### Mods y cooperativo
+
+- Con `utmark-mod flora survey 1 93 81 --json` puedes comparar la vegetación de una parcela de 16 m con y sin tu mod. Usa la semilla y el terreno original. No abre ninguna partida.
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.55](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.55)
 
 **game-v0.2.0-alpha.55** · alpha · compilación 4324 · `7e76e43c5`
