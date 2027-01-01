@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.57](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.57)
+
+**game-v0.2.0-alpha.57** · alpha · build 4355 · `aca181c88`
+
+1 January 2027 · Utmark 0.2.0-alpha.57
+
+### Wild berries and the forest floor
+
+- Pick a wild strawberry or bilberry and open the herbarium to see the leaves and fruit drawn side by side. Choose **Garden crop** to find other plants you can grow for the same harvest.
+- Study a wild strawberry, then search the journal for “runner”. Select a resource you have handled to read its entry and go back to the plant.
+- Look for strings of red and black currants under the leaves, scales on fallen cones and grass parting around loose stones. Pick up a stone to uncover the grass beneath.
+- In **Settings → Display**, try **Plant detail range** at 75% or 50%. Re-enter the world to use simpler meshes sooner. The setting leaves the plants and their harvests in place.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.56](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.56)
 
 **game-v0.2.0-alpha.56** · alpha · build 4336 · `0f2535f2e`

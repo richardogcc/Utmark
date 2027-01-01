@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.57](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.57)
+
+**game-v0.2.0-alpha.57** · alpha · compilación 4355 · `aca181c88`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.57
+
+### Frutos silvestres y suelo del bosque
+
+- Recoge una fresa silvestre o un arándano y abre el herbario para ver el dibujo de sus hojas y frutos. Elige **Cultivable** para encontrar otras plantas que dan la misma cosecha en el huerto y en el monte.
+- Estudia la fresa silvestre y busca «estolón» en el diario. Si ya has tenido el recurso en el morral, puedes abrir su ficha y volver a la planta.
+- Busca racimos de grosellas rojas y negras bajo las hojas y fíjate en las escamas de las piñas caídas. Levanta una piedra suelta para descubrir la hierba que hay debajo.
+- Prueba **Ajustes → Pantalla → Detalle de plantas** al 75 % o al 50 %. Al volver a entrar en el mundo se usarán modelos más sencillos a menor distancia. Se conservan las plantas y sus cosechas.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.56](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.56)
 
 **game-v0.2.0-alpha.56** · alpha · compilación 4336 · `0f2535f2e`
