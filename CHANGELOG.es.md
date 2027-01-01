@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.17.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1)
+
+**launcher-v1.17.1** · stable · compilación 4323 · `744ff757f`
+
+1 de enero de 2027 · Utmark Launcher 1.17.1
+
+### Antes de activar un mod de bosque
+
+- Al abrir un paquete que cambia cómo vuelven a crecer los árboles talados o cuánto espacio se despeja alrededor de las aldeas de una región, verás que necesita la Alpha 55 o posterior.
+- Si aún tienes una versión anterior del juego, espera a actualizarla antes de activar esos mods. Los ajustes de los árboles de las afueras que ya funcionaban en la Alpha 54 siguen disponibles en esa versión.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.54](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.54)
 
 **game-v0.2.0-alpha.54** · alpha · compilación 4302 · `f25a312ff`

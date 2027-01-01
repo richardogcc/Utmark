@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.17.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1)
+
+**launcher-v1.17.1** · stable · build 4323 · `744ff757f`
+
+1 January 2027 · Utmark Launcher 1.17.1
+
+### Before enabling a woodland mod
+
+- When you open a pack that changes how felled trees grow back or how much land villages clear in a region, the Launcher shows that it needs Alpha 55 or later.
+- If you still have an older game, wait for the update before enabling those mods. Packs that only adjust tree retention on village outskirts still work with Alpha 54.
+
+### Limits
+
+- Tested on one M4 Mac. The Windows build is cross-compiled without Authenticode and awaits native testing.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed. The game updates separately through its own channel.
+
 ## [Utmark 0.2.0-alpha.54](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.54)
 
 **game-v0.2.0-alpha.54** · alpha · build 4302 · `f25a312ff`
