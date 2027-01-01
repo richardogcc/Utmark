@@ -4,6 +4,26 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.62](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.62)
+
+**game-v0.2.0-alpha.62** · alpha · compilación 4410 · `41e8310b1`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.62
+
+### Más allá del firmamento · Editor del cielo
+
+- Entra en Ajustes → Interfaz → Cielo y atmósfera. Prueba seis estilos y ocho vistas, desde mar abierto hasta la ventana de una casa. Cambia la hora, la estación y el tiempo en la vista previa sin alterar el reloj de tu mundo.
+- Ajusta el Sol y la Luna por separado. Gira la Luna para ver la luz sobre los cráteres, da color a cada disco o elige una imagen de un tema activo. Compara los cambios con el cielo original antes de guardar.
+- Guarda hasta 24 perfiles locales. Puedes exportar una copia para compartir tus ajustes. Las imágenes se quedan en sus mods. Si a un amigo le falta el tema, seguirá viendo la superficie de base. Usa `--safe-sky` para omitir la personalización durante una sesión.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.61](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.61)
 
 **game-v0.2.0-alpha.61** · alpha · compilación 4391 · `f64264b44`

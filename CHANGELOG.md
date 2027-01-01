@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.62](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.62)
+
+**game-v0.2.0-alpha.62** · alpha · build 4410 · `41e8310b1`
+
+2 January 2027 · Utmark 0.2.0-alpha.62
+
+### Beyond the Firmament · Sky editor
+
+- Open Settings → Interface → Sky and atmosphere. Try six presets, move between eight views from the open sea to a window, and change the time, season and weather in the preview. Your world keeps its own clock.
+- Adjust the Sun and Moon separately. Turn the Moon to catch the light across craters, tint each disc or pick a surface image from an enabled sky theme. Compare your changes with the original sky before saving.
+- Keep up to 24 local profiles. Export a copy to share your settings. Pictures stay in their mods. If a friend lacks the theme, the underlying surface remains visible. Start with `--safe-sky` to skip custom settings for one session.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.61](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.61)
 
 **game-v0.2.0-alpha.61** · alpha · build 4391 · `f64264b44`
