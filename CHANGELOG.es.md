@@ -4,6 +4,33 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.54](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.54)
+
+**game-v0.2.0-alpha.54** · alpha · compilación 4302 · `f25a312ff`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.54
+
+### The Living Ocean
+
+- Sigue a los delfines de hocico blanco en sus rutas de invierno. En primavera y verano, busca charranes que se turnan para pescar. Bucea junto a las rocas para registrar estrellas y erizos de mar. Vuelve otro día para añadir una nota al diario. Pregunta a un pescador de la costa por los últimos avistamientos.
+- Si vuelves a la partida durante una cacería o una migración, puedes seguir viendo a la familia mientras se carga la costa. Fíjate en cómo gira la cola y cómo acompaña el cuerpo a las olas.
+- En el Control Center, elige un jugador y filtra la fauna marina por especie o grupo. Abre el mapa desde el avistamiento más cercano o acércate en vuelo. Prueba con cuatro orcas, incluida una cría, en una isla de semilla 2, X −2500, Z −3500 en verano. Espera al sondeo, mira hacia abajo y dales tiempo para salir a respirar. Retira la prueba al terminar y vuelve a tierra antes de desactivar el vuelo.
+
+### Al timón y en tierra
+
+- El casco, la tripulación y la cámara avanzan al mismo ritmo entre pasos de simulación. La cámara en tercera persona se aparta al izar o arriar la vela. Mira hacia arriba, al aparejo, para ver la acción de la vela o hacia abajo, a la borda, para desembarcar. Durante la navegación normal la vista queda despejada.
+- La cámara se adapta al pasar bajo ramas bajas. Las copas se mantienen sobre el tronco al mirar desde arriba. Los tocones envejecen aunque no rebroten. Los mods de árboles pueden ajustar la densidad en las afueras respetando los espacios despejados de los asentamientos.
+
+### Mods y cooperativo
+
+- Busca Northern Seas, The White Whale, Jörmungandr y The Kraken en el catálogo de mods. Se descargan por separado. Los encuentros excepcionales dependen del mundo, la estación y las condiciones. Las leyendas marinas dejan el casco intacto.
+- El SDK permite inspeccionar los ciclos de natación y las dos mallas de detalle. Los paquetes pueden añadir patrullas, variantes de aspecto, relatos, modelos y sonidos cortos. Las nuevas funciones de Lua cubren hábitats, avistamientos locales, condiciones del mar y solicitudes de paso de familias. Se mantiene la aprobación local de los recursos.
+- Actualiza a la vez el servidor y todos los clientes para el protocolo 127. Usad los mismos mods de mundo. Se mantienen el formato de guardado 18 y el generador 23. API de paquetes 1, Lua 5.4.9 y API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.0). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark Launcher 1.17.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.0)
 
 **launcher-v1.17.0** · stable · compilación 4300 · `e696b5b66`

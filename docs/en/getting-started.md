@@ -116,6 +116,10 @@ colder, forests hide wolves and barrows are better visited armed: their dead do 
 To cross the water you need a boat. The **færing**, with oars, is made with logs, cordage and resin. The **karve**,
 with a sail, asks for much more and also for cloth. Launch them where it is deep enough.
 
+At the helm, look up at the rig for the sail controls or down at either gunwale to see how to get out.
+The prompts fade when you look ahead. With the default bindings, **R** raises or lowers the sail and **E**
+lets you leave the boat. Keep an eye on the bow for dolphins and on diving terns for shoals of fish.
+
 **Y** shows the year wheel, with its seasons and feasts. Each season lasts six days. It helps to know how long
 there is until winter.
 

@@ -4,6 +4,33 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.54](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.54)
+
+**game-v0.2.0-alpha.54** · alpha · build 4302 · `f25a312ff`
+
+1 January 2027 · Utmark 0.2.0-alpha.54
+
+### The Living Ocean
+
+- Follow white-beaked dolphins on a winter passage. Look for terns diving in turns above shoals in spring and summer. Dive by a rocky ledge to record a starfish or sea urchin. Visit on another day for a new journal note. Ask a coastal fisher about recent sightings.
+- Rejoining a crew during a hunt or migration keeps the family together as the coast streams in. Watch the flukes follow a turn and the body follow the swell.
+- In the Control Center, choose a player and filter the marine register by species or group. Open the map from the nearest sighting or visit an animal in flight. Try a temporary pod of four orcas including a calf on island seed 2 at X −2500, Z −3500 in summer. Wait for the survey, look down and give them time to breathe. Remove the trial when done. Fly back over land before disabling flight.
+
+### At the helm and ashore
+
+- Hull, crew and camera move together between simulation ticks. The third-person camera moves aside as the sail opens or folds. Look up towards the rig for sail controls or down at a gunwale to disembark. Ordinary sailing leaves the view clear.
+- The camera eases past low branches. Crowns stay over trunks from above. Stumps weather even without new growth. Tree packs can adjust how many trees grow on the outskirts without overriding settlement clearances.
+
+### Mods and co-op
+
+- Look for Northern Seas, The White Whale, Jörmungandr and The Kraken in the mod catalogue. They are separate downloads. Rare sightings depend on the world, season and conditions. The sea legends leave your hull intact.
+- Use the SDK to inspect swimming cycles and both mesh distances. Packs can add patrols, coats, journal stories, models and short sounds. The new Lua functions cover habitats, local sightings, sea conditions and requests for a passing family. Local media approval still applies.
+- Update the server and every player together for protocol 127 and use matching world mods. Save format 18 and generator 23 are unchanged. Pack API 1, Lua 5.4.9 and script API 1.0.0-rc.10. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.0). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark Launcher 1.17.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.0)
 
 **launcher-v1.17.0** · stable · build 4300 · `e696b5b66`

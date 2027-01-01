@@ -120,6 +120,11 @@ duermen.
 Para cruzar el agua necesitas un barco. La **færing**, de remos, se hace con troncos, cordel y resina. El **karve**, con
 vela, pide mucho más y también tela. Bótalos donde cubra lo suficiente.
 
+Al timón, mira hacia el aparejo para ver los mandos de la vela o baja la vista hacia una borda para ver cómo
+salir. Los avisos desaparecen al mirar al frente. Con los controles predeterminados, **R** iza o arría la vela
+y **E** te permite desembarcar. Fíjate si hay delfines en la proa. Si ves charranes zambullirse, busca un banco
+de peces.
+
 **Y** muestra la rueda del año, con sus estaciones y sus fiestas. Cada estación dura seis días. Conviene saber cuánto
 falta para el invierno.
 
