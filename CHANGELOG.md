@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.61](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.61)
+
+**game-v0.2.0-alpha.61** · alpha · build 4391 · `f64264b44`
+
+1 January 2027 · Utmark 0.2.0-alpha.61
+
+### Beyond the Firmament · Sun and Moon
+
+- Give the sky a different scale with a local theme. The Moon follows its phase behind clouds and mountains, with surface detail visible at large sizes. Water reflects the enlarged discs.
+- Keep the original sky by default. You can play with friends who use other skies. Time, weather and light on the ground follow the same world. Start with `--safe-sky` to skip themes without editing a profile.
+- For creators, try `utmark-mod create night --template sky-theme`, edit `ui/sky.json` and check it with `utmark-mod validate night`.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.60](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.60)
 
 **game-v0.2.0-alpha.60** · alpha · build 4386 · `d336c948b`
