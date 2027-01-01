@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.55](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.55)
+
+**game-v0.2.0-alpha.55** · alpha · build 4324 · `7e76e43c5`
+
+1 January 2027 · Utmark 0.2.0-alpha.55
+
+### From meadow to village
+
+- If you have trouble spotting strawberries, turn down grass density under Settings → Display. Even at 0% you can gather the same plants. You can also switch off flower insects on this tab.
+- Wild strawberry leaves stand above the soil and stay after picking. The cut face of a stump dries gradually and gathers lichen and moss.
+- On winter mornings, sheep and lambs that have run out of stored feed can browse ripe crowberries.
+- Villagers keep paths and entrances clear of low boughs, including on slopes. On your next visit you may find a tree gone where its branches blocked the way. Village clearing leaves no logs to collect.
+
+### Mods and co-op
+
+- Creators can adjust village clearings by region. For each tree species, they can leave a stump, grow a shoot on it, start a seedling beside it or have the mature tree return. Regrowth changes apply to new cuts.
+- Launcher 1.17.1 recognises packs that need these options. Update the server and every client to the same version and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark Launcher 1.17.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1)
 
 **launcher-v1.17.1** · stable · build 4323 · `744ff757f`

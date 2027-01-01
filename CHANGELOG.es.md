@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.55](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.55)
+
+**game-v0.2.0-alpha.55** · alpha · compilación 4324 · `7e76e43c5`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.55
+
+### Del prado a la aldea
+
+- Si te cuesta ver las fresas, baja la densidad de hierba en Ajustes → Pantalla. Incluso al 0 % seguirás encontrando las mismas plantas recolectables. En esa pestaña también puedes ocultar los insectos de las flores.
+- Las hojas de la fresa silvestre sobresalen del suelo y siguen ahí al recoger los frutos. Tras la tala, el corte del tocón se seca poco a poco y se cubre de líquenes y musgo.
+- En invierno, las ovejas y los corderos sin comida en sus reservas pueden comer frutos maduros de camarina negra al amanecer.
+- Los aldeanos despejan mejor los caminos y los accesos, también en las laderas. Al volver a un asentamiento puede haber desaparecido algún árbol cuyas ramas bajas invadían el paso. Ese despeje no deja troncos que recoger.
+
+### Mods y cooperativo
+
+- Los creadores pueden ajustar el espacio libre de las aldeas por región. Para cada especie de árbol pueden elegir si tras la tala queda el tocón, brota un retoño, nace un plantón al lado o vuelve el árbol adulto. Los cambios de rebrote se aplican a las talas nuevas.
+- El Launcher 1.17.1 reconoce qué paquetes necesitan estas opciones. Actualizad el servidor y todos los clientes a la misma versión y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark Launcher 1.17.1](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.1)
 
 **launcher-v1.17.1** · stable · compilación 4323 · `744ff757f`
