@@ -4,6 +4,25 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.60](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.60)
+
+**game-v0.2.0-alpha.60** · alpha · compilación 4386 · `d336c948b`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.60
+
+### Los caminos de la aldea y el brezo en flor
+
+- Los aldeanos retiran los troncos caídos de forma natural de la plaza, los caminos y las entradas, también al volver a un mundo existente. Los troncos que cortes y la leña apilada se quedan en su sitio.
+- Busca el brezo en los filtros de floración de verano y otoño del diario. Sus flores aparecen al cambiar la estación.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.59](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.59)
 
 **game-v0.2.0-alpha.59** · alpha · compilación 4382 · `ee4319e35`

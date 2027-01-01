@@ -4,6 +4,25 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.60](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.60)
+
+**game-v0.2.0-alpha.60** · alpha · build 4386 · `d336c948b`
+
+1 January 2027 · Utmark 0.2.0-alpha.60
+
+### Village paths and flowering heather
+
+- Villagers clear naturally fallen logs from the common, paths and doorways, including when you return to an existing world. Timber you cut and stacked wood stay in place.
+- Look for heather in the Journal’s summer and autumn flowering filters. Its flowers appear around the change of season.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.59](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.59)
 
 **game-v0.2.0-alpha.59** · alpha · build 4382 · `ee4319e35`
