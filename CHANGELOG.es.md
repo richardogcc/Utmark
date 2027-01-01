@@ -4,6 +4,30 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.53](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.53)
+
+**game-v0.2.0-alpha.53** · alpha · compilación 4199 · `ff163fd70`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.53
+
+### La vida entre las olas
+
+- Busca el soplo de una yubarta desde cubierta. Una cría nada junto a su madre. Dos adultas pueden subir por lados opuestos de un banco de arenques. En algunas zonas, las yubartas viajan hacia el sur al llegar el frío. Si buceas de noche, escucha el canto entre dos respiraciones.
+- Observa a las orcas cuando rodean un banco de peces. Si los arenques se agrupan cerca de la superficie, una orca puede golpear el agua con la cola. Los rorcuales aliblancos también siguen a los peces. En otros viajes verás marsopas, delfines de hocico blanco junto a la proa o un tiburón de Groenlandia en aguas profundas y frías.
+- En la costa hay focas grises y comunes. Mira desde lejos para verlas descansar en las playas. En otoño, algunas madres de foca gris cuidan de sus crías en tierra. Sigue a los charranes al zambullirse o busca cangrejos entre las algas varadas. Bajo el agua hay medusas, estrellas y erizos de mar.
+- Observa un animal de frente y consulta la sección marina del diario. Habla con un pescador cuando esté trabajando. Si te pide un avistamiento, vuelve después de ver un cetáceo, una foca o un tiburón. El encargo se guarda en tu diario local y no da una recompensa material.
+
+### Para probar en cooperativo
+
+- Compartid una travesía. Los grandes nadadores siguen la misma ruta para toda la tripulación y se apartan de las embarcaciones y de quienes nadan. La fauna ambiental pequeña puede diferir en cada equipo. Los encuentros dependen de la zona y la estación. El mar puede permanecer tranquilo durante mucho tiempo.
+- Esta entrega cubre una parte de The Living Ocean. Continúa el trabajo en las migraciones, los encuentros y las herramientas de creación. Los paquetes ya pueden configurar las presas de un hábitat, el horario de las exhibiciones y una variante de aspecto para individuos solitarios.
+
+### Instalación y compatibilidad
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1). Se mantienen el formato de guardado 18 y el generador 23. Los mundos desde la Alpha 17 se abren directamente. Los anteriores se actualizan desde el menú Mundos con copia de seguridad.
+- El cooperativo mantiene el protocolo 126. Actualiza a la vez el servidor y los clientes y usa los mismos mods en todos los equipos. Se incluyen el servidor y utmark-mod. Pack API 1, Lua 5.4.9 y API de scripts preliminar 1.0.0-rc.9.
+- macOS 26 o posterior con Apple silicon. La aplicación no está notarizada. Comprueba el origen de la descarga y consulta la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes Windows nativo y el juego entre máquinas reales.
+
 ## [Utmark 0.2.0-alpha.52](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.52)
 
 **game-v0.2.0-alpha.52** · alpha · compilación 4157 · `35f930b37`

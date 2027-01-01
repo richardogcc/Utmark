@@ -4,6 +4,30 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.53](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.53)
+
+**game-v0.2.0-alpha.53** · alpha · build 4199 · `ff163fd70`
+
+1 January 2027 · Utmark 0.2.0-alpha.53
+
+### Life among the waves
+
+- Watch for a humpback's blow from the deck. A calf swims close to its mother. Two adults can rise on opposite sides of a herring school. In some regions humpbacks travel south as the water cools. Dive at night and listen for their calls between breaths.
+- Look for orcas surrounding a school of fish. As the herring draw together near the surface, an orca may slap the water with its tail. Minke whales also follow the fish. On other voyages you may see harbour porpoises, white-beaked dolphins at the bow or a Greenland shark in cold, deep water.
+- Grey and harbour seals rest on beaches. Keep your distance to watch them. In autumn some grey seals tend their pups ashore. Follow a diving tern or look for crabs among the stranded seaweed. Underwater, look for moon jellies, starfish and sea urchins.
+- Face an animal and check the marine section of your journal. Speak to a fisher at work. If they ask for a sighting, come back after seeing a whale, dolphin, porpoise, seal or shark. Your local journal keeps the request. There is no material reward.
+
+### Try it in co-op
+
+- Take a voyage together. Large swimmers follow the same course for the whole crew and give way to vessels and swimmers. Small local wildlife can differ between machines. Encounters depend on the region and the season. The sea can stay quiet for a long time.
+- This release covers part of The Living Ocean. Work continues on migrations, encounters and creator tools. Packs can already set prey preferences for a habitat, display windows and a distinctive appearance for solitary individuals.
+
+### Installation and compatibility
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.16.1). Save format 18 and world generator 23 stay the same. Worlds from Alpha 17 onwards open directly. For earlier worlds the Worlds menu makes a backup before updating them.
+- Co-op still uses protocol 126. Update the server and clients together and use the same mods on every machine. The server and utmark-mod are included. Pack API 1, Lua 5.4.9 and preliminary script API 1.0.0-rc.9.
+- macOS 26 or later with Apple silicon. The app is not notarised. Check the source of the download and read the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and play between real machines remain untested.
+
 ## [Utmark 0.2.0-alpha.52](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.52)
 
 **game-v0.2.0-alpha.52** · alpha · build 4157 · `35f930b37`
