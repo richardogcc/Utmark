@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.17.0](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.0)
+
+**launcher-v1.17.0** · stable · compilación 4300 · `e696b5b66`
+
+1 de enero de 2027 · Utmark Launcher 1.17.0
+
+### Cómo encontrar mods del mar
+
+- Usa los filtros del catálogo para encontrar ballenas, leyendas del mar, navegación y ecosistemas marinos. Un mod puede aparecer en varios temas sin perder su categoría original.
+- Busca por los nombres de los temas en español o en inglés. El catálogo ofrece solo filtros con resultados. Comprueba la versión necesaria del juego antes de instalar un paquete.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.53](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.53)
 
 **game-v0.2.0-alpha.53** · alpha · compilación 4199 · `ff163fd70`
