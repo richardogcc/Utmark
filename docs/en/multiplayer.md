@@ -35,7 +35,7 @@ You need the **same version of the game** as the host and the same content. If t
 Your character is tied to your installation's identity. Use `/nick Name` to rename it.
 Choose **New character** only to start another. Keep your identity key private.
 
-Alpha 58 uses protocol 127 and generator 23. All players and the server need this same version. If the host uses mods, the game shows which you need and what their scripts may do,
+Alpha 59 uses protocol 127 and generator 23. All players and the server need this same version. If the host uses mods, the game shows which you need and what their scripts may do,
 and asks before it downloads anything. They go into a separate profile, so your own selection stays as it was. More in the [mod guide](mods.md).
 
 ### Dedicated server and local network

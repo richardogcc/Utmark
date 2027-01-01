@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.59](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.59)
+
+**game-v0.2.0-alpha.59** · alpha · build 4382 · `ee4319e35`
+
+1 January 2027 · Utmark 0.2.0-alpha.59
+
+### From the meadow to the strand
+
+- Look for summer thistles by their toothed leaves and upright purple tufts. The flower heads are easier to spot from the side.
+- On the beach, look for fan-shaped shells with fine ribs among the pebbles.
+- Grass parts around eider nests, then grows back over the site after gathering or when the season ends. Blades no longer poke through soapstone and other small mineral deposits.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.58](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.58)
 
 **game-v0.2.0-alpha.58** · alpha · build 4370 · `9951649e2`

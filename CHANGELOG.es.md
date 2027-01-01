@@ -4,6 +4,26 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.59](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.59)
+
+**game-v0.2.0-alpha.59** · alpha · compilación 4382 · `ee4319e35`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.59
+
+### Del prado a la playa
+
+- Reconoce los cardos de verano por sus hojas dentadas y los penachos morados. Las flores se distinguen mejor al verlas de lado.
+- Entre los guijarros de la playa encontrarás conchas en abanico con finas estrías.
+- La hierba se abre alrededor de los nidos de éider y vuelve a cubrir el hueco tras la recolección o al terminar la temporada. Las briznas dejan de atravesar la esteatita y otros depósitos minerales pequeños.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.58](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.58)
 
 **game-v0.2.0-alpha.58** · alpha · compilación 4370 · `9951649e2`
