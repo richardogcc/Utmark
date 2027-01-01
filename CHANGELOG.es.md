@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.58](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.58)
+
+**game-v0.2.0-alpha.58** · alpha · compilación 4370 · `9951649e2`
+
+1 de enero de 2027 · Utmark 0.2.0-alpha.58
+
+### Praderas húmedas y cocina del bosque
+
+- En los valles húmedos busca las flores amarillas de la caléndula de pantano en primavera y los penachos blancos del algodonero en verano y otoño. Prueba en suelo húmedo algo apartado del cauce. La hierba vuelve a ocupar los claros cuando las plantas se marchitan.
+- El epilobio florece de abajo arriba. Busca bajo los árboles el borde claro y ondulado del rebozuelo. Las espigas conservan mejor su silueta y su color a distancia.
+- En la hoguera, elige las bayas para las gachas en una sola ficha de receta. Puedes cambiar de fruta para reservar una cosecha para otro plato.
+
+### Mods y cooperativo
+
+- Los mods de plantas pueden usar `colony_marsh_damp_milli` para extender las colonias a terrenos húmedos del valle. El Launcher 1.17.2 reconoce que estos mods necesitan la Alpha 58.
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.57](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.57)
 
 **game-v0.2.0-alpha.57** · alpha · compilación 4355 · `aca181c88`

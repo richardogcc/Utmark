@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.58](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.58)
+
+**game-v0.2.0-alpha.58** · alpha · build 4370 · `9951649e2`
+
+1 January 2027 · Utmark 0.2.0-alpha.58
+
+### Wet meadows and the woodland kitchen
+
+- In wetland valleys, look for yellow marsh marigolds in spring and white cottongrass heads in summer and autumn. Try damp soil away from the main channel. Grass fills in when the plants die back.
+- Watch fireweed open from the bottom up and look for the pale, wavy rims of chanterelles under trees. Tall flower spikes retain more of their shape and colour at a distance.
+- At the cooking fire, choose the berries for your porridge on one recipe card. Change fruit to keep a particular harvest for another dish.
+
+### Mods and co-op
+
+- Plant packs can use `colony_marsh_damp_milli` to let colonies spread onto damp ground in wetland valleys. Launcher 1.17.2 recognises the new requirement for Alpha 58.
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.57](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.57)
 
 **game-v0.2.0-alpha.57** · alpha · build 4355 · `aca181c88`
