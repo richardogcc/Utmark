@@ -4,6 +4,29 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.17.6](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.6)
+
+**launcher-v1.17.6** · stable · compilación 4493 · `9b659b485`
+
+2 de enero de 2027 · Utmark Launcher 1.17.6
+
+### Compara las capturas de un mod
+
+- Abre una foto de la galería y pulsa Comparar. La foto se queda a la izquierda mientras pasas las demás a la derecha.
+- Antes de instalar un tema, consulta qué indicadores y pantallas menciona expresamente. Un color compartido también puede afectar a otros controles.
+- El catálogo comprueba la versión del juego que requieren tanto los datos como los scripts de cada mod.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.69](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.69)
 
 **game-v0.2.0-alpha.69** · alpha · compilación 4482 · `53d3dfaab`
