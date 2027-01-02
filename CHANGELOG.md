@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.67](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.67)
+
+**game-v0.2.0-alpha.67** · alpha · build 4464 · `a1cd6bc92`
+
+2 January 2027 · Utmark 0.2.0-alpha.67
+
+### Beyond the Firmament · A sky of your own
+
+- In Sky and atmosphere, create a named profile. Choose View northern lights to see the curtains while you change their colours. Night sky also lets you adjust the stars and the Milky Way. The preview leaves your world's clock and weather alone.
+- Mix the Moon from one theme with stars, auroras and sunsets from others. Reset a layer to follow the base theme again. The sky studio's room now blocks light above the corner windows.
+- Sky authors can blend horizon, cloud and fog colours through the day. A theme can respond to the season, weather, local terrain, altitude, Moon and sky events.
+
+### Sharing and co-op
+
+- Copy a named profile and use `utmark-mod sky export` to make a local visual mod. Share the same versions of the required themes. Their images stay in their own packages. Use Alpha 67 or later for the new settings.
+- Network protocol 128, save format 18, world generator 23 and Lua API 1.0.0-rc.11 are unchanged. The server and `utmark-mod` are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.66](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.66)
 
 **game-v0.2.0-alpha.66** · alpha · build 4446 · `f9ac0a71c`

@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.67](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.67)
+
+**game-v0.2.0-alpha.67** · alpha · compilación 4464 · `a1cd6bc92`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.67
+
+### Más allá del firmamento · Un cielo a tu gusto
+
+- En Cielo y atmósfera, crea un perfil con nombre. Pulsa Ver aurora boreal para ver las cortinas mientras cambias sus colores. En Cielo nocturno también puedes ajustar las estrellas y la Vía Láctea. La vista previa respeta la hora y el tiempo de tu mundo.
+- Combina la Luna de un tema con las estrellas, las auroras y los atardeceres de otros. Restablece una capa para recuperar el tema base. En la casa del editor ya no se cuela luz por encima de las ventanas de la esquina.
+- Los creadores de cielos pueden combinar colores de horizonte, nubes y niebla a lo largo del día. El tema puede responder a la estación, la meteorología, el terreno, la altitud, la Luna y los fenómenos celestes.
+
+### Compartir y jugar en cooperativo
+
+- Copia un perfil con nombre y usa `utmark-mod sky export` para crear un mod visual local. Quien lo reciba necesitará las mismas versiones de los temas que hayas elegido. Las imágenes permanecen en sus paquetes de origen. Usa la Alpha 67 o posterior para los nuevos ajustes.
+- Se mantienen el protocolo de red 128, el formato de guardado 18, el generador 23 y la API Lua 1.0.0-rc.11. Se incluyen el servidor y `utmark-mod`.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.66](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.66)
 
 **game-v0.2.0-alpha.66** · alpha · compilación 4446 · `f9ac0a71c`
