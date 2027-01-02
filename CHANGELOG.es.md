@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.17.5](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5)
+
+**launcher-v1.17.5** · stable · compilación 4474 · `25683a12e`
+
+2 de enero de 2027 · Utmark Launcher 1.17.5
+
+### Compatibilidad de los mods de cielo
+
+- Al importar un tema de cielo, comprueba qué versión del juego necesita. El Launcher reconoce los colores del día y la combinación de temas de la Alpha 67 y los ajustes de planetas de la Alpha 68.
+- Los mods de cielo que ya utilizas conservan sus propios requisitos. Para compartir un perfil de cielo, instala las mismas versiones de los temas de origen.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.67](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.67)
 
 **game-v0.2.0-alpha.67** · alpha · compilación 4464 · `a1cd6bc92`

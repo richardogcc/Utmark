@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.17.5](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5)
+
+**launcher-v1.17.5** · stable · build 4474 · `25683a12e`
+
+2 January 2027 · Utmark Launcher 1.17.5
+
+### Sky mod compatibility
+
+- When you import a sky theme, check which game version it needs. The Launcher recognises the day colours and mixed themes from Alpha 67 and the planet adjustments from Alpha 68.
+- Sky mods you already use keep their own requirements. Install the same provider versions when sharing a sky profile.
+
+### Limits
+
+- Tested on one M4 Mac. The Windows build is cross-compiled without Authenticode and awaits native testing.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed. The game updates separately through its own channel.
+
 ## [Utmark 0.2.0-alpha.67](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.67)
 
 **game-v0.2.0-alpha.67** · alpha · build 4464 · `a1cd6bc92`
