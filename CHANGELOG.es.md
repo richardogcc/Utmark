@@ -4,6 +4,26 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.63](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.63)
+
+**game-v0.2.0-alpha.63** · alpha · compilación 4421 · `25c1bd74f`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.63
+
+### Más allá del firmamento · Cielo profundo
+
+- Los temas de cielo pueden dibujar la Vía Láctea con sus franjas de polvo, agrupar las estrellas y variar el centelleo. La luz de la Luna y las nubes cambian lo que alcanzas a ver.
+- Con un tema que incluya constelaciones, abre Ajustes → Interfaz → Constelaciones. Mira una figura de noche para ver su nombre, trazar sus líneas o leer una nota ilustrada. La guía empieza oculta. También puedes probarla en el editor sin entrar en un mundo.
+- Las auroras pueden cambiar de color, dirección y movimiento con las estaciones. Busca su reflejo en el mar. Cada jugador elige su propio cielo. Para recuperar el original durante una sesión, inicia el juego con `--safe-sky`.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.62](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.62)
 
 **game-v0.2.0-alpha.62** · alpha · compilación 4410 · `41e8310b1`

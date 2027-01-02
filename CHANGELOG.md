@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.63](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.63)
+
+**game-v0.2.0-alpha.63** · alpha · build 4421 · `25c1bd74f`
+
+2 January 2027 · Utmark 0.2.0-alpha.63
+
+### Beyond the Firmament · Deep sky
+
+- Sky themes can draw dust lanes across the Milky Way, group stars and vary their twinkle. Moonlight and clouds change how much you can see.
+- With a theme that includes constellations, open Settings → Interface → Constellations. Look at a figure at night to see its name, trace its lines or read an illustrated note. The guide starts hidden. Try it in the sky editor without entering a world.
+- The northern lights can change colour, direction and motion with the seasons. Watch for their reflection in the sea. Each player chooses their own sky. Start with `--safe-sky` to return to the original for one session.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.62](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.62)
 
 **game-v0.2.0-alpha.62** · alpha · build 4410 · `41e8310b1`
