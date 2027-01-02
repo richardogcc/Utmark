@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.65](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.65)
+
+**game-v0.2.0-alpha.65** · alpha · build 4431 · `9c91ae8ee`
+
+2 January 2027 · Utmark 0.2.0-alpha.65
+
+### Beyond the Firmament · Moons and rings
+
+- Sky themes can add up to four bodies. Watch a moon pass in front of a planet, see the rings reflected in the sea and look for moons that appear only in winter.
+- With one of these themes active, open Settings → Interface → Sky and atmosphere and choose Track body. For seasonal bodies the editor selects their season. Change the hour to see them above the horizon. Aim the camera manually to stop tracking.
+- The original sky remains the default. Orbits follow world time without changing the calendar, the light on the ground or the sky your companions see.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.64](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.64)
 
 **game-v0.2.0-alpha.64** · alpha · build 4426 · `debc31d28`

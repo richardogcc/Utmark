@@ -4,6 +4,26 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.65](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.65)
+
+**game-v0.2.0-alpha.65** · alpha · compilación 4431 · `9c91ae8ee`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.65
+
+### Más allá del firmamento · Lunas y anillos
+
+- Los temas de cielo pueden añadir hasta cuatro astros. Observa cómo una luna pasa delante de un planeta, cómo sus anillos se reflejan en el mar y cómo ciertas lunas solo aparecen en invierno.
+- Con uno de estos temas activo, abre Ajustes → Interfaz → Cielo y atmósfera y elige Seguir astro. Si el astro es estacional, el editor selecciona su estación. Cambia la hora para verlo por encima del horizonte y mueve la cámara para soltarlo.
+- El cielo original se mantiene como opción predeterminada. Las órbitas siguen la hora del mundo sin modificar el calendario, la luz sobre el terreno ni el cielo de tus compañeros.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.64](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.64)
 
 **game-v0.2.0-alpha.64** · alpha · compilación 4426 · `debc31d28`
