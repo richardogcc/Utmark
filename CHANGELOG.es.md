@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.66](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.66)
+
+**game-v0.2.0-alpha.66** · alpha · compilación 4446 · `f9ac0a71c`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.66
+
+### Más allá del firmamento · Cielos programables
+
+- Los mods pueden consultar el cielo local, reaccionar al amanecer y cambiar el aspecto de sus propios astros durante la sesión. Puedes seguir usando un cielo personal o el modo de cielo seguro.
+- Con tu permiso, un mod compartido puede iniciar un eclipse o el paso de un cometa. Si entras a mitad del fenómeno, verás la fase que corresponda. El espectáculo no altera la hora, las estaciones ni la iluminación del terreno.
+- Para crear un cielo, prueba las seis plantillas de `utmark-mod`. Puedes inspeccionar temas, comprobar cómo se combinan y generar una captura en el juego con los scripts desactivados.
+
+### Mods y cooperativo
+
+- El protocolo de red pasa a 128. Actualiza el servidor y todos los clientes. Usad los mismos mods de mundo. Cada participante decide si autoriza el script exacto. Los eventos compartidos requieren permiso en el servidor y en cada cliente que quiera verlos.
+- Se mantienen el formato de guardado 18 y el generador 23. Se incluyen el servidor y `utmark-mod`. La API Lua incorpora las funciones de cielo en 1.0.0-rc.11.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark Launcher 1.17.4](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4)
 
 **launcher-v1.17.4** · stable · compilación 4446 · `f9ac0a71c`

@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.66](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.66)
+
+**game-v0.2.0-alpha.66** · alpha · build 4446 · `f9ac0a71c`
+
+2 January 2027 · Utmark 0.2.0-alpha.66
+
+### Beyond the Firmament · Scripted skies
+
+- Mods can read the local sky, respond to sunrise and change their own celestial bodies for the session. You can keep a personal sky or use safe sky.
+- With your permission, a shared mod can start an eclipse or a comet passage. Join partway through and you see the current phase. The event leaves world time, seasons and light on the ground unchanged.
+- Start a sky with any of six `utmark-mod` templates. Inspect themes, check how they combine and capture a preview in the game with scripts disabled.
+
+### Mods and co-op
+
+- Network protocol 128 requires updating the server and every client. Use matching world mods. Each player decides whether to approve the exact script. Shared events require permission on the host and each viewing client.
+- Save format 18 and generator 23 are unchanged. The server and `utmark-mod` are included. Lua API 1.0.0-rc.11 adds the sky functions.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark Launcher 1.17.4](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4)
 
 **launcher-v1.17.4** · stable · build 4446 · `f9ac0a71c`
