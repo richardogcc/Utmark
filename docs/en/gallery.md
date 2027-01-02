@@ -52,9 +52,9 @@ The landscape stays in view as you download. Open **News → Versions** for earl
 
 *Approach the trunk from the side to cut logs. If your pack is full, the wood stays where it fell.*
 
-[![A log rolls a short way downhill as it comes free of the trunk.](../../assets/screenshots/survival/downhill.webp)](../../assets/screenshots/survival/downhill.webp)
+[![The two birch logs have come to rest a short distance apart, downhill from the stump.](../../assets/screenshots/survival/downhill.webp)](../../assets/screenshots/survival/downhill.webp)
 
-*A log rolls a short way downhill as it comes free of the trunk.*
+*The two birch logs have come to rest a short distance apart, downhill from the stump.*
 
 [![With the axe in your right hand, your left hand closes as you pick up a birch log.](../../assets/screenshots/survival/pickup.webp)](../../assets/screenshots/survival/pickup.webp)
 
