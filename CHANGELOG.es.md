@@ -4,6 +4,26 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.64](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.64)
+
+**game-v0.2.0-alpha.64** · alpha · compilación 4426 · `debc31d28`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.64
+
+### Más allá del firmamento · Eclipses y cometas
+
+- Los temas de cielo pueden mostrar eclipses de Sol parciales, totales o anulares y teñir de cobre la Luna durante un eclipse lunar. Mira el reflejo de los grandes discos en el mar.
+- Sigue la trayectoria de un cometa durante varias noches. Las nubes pueden taparlo y la luz del amanecer lo desvanece. Los temas también pueden cambiar la frecuencia de las lluvias de meteoros, la longitud de las estelas y el color del horizonte.
+- En Ajustes → Interfaz → Cielo y atmósfera, elige Luna roja para verla sin provocar el suceso. El cielo original sigue siendo el predeterminado. Cada jugador puede elegir su propio tema sin cambiar el reloj del mundo ni las reglas de la partida.
+
+### Mods y cooperativo
+
+- Actualizad el servidor y los clientes y usad los mismos mods de mundo. Se mantienen el protocolo 127, el formato de guardado 18, el generador 23 y la API de scripts 1.0.0-rc.10. Incluye servidor y utmark-mod.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.63](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.63)
 
 **game-v0.2.0-alpha.63** · alpha · compilación 4421 · `25c1bd74f`

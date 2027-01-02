@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.64](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.64)
+
+**game-v0.2.0-alpha.64** · alpha · build 4426 · `debc31d28`
+
+2 January 2027 · Utmark 0.2.0-alpha.64
+
+### Beyond the Firmament · Eclipses and comets
+
+- Sky themes can show partial, total and annular solar eclipses and cast a copper shadow across the Moon. Watch the larger discs reflected in the sea.
+- Track a comet across several nights. Clouds can hide it and dawn fades it from view. Themes can also adjust the frequency of meteor showers, the length of their trails and the colour of the horizon.
+- Open Settings → Interface → Sky and atmosphere and choose Red moon to see it without triggering the event. The original sky stays the default. Each player can choose a theme without changing the world clock or the rules of play.
+
+### Mods and co-op
+
+- Update the server and every client and use matching world mods. Protocol 127, save format 18, generator 23 and script API 1.0.0-rc.10 are unchanged. The server and utmark-mod are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.2). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.63](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.63)
 
 **game-v0.2.0-alpha.63** · alpha · build 4421 · `25c1bd74f`
