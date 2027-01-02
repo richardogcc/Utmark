@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.70](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.70)
+
+**game-v0.2.0-alpha.70** · alpha · compilación 4502 · `e20d729d3`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.70
+
+### Una interfaz más clara y gestos para dos
+
+- Si alguien se desconecta durante un brindis o al estrechar los brazos, ambos personajes bajan los brazos. También se cancelan las invitaciones pendientes. Al volver con el mismo personaje podéis invitaros de nuevo.
+- Prueba a ampliar la interfaz. Los indicadores de supervivencia conservan su forma y dejan libre la barra rápida. Los avisos dejan más espacio junto al minimapa y los nombres largos se leen mejor en los laterales de las ruedas.
+- Al importar dos veces un perfil de interfaz, la copia numerada conserva los acentos. El juego también puede recuperar nombres que quedaron cortados si aún se conserva el original.
+- Al levantar la rodilla durante el baile o la danza de Viking Gestures, el pantalón queda bajo la túnica.
+
+### Compatibilidad
+
+- Se mantienen el protocolo de red 128, el formato de guardado 18, el generador 23 y la API Lua 1.0.0-rc.11. Se incluyen el servidor y `utmark-mod`.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.6). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark Launcher 1.17.6](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.6)
 
 **launcher-v1.17.6** · stable · compilación 4493 · `9b659b485`

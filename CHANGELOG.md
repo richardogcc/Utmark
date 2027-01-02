@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.70](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.70)
+
+**game-v0.2.0-alpha.70** · alpha · build 4502 · `e20d729d3`
+
+2 January 2027 · Utmark 0.2.0-alpha.70
+
+### A clearer HUD and gestures for two
+
+- If someone disconnects during a toast or a clasp, both characters lower their arms. Pending invitations expire too. Reconnect with the same character and send a fresh invitation.
+- Try a larger HUD. The survival badges keep their shape and stay clear of the hotbar. Notices leave more room around the minimap, and long action names fit the sides of radial wheels better.
+- Import the same interface profile twice. The numbered copy keeps accented letters intact. The game can also recover earlier split names when the original is still present.
+- During a dance or the Viking Gestures jig, a raised knee stays under the overtunic.
+
+### Compatibility
+
+- Network protocol 128, save format 18, world generator 23 and Lua API 1.0.0-rc.11 are unchanged. The server and `utmark-mod` are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.6). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark Launcher 1.17.6](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.6)
 
 **launcher-v1.17.6** · stable · build 4493 · `9b659b485`
