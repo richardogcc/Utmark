@@ -4,6 +4,27 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.68](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.68)
+
+**game-v0.2.0-alpha.68** · alpha · build 4474 · `25683a12e`
+
+2 January 2027 · Utmark 0.2.0-alpha.68
+
+### Beyond the Firmament · Planets and passing skies
+
+- Open Sky and atmosphere and choose a named profile. Watch a comet, trace a meteor or press Eclipses twice to switch from a solar to a lunar eclipse. These studies leave your world clock alone.
+- Use Day colours to give sunset a warm horizon and keep noon clear. Set up to eight times for the sky, mist and clouds.
+- With Nine Realms enabled, choose Other bodies to adjust the rings of Asgard. Find figure points the camera at a constellation. Turn the camera to stop following it.
+
+### Sharing and co-op
+
+- Share your planet edits with `utmark-mod sky export`. Each player needs the same provider versions. Automatic selection now loads a sky after its dependencies even when its name comes first alphabetically.
+- Network protocol 128, save format 18, world generator 23 and Lua API 1.0.0-rc.11 are unchanged. The server and `utmark-mod` are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark Launcher 1.17.5](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5)
 
 **launcher-v1.17.5** · stable · build 4474 · `25683a12e`

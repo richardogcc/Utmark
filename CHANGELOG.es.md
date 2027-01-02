@@ -4,6 +4,27 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.68](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.68)
+
+**game-v0.2.0-alpha.68** · alpha · compilación 4474 · `25683a12e`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.68
+
+### Más allá del firmamento · Planetas y cielos cambiantes
+
+- Abre Cielo y atmósfera y elige un perfil con nombre. Observa un cometa o la estela de un meteoro. Pulsa Eclipses dos veces para pasar de un eclipse solar a uno lunar. La vista previa respeta la hora de tu mundo.
+- Usa Colores del día para dar calidez al horizonte al atardecer y conservar la luz del mediodía. Elige hasta ocho momentos para ajustar el cielo, la niebla y las nubes.
+- Con Nueve reinos activo, elige Otros astros para ajustar los anillos de Asgard. Buscar figura orienta la cámara hacia una constelación. Gira la cámara para dejar de seguirla.
+
+### Compartir y jugar en cooperativo
+
+- Comparte tus ajustes de planetas con `utmark-mod sky export`. Cada jugador necesita las mismas versiones de los temas de origen. La selección automática ya carga el cielo después de sus dependencias aunque su nombre vaya antes por orden alfabético.
+- Se mantienen el protocolo de red 128, el formato de guardado 18, el generador 23 y la API Lua 1.0.0-rc.11. Se incluyen el servidor y `utmark-mod`.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark Launcher 1.17.5](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5)
 
 **launcher-v1.17.5** · stable · compilación 4474 · `25683a12e`
