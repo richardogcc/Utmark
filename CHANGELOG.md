@@ -4,6 +4,26 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark 0.2.0-alpha.69](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.69)
+
+**game-v0.2.0-alpha.69** · alpha · build 4482 · `53d3dfaab`
+
+2 January 2027 · Utmark 0.2.0-alpha.69
+
+### Beyond the Firmament · A quieter night sky
+
+- Under Sky and atmosphere, choose the [lake](https://github.com/richardogcc/Utmark/blob/main/assets/screenshots/world/studio-crescent.webp) and **Track the waxing crescent**. Watch the reflection at dusk. The Sun's halo now fades as it sets and the dark side of a large Moon stays dark.
+- Try **View northern lights** over the [snowfield](https://github.com/richardogcc/Utmark/blob/main/assets/screenshots/world/studio-aurora.webp). Ridges and hollows are easier to distinguish at night.
+- Turn on **Softer flashes, no shaking** to steady the northern lights and red Moon halo, stop stars twinkling, hide airborne ash and dim shooting stars. This works in the editor and in play, including with sky mods. Your choice stays on your computer.
+
+### Compatibility
+
+- Network protocol 128, save format 18, world generator 23 and Lua API 1.0.0-rc.11 are unchanged. The server and `utmark-mod` are included.
+
+### Installation
+
+- Choose Alpha in [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5). Mac with Apple silicon and macOS 26 or later. The app is unnotarised. Verify the source and follow the [installation guide](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos). Windows 10 and 11 x64 by cross-compilation, without Authenticode. Native Windows and co-op on two physical computers remain untested.
+
 ## [Utmark 0.2.0-alpha.68](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.68)
 
 **game-v0.2.0-alpha.68** · alpha · build 4474 · `25683a12e`

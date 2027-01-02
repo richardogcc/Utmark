@@ -4,6 +4,26 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark 0.2.0-alpha.69](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.69)
+
+**game-v0.2.0-alpha.69** · alpha · compilación 4482 · `53d3dfaab`
+
+2 de enero de 2027 · Utmark 0.2.0-alpha.69
+
+### Más allá del firmamento · Un cielo nocturno más tranquilo
+
+- En Cielo y atmósfera, elige el [lago](https://github.com/richardogcc/Utmark/blob/main/assets/screenshots/world/studio-crescent.webp) y pulsa **Seguir la Luna creciente**. Fíjate en el reflejo al anochecer. El halo del Sol se desvanece al ponerse y la cara en sombra de una Luna grande conserva su oscuridad.
+- Prueba **Ver aurora boreal** sobre el [paisaje nevado](https://github.com/richardogcc/Utmark/blob/main/assets/screenshots/world/studio-aurora.webp). Ahora se distinguen mejor las crestas y las hondonadas de noche.
+- Activa **Destellos suaves, sin sacudidas** para que las cortinas de la aurora se queden quietas y el halo de la Luna roja deje de palpitar. También se apagan los centelleos de las estrellas, se ocultan las cenizas y se atenúan las estrellas fugaces. Se aplica en el editor y en la partida, también con mods de cielo. Solo afecta a tu equipo.
+
+### Compatibilidad
+
+- Se mantienen el protocolo de red 128, el formato de guardado 18, el generador 23 y la API Lua 1.0.0-rc.11. Se incluyen el servidor y `utmark-mod`.
+
+### Instalación
+
+- Elige Alpha en [Utmark Launcher](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.5). Mac con Apple silicon y macOS 26 o posterior. La aplicación no está notarizada. Comprueba el origen y sigue la [guía de instalación](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos). Windows 10 y 11 x64 por compilación cruzada, sin Authenticode. Quedan pendientes la prueba nativa de Windows y el cooperativo en dos ordenadores físicos.
+
 ## [Utmark 0.2.0-alpha.68](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.68)
 
 **game-v0.2.0-alpha.68** · alpha · compilación 4474 · `25683a12e`
