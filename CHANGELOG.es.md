@@ -4,6 +4,29 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.17.4](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4)
+
+**launcher-v1.17.4** · stable · compilación 4446 · `f9ac0a71c`
+
+2 de enero de 2027 · Utmark Launcher 1.17.4
+
+### Cómo encontrar mods de cielo
+
+- En Mods → Explorar elige Cielos para ver los temas disponibles. Puedes buscar por intereses como estrellas, auroras o astronomía. Las categorías visibles dependen del catálogo.
+- Usa el filtro de cosméticos locales para buscar cambios que solo ves tú. Consulta los requisitos del mod antes de entrar en un servidor. Elegir una categoría nunca concede permisos a un script.
+- La lista de permisos explica los controles del cielo previstos para la Alpha 66, incluidos los eclipses compartidos. Cada autorización sigue vinculada al paquete exacto del script.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark Launcher 1.17.3](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.3)
 
 **launcher-v1.17.3** · stable · compilación 4435 · `f12f77723`

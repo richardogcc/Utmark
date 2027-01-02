@@ -4,6 +4,29 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.17.4](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.4)
+
+**launcher-v1.17.4** · stable · build 4446 · `f9ac0a71c`
+
+2 January 2027 · Utmark Launcher 1.17.4
+
+### Finding sky mods
+
+- Open Mods → Explore and choose Skies to see the available sky themes. Narrow the list by interests such as stars, auroras or astronomy. The topics shown depend on the catalogue.
+- Check the local cosmetics filter to find changes that only you see. Read a mod’s requirements before joining a server. Choosing a category never grants a script permission.
+- The permission list now explains the upcoming Alpha 66 sky controls, including shared eclipses. Existing approvals stay tied to the exact script package.
+
+### Limits
+
+- Tested on one M4 Mac. The Windows build is cross-compiled without Authenticode and awaits native testing.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed. The game updates separately through its own channel.
+
 ## [Utmark Launcher 1.17.3](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.3)
 
 **launcher-v1.17.3** · stable · build 4435 · `f12f77723`
