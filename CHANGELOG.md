@@ -4,6 +4,28 @@
 
 What changes in Utmark, told for those who play it. The newest first.
 
+## [Utmark Launcher 1.17.3](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.3)
+
+**launcher-v1.17.3** · stable · build 4435 · `f12f77723`
+
+2 January 2027 · Utmark Launcher 1.17.3
+
+### Reading mod descriptions
+
+- You can open Nine Realms and other mods whose guides include nested JSON examples. Their pages could previously appear blank even after a successful installation.
+- Long code samples wrap inside the guide so you can still read the requirements and controls alongside them.
+
+### Limits
+
+- Tested on one M4 Mac. The Windows build is cross-compiled without Authenticode and awaits native testing.
+
+### Updating and compatibility
+
+- Open Launcher 1.2.0 or later to update automatically. Earlier versions may ask you to press Update. Profiles, saves, mods and paths stay in place, and so does what you had allowed.
+- For a first installation use the DMG on macOS 26 or later with Apple silicon, or the EXE on Windows 10 or 11 x64. On Mac drag the app to Applications before opening. The .utpack files are for automatic updates.
+- The app is unnotarised. Verify the source and follow the [first launch instructions for macOS](https://github.com/richardogcc/Utmark/blob/main/docs/en/installation.md#macos) in Privacy & Security.
+- This Launcher does not change the game you have installed. The game updates separately through its own channel.
+
 ## [Utmark 0.2.0-alpha.65](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.65)
 
 **game-v0.2.0-alpha.65** · alpha · build 4431 · `9c91ae8ee`

@@ -4,6 +4,28 @@
 
 Lo que cambia en Utmark, contado para quien lo juega. Lo más nuevo, primero.
 
+## [Utmark Launcher 1.17.3](https://github.com/richardogcc/Utmark/releases/tag/launcher-v1.17.3)
+
+**launcher-v1.17.3** · stable · compilación 4435 · `f12f77723`
+
+2 de enero de 2027 · Utmark Launcher 1.17.3
+
+### Lectura de las fichas de mods
+
+- Ya puedes abrir la ficha de Nueve Reinos y de otros mods cuyas guías contienen ejemplos JSON anidados. La ficha podía quedar en blanco aunque la instalación hubiera terminado correctamente.
+- Los ejemplos largos de código se ajustan al ancho de la guía para que puedas leer los requisitos y usar los controles de la columna contigua.
+
+### Límites
+
+- Probado en un Mac con chip M4. Versión para Windows por compilación cruzada, sin Authenticode y pendiente de prueba nativa.
+
+### Actualización y compatibilidad
+
+- Abre el Launcher 1.2.0 o posterior para actualizarlo automáticamente. Las versiones anteriores pueden pedirte que pulses Actualizar. Se conservan perfiles, partidas, mods y rutas, y también lo que ya habías autorizado.
+- Para una primera instalación usa el DMG en macOS 26 o posterior con Apple silicon o el EXE en Windows 10 u 11 x64. En Mac arrastra la aplicación a Aplicaciones antes de abrirla. Los archivos .utpack sirven para la actualización automática.
+- La aplicación no está notarizada. Comprueba el origen y sigue los [pasos de primer inicio en macOS](https://github.com/richardogcc/Utmark/blob/main/docs/es/installation.md#macos) en Privacidad y seguridad.
+- Este Launcher no cambia el juego que tienes instalado. El juego se actualiza aparte, desde su propio canal.
+
 ## [Utmark 0.2.0-alpha.65](https://github.com/richardogcc/Utmark/releases/tag/game-v0.2.0-alpha.65)
 
 **game-v0.2.0-alpha.65** · alpha · compilación 4431 · `9c91ae8ee`
