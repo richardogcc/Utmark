@@ -9,17 +9,17 @@ them without leaving the Launcher. You need Utmark 0.2.0-alpha.27 or later, in t
 
 1. Open **Mods → Explore**. Search by name, or narrow the list by category and by what fits your game.
 
-   <img src="../../assets/screenshots/mods/explore-en.webp" width="100%" alt="The catalogue, with two mods">
+   <img src="../../assets/screenshots/mods/explore-en.webp" width="100%" alt="Three official sky mods in the catalogue">
 
-2. Press **See more** to read what it does, what it needs and what changed in each version. Select a picture to enlarge it.
+2. To follow this example, search for **Odin Among the Mist**. Press **See more** to read what it does, what it needs and what changed in each version. Select a picture to enlarge it.
 
    <img src="../../assets/screenshots/mods/page-en.webp" width="100%" alt="The page of Odin Among the Mist">
 
 3. Press **Install**. Before anything is downloaded you see its size, the profile it goes into and what its script may do.
 
-   <img src="../../assets/screenshots/mods/ask-en.webp" width="100%" alt="The question before installing">
+   <img src="../../assets/screenshots/mods/ask-en.webp" width="100%" alt="Permissions requested by Odin Among the Mist with the switch off">
 
-4. Decide whether to allow its script. Without it the mod is installed but does not act. You can change this later on its page.
+4. Review the permissions. If you leave **Allow its script** off, the mod installs and Odin does not appear. You can grant permission later on the mod’s page.
 5. Press **Play** and start a new world. Worlds you already have stay as they are.
 
 ## Interface themes
@@ -52,7 +52,7 @@ More: [your interface](https://utmark-wiki.vercel.app/en/players/interface/).
 
 A profile is a list of mods. New worlds start with the one in use. Make a test copy to try something without touching yours.
 
-<img src="../../assets/screenshots/mods/profile-en.webp" width="100%" alt="A profile with two mods">
+<img src="../../assets/screenshots/mods/profile-en.webp" width="100%" alt="A profile with Minimal and Odin Among the Mist, marked Script not allowed">
 
 ## With friends
 

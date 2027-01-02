@@ -9,17 +9,17 @@ instalas y actualizas sin salir del Launcher. Necesitas Utmark 0.2.0-alpha.27 o 
 
 1. Abre **Mods → Explorar**. Busca por nombre, o reduce la lista por categoría y por lo que sirve para tu juego.
 
-   <img src="../../assets/screenshots/mods/explore-es.webp" width="100%" alt="El catálogo, con dos mods">
+   <img src="../../assets/screenshots/mods/explore-es.webp" width="100%" alt="Tres mods oficiales del cielo en el catálogo">
 
-2. Pulsa **Ver detalles** para leer qué hace, qué necesita y qué cambió en cada versión. Elige una imagen para ampliarla.
+2. Para seguir el ejemplo, busca **Odín entre la niebla**. Pulsa **Ver detalles** para leer qué hace, qué necesita y qué cambió en cada versión. Elige una imagen para ampliarla.
 
    <img src="../../assets/screenshots/mods/page-es.webp" width="100%" alt="La ficha de Odín entre la niebla">
 
 3. Pulsa **Instalar**. Antes de descargar nada ves cuánto ocupa, en qué perfil entra y qué podrá hacer su script.
 
-   <img src="../../assets/screenshots/mods/ask-es.webp" width="100%" alt="La pregunta antes de instalar">
+   <img src="../../assets/screenshots/mods/ask-es.webp" width="100%" alt="Permisos que solicita Odín entre la niebla con el interruptor desactivado">
 
-4. Decide si permites su script. Sin él, el mod se instala pero no actúa. Puedes cambiarlo después en su ficha.
+4. Revisa los permisos. Si dejas **Permitir su script** desactivado, el mod se instala y Odín no aparece. Puedes darle permiso después en su ficha.
 5. Pulsa **Jugar** y empieza un mundo nuevo. Los que ya tienes se quedan como están.
 
 ## Temas de interfaz
@@ -53,7 +53,7 @@ Más: [tu interfaz](https://utmark-wiki.vercel.app/es/jugadores/interfaz/).
 Un perfil es una lista de mods. Los mundos nuevos empiezan con el que esté en uso. Crea una copia de pruebas para probar algo
 sin tocar el tuyo.
 
-<img src="../../assets/screenshots/mods/profile-es.webp" width="100%" alt="Un perfil con dos mods">
+<img src="../../assets/screenshots/mods/profile-es.webp" width="100%" alt="Perfil con Minimalista y Odín entre la niebla, este último con la etiqueta Script sin permitir">
 
 ## Con amigos
 
